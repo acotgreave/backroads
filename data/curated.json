@@ -8518,7 +8518,7 @@
  },
  {
   "id": "elvis",
-  "q": "Name an Elvis Presley song",
+  "q": "Name an Elvis Presley single",
   "rule": null,
   "strip": [],
   "people": false,
@@ -8757,8 +8757,8 @@
  },
  {
   "id": "mjsongs",
-  "q": "Name a Michael Jackson song",
-  "rule": "His solo songs",
+  "q": "Name a Michael Jackson single",
+  "rule": "His solo singles",
   "strip": [],
   "people": false,
   "traps": {
@@ -8984,7 +8984,7 @@
  },
  {
   "id": "swift",
-  "q": "Name a Taylor Swift song",
+  "q": "Name a Taylor Swift single",
   "rule": null,
   "strip": [],
   "people": false,
