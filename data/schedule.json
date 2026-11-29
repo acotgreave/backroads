@@ -1,4 +1,4 @@
-{"updated": "2026-11-28",
+{"updated": "2026-11-29",
  "note": "Day number (day 1 = 2026-11-27) -> the seven prompt ids. Planned days are frozen; edit a day by hand only before it is played.",
  "days": {
   "1": ["beer","mstates","friends","firstladies","nba","amwords","airlines"],
@@ -92,5 +92,6 @@
   "89": ["beer","thanks","parks","states","sesame","money","holidays"],
   "90": ["twoword","friends","simpsons","presidents","nba","cars","dogs"],
   "91": ["candy","cereal","rivers","mstates","signers","firstladies","amwords"],
-  "92": ["stores","soda","notstate","canada","nfl","mlb","airlines"]
+  "92": ["stores","soda","notstate","canada","nfl","mlb","airlines"],
+  "93": ["beer","fastfood","parks","capitals","sesame","money","holidays"]
  }}
