@@ -352,9 +352,9 @@ airlines,Sun Air International,Sun Air Express,ok,3408,0.988,80,views,wikidata
 airlines,Penobscot Island Air,Penobscot Island Air,ok,3360,0.988,80,views,wikidata
 airlines,Inter Island Airways,Inter Island Airways,ok,3336,0.988,80,views,wikidata
 airlines,Flight Alaska,Flight Alaska,ok,3336,0.988,80,views,wikidata
+airlines,United States Overseas Airlines,United States Overseas Airlines,ok,3312,0.988,80,views,wikidata
 airlines,Aeromarine Airways,Aeromarine West Indies Airways,ok,3312,0.988,80,views,wikidata
-airlines,Global International Airways,Global International Airways,ok,3312,0.988,80,views,wikidata
-airlines,United States Overseas Airlines,United States Overseas Airlines,ok,3312,0.989,80,views,wikidata
+airlines,Global International Airways,Global International Airways,ok,3312,0.989,80,views,wikidata
 airlines,Songbird Airways,Songbird Airways,ok,3264,0.989,80,views,wikidata
 airlines,Midstate Airlines,Midstate Airlines,ok,3264,0.989,80,views,wikidata
 airlines,Midwest Connect,Midwest Connect,ok,3216,0.989,80,views,wikidata
@@ -363,8 +363,8 @@ airlines,Air Vegas,Air Vegas,ok,3192,0.989,80,views,wikidata
 airlines,Buzz Airways,Buzz Airways,ok,3192,0.989,80,views,wikidata
 airlines,Command Airways,Command Airways,ok,3168,0.989,80,views,wikidata
 airlines,Holiday Airlines,Holiday Airlines (US airline),ok,3168,0.989,80,views,wikidata
-airlines,Northeastern International Airways,Northeastern International Airways,ok,3144,0.990,80,views,wikidata
 airlines,Orange Air,Orange Air,ok,3144,0.990,80,views,wikidata
+airlines,Northeastern International Airways,Northeastern International Airways,ok,3144,0.990,80,views,wikidata
 airlines,RegionsAir,RegionsAir,ok,3120,0.990,80,views,wikidata
 airlines,Gulf Air Transport,Gulf Air Transport,ok,3096,0.990,80,views,wikidata
 airlines,Planet Airways,Planet Airways,ok,3072,0.990,80,views,wikidata
@@ -405,8 +405,8 @@ airlines,Stout Air Services,Stout Air Services,ok,2496,0.993,100,views,wikidata
 airlines,Golden Gate Airlines,Golden Gate Airlines,ok,2472,0.993,100,views,wikidata
 airlines,Mahalo Air,Mahalo Air,ok,2472,0.993,100,views,wikidata
 airlines,Marquette Airlines,Marquette Airlines,ok,2472,0.993,100,views,wikidata
-airlines,Florida Express,Florida Express,ok,2448,0.993,100,views,wikidata
 airlines,Mackey International,Mackey International,ok,2448,0.993,100,views,wikidata
+airlines,Florida Express,Florida Express,ok,2448,0.993,100,views,wikidata
 airlines,Pride Air,Pride Air,ok,2448,0.993,100,views,wikidata
 airlines,Empire Airways,Empire Airways,ok,2424,0.993,100,views,wikidata
 airlines,L'Express Airlines,L'Express Airlines,ok,2424,0.993,100,views,wikidata
@@ -437,8 +437,8 @@ airlines,AirNow,AirNow,ok,1968,0.995,100,views,wikidata
 airlines,Air East,Air East,ok,1944,0.995,100,views,wikidata
 airlines,Salmon Air,Salmon Air,ok,1944,0.995,100,views,wikidata
 airlines,Empires Airlines,Empire Air Lines,ok,1920,0.995,100,views,wikidata
-airlines,GP Express Airlines,GP Express Airlines,ok,1920,0.995,100,views,wikidata
-airlines,Merlin Express,Merlin Express,ok,1920,0.996,100,views,wikidata
+airlines,Merlin Express,Merlin Express,ok,1920,0.995,100,views,wikidata
+airlines,GP Express Airlines,GP Express Airlines,ok,1920,0.996,100,views,wikidata
 airlines,JetAmerica,JetAmerica,ok,1920,0.996,100,views,wikidata
 airlines,Marco Island Airways,Marco Island Airways,ok,1896,0.996,100,views,wikidata
 airlines,SATSair,SATSair,ok,1896,0.996,100,views,wikidata
@@ -485,19 +485,19 @@ airlines,Shoreline Aviation,Shoreline Aviation,ok,1392,0.998,100,views,wikidata
 airlines,Ludington Airlines,Ludington Airline,ok,1368,0.998,100,views,wikidata
 airlines,Air Chaparral,Air Chaparral,ok,1320,0.998,100,views,wikidata
 airlines,Aroostook Airways,Aroostook Airways,ok,1320,0.998,100,views,wikidata
-airlines,Trans-Florida Airlines,Trans-Florida Airlines,ok,1296,0.998,100,views,wikidata
 airlines,L.A.B. Flying Service,L.A.B. Flying Service,ok,1296,0.998,100,views,wikidata
+airlines,Trans-Florida Airlines,Trans-Florida Airlines,ok,1296,0.998,100,views,wikidata
 airlines,McClain Airlines,McClain Airlines,ok,1272,0.998,100,views,wikidata
+airlines,Kitty Hawk Airways,Kitty Hawk Airways,ok,1272,0.998,100,views,wikidata
 airlines,Florida Commuter Airlines,Florida Commuter Airlines,ok,1272,0.998,100,views,wikidata
 airlines,SkyValue,SkyValue,ok,1272,0.998,100,views,wikidata
-airlines,Kitty Hawk Airways,Kitty Hawk Airways,ok,1272,0.998,100,views,wikidata
 airlines,West Isle Air,West Isle Air,ok,1248,0.998,100,views,wikidata
 airlines,American Trans-Oceanic Company,American Trans-Oceanic Company,ok,1224,0.998,100,views,wikidata
 airlines,Midwest Aviation,Midwest Aviation,ok,1224,0.998,100,views,wikidata
 airlines,TranStar Airlines,TranStar Airlines,ok,1200,0.998,100,views,wikidata
 airlines,Air Pennsylvania,Air Pennsylvania,ok,1200,0.998,100,views,wikidata
-airlines,Charter Air Transport,Charter Air Transport,ok,1176,0.998,100,views,wikidata
-airlines,Great Lakes Air,Great Lakes Air,ok,1176,0.999,100,views,wikidata
+airlines,Great Lakes Air,Great Lakes Air,ok,1176,0.998,100,views,wikidata
+airlines,Charter Air Transport,Charter Air Transport,ok,1176,0.999,100,views,wikidata
 airlines,Western,Western Airlines (2007),ok,1176,0.999,100,views,wikidata
 airlines,Regional Sky,Regional Sky,ok,1176,0.999,100,views,wikidata
 airlines,FS Air Service,FS Air Service,ok,1152,0.999,100,views,wikidata
@@ -543,9 +543,9 @@ airlines,Silver Air,Silver Air (Djibouti),ok,600,1.000,100,views,wikidata
 airlines,Midwest Airways,Midwest Airways,ok,600,1.000,100,views,wikidata
 airlines,Red Baron Airlines,Red Baron Airlines,ok,600,1.000,100,views,wikidata
 airlines,Golden Pacific Airlines,Golden Pacific Airlines (1969–1973),ok,576,1.000,100,views,wikidata
+airlines,People and Pets Dog Airlines,People and Pets Dog Airlines,ok,552,1.000,100,views,wikidata
 airlines,Westward Airways,Westward Airways (Nebraska),ok,552,1.000,100,views,wikidata
 airlines,Brower Airlines,Brower Airlines,ok,552,1.000,100,views,wikidata
-airlines,People and Pets Dog Airlines,People and Pets Dog Airlines,ok,552,1.000,100,views,wikidata
 airlines,Air North,Fort Yukon Air Service,ok,528,1.000,100,views,wikidata
 airlines,New England & Western Air Transportation Co.,New England & Western Air Transportation Co.,ok,504,1.000,100,views,wikidata
 airlines,KentuckySkies,KentuckySkies,ok,456,1.000,100,views,wikidata
@@ -646,6 +646,73 @@ amwords,Kindergarten,Kindergarten,hand tiers,,,100,hand,hand
 amwords,Dumpster,Dumpster,hand tiers,,,100,hand,hand
 amwords,Hood ornament,Hood ornament,hand tiers,,,100,hand,hand
 amwords,Cell,Cell,hand tiers,,,100,hand,hand
+astronauts,Neil Armstrong,Neil Armstrong,ok,3175992,0.000,10,views,hand
+astronauts,Buzz Aldrin,Buzz Aldrin,ok,2565552,0.113,10,views,hand
+astronauts,Mark Kelly,Mark Kelly,ok,1812720,0.204,10,views,hand
+astronauts,Jim Lovell,Jim Lovell,ok,1337232,0.269,25,views,hand
+astronauts,John Glenn,John Glenn,ok,1316232,0.316,25,views,hand
+astronauts,Kalpana Chawla,Kalpana Chawla,ok,1153896,0.363,25,views,hand
+astronauts,Sally Ride,Sally Ride,ok,1049592,0.404,25,views,hand
+astronauts,Jared Isaacman,Jared Isaacman,ok,966120,0.442,25,views,hand
+astronauts,Suni Williams,Sunita Williams,ok,856464,0.476,25,views,hand
+astronauts,Christa McAuliffe,Christa McAuliffe,ok,840360,0.507,40,views,hand
+astronauts,Michael Collins,Michael Collins (astronaut),ok,828984,0.536,40,views,hand
+astronauts,Gus Grissom,Gus Grissom,ok,768768,0.566,40,views,hand
+astronauts,Alan Shepard,Alan Shepard,ok,741048,0.593,40,views,hand
+astronauts,Jack Swigert,Jack Swigert,ok,574296,0.620,40,views,hand
+astronauts,Fred Haise,Fred Haise,ok,512136,0.640,40,views,hand
+astronauts,Mae Jemison,Mae Jemison,ok,447480,0.658,40,views,hand
+astronauts,Jose Hernandez,José M. Hernández,ok,442896,0.674,40,views,hand
+astronauts,Judith Resnik,Judith Resnik,ok,404280,0.690,40,views,hand
+astronauts,Scott Kelly,Scott Kelly (astronaut),ok,389880,0.704,60,views,hand
+astronauts,Ronald McNair,Ronald McNair,ok,378240,0.718,60,views,hand
+astronauts,Deke Slayton,Deke Slayton,ok,355704,0.732,60,views,hand
+astronauts,Ed White,Ed White (astronaut),ok,346944,0.744,60,views,hand
+astronauts,Gene Cernan,Gene Cernan,ok,332544,0.757,60,views,hand
+astronauts,Christina Koch,Christina Koch,ok,315960,0.769,60,views,hand
+astronauts,Harrison Schmitt,Harrison Schmitt,ok,306144,0.780,60,views,hand
+astronauts,John Young,John Young (astronaut),ok,287544,0.791,60,views,hand
+astronauts,Frank Borman,Frank Borman,ok,283824,0.801,60,views,hand
+astronauts,Ellison Onizuka,Ellison Onizuka,ok,271800,0.811,60,views,hand
+astronauts,Gordon Cooper,Gordon Cooper,ok,268584,0.821,60,views,hand
+astronauts,Dick Scobee,Dick Scobee,ok,249888,0.830,60,views,hand
+astronauts,Charles Duke,Charles Duke,ok,237120,0.839,60,views,hand
+astronauts,Reid Wiseman,Reid Wiseman,ok,236280,0.848,60,views,hand
+astronauts,David Scott,David Scott,ok,222600,0.856,80,views,hand
+astronauts,Wally Schirra,Wally Schirra,ok,220320,0.864,80,views,hand
+astronauts,Pete Conrad,Pete Conrad,ok,215256,0.872,80,views,hand
+astronauts,Bill Anders,William Anders,ok,213072,0.879,80,views,hand
+astronauts,Rick Husband,Rick Husband,ok,204048,0.887,80,views,hand
+astronauts,Laurel Clark,Laurel Clark,ok,181152,0.894,80,views,hand
+astronauts,Tom Stafford,Thomas P. Stafford,ok,173400,0.901,80,views,hand
+astronauts,Scott Carpenter,Scott Carpenter,ok,166728,0.907,80,views,hand
+astronauts,Edgar Mitchell,Edgar Mitchell,ok,156816,0.913,80,views,hand
+astronauts,Ellen Ochoa,Ellen Ochoa,ok,152856,0.918,80,views,hand
+astronauts,Alan Bean,Alan Bean,ok,145368,0.924,80,views,hand
+astronauts,William McCool,William C. McCool,ok,145344,0.929,80,views,hand
+astronauts,Michael Anderson,Michael P. Anderson,ok,130488,0.934,80,views,hand
+astronauts,Peggy Whitson,Peggy Whitson,ok,128784,0.939,80,views,hand
+astronauts,David Brown,David M. Brown,ok,123528,0.943,80,views,hand
+astronauts,James Irwin,James Irwin,ok,120960,0.948,80,views,hand
+astronauts,Jessica Meir,Jessica Meir,ok,118008,0.952,80,views,hand
+astronauts,Mike Massimino,Mike Massimino,ok,117288,0.956,80,views,hand
+astronauts,Eileen Collins,Eileen Collins,ok,115248,0.961,80,views,hand
+astronauts,Butch Wilmore,Barry Wilmore,ok,110832,0.965,80,views,hand
+astronauts,Guion Bluford,Guion Bluford,ok,100104,0.969,80,views,hand
+astronauts,Story Musgrave,Story Musgrave,ok,98880,0.972,80,views,hand
+astronauts,Ron Evans,Ronald Evans (astronaut),ok,95760,0.976,80,views,hand
+astronauts,Jim McDivitt,James McDivitt,ok,85752,0.979,80,views,hand
+astronauts,Rusty Schweickart,Rusty Schweickart,ok,77088,0.982,80,views,hand
+astronauts,Stuart Roosa,Stuart Roosa,ok,67968,0.985,80,views,hand
+astronauts,Al Worden,Alfred Worden,ok,59880,0.987,80,views,hand
+astronauts,Leland Melvin,Leland D. Melvin,ok,55944,0.989,80,views,hand
+astronauts,Stephanie Wilson,Stephanie Wilson,ok,52152,0.991,100,views,hand
+astronauts,Doug Hurley,Doug Hurley,ok,43872,0.993,100,views,hand
+astronauts,Shannon Lucid,Shannon Lucid,ok,42336,0.995,100,views,hand
+astronauts,Nicole Mann,Nicole Aunapu Mann,ok,39888,0.996,100,views,hand
+astronauts,Bob Behnken,Bob Behnken,ok,32760,0.998,100,views,hand
+astronauts,Jerry Ross,Jerry L. Ross,ok,28944,0.999,100,views,hand
+astronauts,Victor Glover,Victor Glover,ok,1272,1.000,100,views,hand
 atlantic,Florida,Florida,ok,3048888,0.000,10,views,hand
 atlantic,New York,New York (state),ok,2947968,0.099,10,views,hand
 atlantic,Massachusetts,Massachusetts,ok,2737392,0.195,10,views,hand
@@ -660,6 +727,86 @@ atlantic,Rhode Island,Rhode Island,ok,1889856,0.793,60,views,hand
 atlantic,New Hampshire,New Hampshire,ok,1525680,0.855,80,views,hand
 atlantic,Delaware,Delaware,ok,1487952,0.904,80,views,hand
 atlantic,South Carolina,South Carolina,ok,1462728,0.952,80,views,hand
+authors,Stephen King,Stephen King,ok,4975968,0.000,10,views,hand
+authors,Ernest Hemingway,Ernest Hemingway,ok,4623288,0.056,10,views,hand
+authors,Edgar Allan Poe,Edgar Allan Poe,ok,3416976,0.107,10,views,hand
+authors,George R. R. Martin,George R. R. Martin,ok,3296784,0.145,10,views,hand
+authors,Mark Twain,Mark Twain,ok,2929488,0.182,10,views,hand
+authors,Sylvia Plath,Sylvia Plath,ok,2705376,0.215,10,views,hand
+authors,Ayn Rand,Ayn Rand,ok,2442744,0.245,10,views,hand
+authors,Cormac McCarthy,Cormac McCarthy,ok,2395656,0.272,25,views,hand
+authors,Isaac Asimov,Isaac Asimov,ok,2371920,0.299,25,views,hand
+authors,Michael Crichton,Michael Crichton,ok,2233536,0.325,25,views,hand
+authors,Truman Capote,Truman Capote,ok,2100192,0.350,25,views,hand
+authors,F. Scott Fitzgerald,F. Scott Fitzgerald,ok,1995840,0.374,25,views,hand
+authors,James Baldwin,James Baldwin,ok,1925592,0.396,25,views,hand
+authors,Kurt Vonnegut,Kurt Vonnegut,ok,1791096,0.418,25,views,hand
+authors,John Steinbeck,John Steinbeck,ok,1788288,0.438,25,views,hand
+authors,Laura Ingalls Wilder,Laura Ingalls Wilder,ok,1726536,0.458,25,views,hand
+authors,Philip K. Dick,Philip K. Dick,ok,1641432,0.477,25,views,hand
+authors,Ursula K. Le Guin,Ursula K. Le Guin,ok,1527960,0.495,25,views,hand
+authors,Thomas Pynchon,Thomas Pynchon,ok,1494144,0.512,40,views,hand
+authors,Tom Clancy,Tom Clancy,ok,1420008,0.529,40,views,hand
+authors,William Faulkner,William Faulkner,ok,1385184,0.545,40,views,hand
+authors,Jack Kerouac,Jack Kerouac,ok,1377216,0.560,40,views,hand
+authors,Colleen Hoover,Colleen Hoover,ok,1356912,0.576,40,views,hand
+authors,Toni Morrison,Toni Morrison,ok,1356096,0.591,40,views,hand
+authors,John Grisham,John Grisham,ok,1274424,0.606,40,views,hand
+authors,J. D. Salinger,J. D. Salinger,ok,1261560,0.620,40,views,hand
+authors,Anne Rice,Anne Rice,ok,1240944,0.634,40,views,hand
+authors,Dan Brown,Dan Brown,ok,1215192,0.648,40,views,hand
+authors,Harper Lee,Harper Lee,ok,1183368,0.662,40,views,hand
+authors,Ray Bradbury,Ray Bradbury,ok,1128216,0.675,40,views,hand
+authors,Jack London,Jack London,ok,1109448,0.687,40,views,hand
+authors,Frank Herbert,Frank Herbert,ok,1028184,0.700,40,views,hand
+authors,James Patterson,James Patterson,ok,1003152,0.711,60,views,hand
+authors,Herman Melville,Herman Melville,ok,941376,0.722,60,views,hand
+authors,Octavia Butler,Octavia E. Butler,ok,940776,0.733,60,views,hand
+authors,Suzanne Collins,Suzanne Collins,ok,914952,0.743,60,views,hand
+authors,R. L. Stine,R. L. Stine,ok,852408,0.754,60,views,hand
+authors,Flannery O'Connor,Flannery O'Connor,ok,820464,0.763,60,views,hand
+authors,Louisa May Alcott,Louisa May Alcott,ok,808080,0.772,60,views,hand
+authors,Henry James,Henry James,ok,782784,0.781,60,views,hand
+authors,Philip Roth,Philip Roth,ok,736416,0.790,60,views,hand
+authors,L. Frank Baum,L. Frank Baum,ok,733176,0.798,60,views,hand
+authors,Nathaniel Hawthorne,Nathaniel Hawthorne,ok,731400,0.807,60,views,hand
+authors,Donna Tartt,Donna Tartt,ok,723336,0.815,60,views,hand
+authors,Larry McMurtry,Larry McMurtry,ok,713760,0.823,60,views,hand
+authors,Alice Walker,Alice Walker,ok,691512,0.831,60,views,hand
+authors,Upton Sinclair,Upton Sinclair,ok,673272,0.838,60,views,hand
+authors,Edith Wharton,Edith Wharton,ok,648288,0.846,60,views,hand
+authors,Nicholas Sparks,Nicholas Sparks,ok,645096,0.853,80,views,hand
+authors,Raymond Chandler,Raymond Chandler,ok,610488,0.860,80,views,hand
+authors,Harriet Beecher Stowe,Harriet Beecher Stowe,ok,575040,0.867,80,views,hand
+authors,Judy Blume,Judy Blume,ok,567960,0.874,80,views,hand
+authors,Zora Neale Hurston,Zora Neale Hurston,ok,558888,0.880,80,views,hand
+authors,Danielle Steel,Danielle Steel,ok,555672,0.886,80,views,hand
+authors,Barbara Kingsolver,Barbara Kingsolver,ok,552240,0.892,80,views,hand
+authors,Khaled Hosseini,Khaled Hosseini,ok,511176,0.899,80,views,hand
+authors,Washington Irving,Washington Irving,ok,510168,0.904,80,views,hand
+authors,Sinclair Lewis,Sinclair Lewis,ok,488616,0.910,80,views,hand
+authors,Dashiell Hammett,Dashiell Hammett,ok,475608,0.915,80,views,hand
+authors,John Irving,John Irving,ok,449832,0.921,80,views,hand
+authors,Don DeLillo,Don DeLillo,ok,442632,0.926,80,views,hand
+authors,Gillian Flynn,Gillian Flynn,ok,440304,0.931,80,views,hand
+authors,John Updike,John Updike,ok,434280,0.936,80,views,hand
+authors,Dean Koontz,Dean Koontz,ok,428568,0.940,80,views,hand
+authors,Margaret Mitchell,Margaret Mitchell,ok,411072,0.945,80,views,hand
+authors,Pearl S. Buck,Pearl S. Buck,ok,391536,0.950,80,views,hand
+authors,Jonathan Franzen,Jonathan Franzen,ok,389616,0.954,80,views,hand
+authors,Louis L'Amour,Louis L'Amour,ok,389496,0.959,80,views,hand
+authors,Saul Bellow,Saul Bellow,ok,347328,0.963,80,views,hand
+authors,Willa Cather,Willa Cather,ok,336696,0.967,80,views,hand
+authors,Jodi Picoult,Jodi Picoult,ok,331536,0.971,80,views,hand
+authors,James Fenimore Cooper,James Fenimore Cooper,ok,329784,0.974,80,views,hand
+authors,Richard Wright,Richard Wright (author),ok,299544,0.978,80,views,hand
+authors,Joseph Heller,Joseph Heller,ok,287232,0.981,80,views,hand
+authors,Amy Tan,Amy Tan,ok,271344,0.984,80,views,hand
+authors,Ralph Ellison,Ralph Ellison,ok,269664,0.988,80,views,hand
+authors,Carson McCullers,Carson McCullers,ok,249288,0.991,100,views,hand
+authors,Kate Chopin,Kate Chopin,ok,235488,0.993,100,views,hand
+authors,Mary Higgins Clark,Mary Higgins Clark,ok,188952,0.996,100,views,hand
+authors,Theodore Dreiser,Theodore Dreiser,ok,175656,0.998,100,views,hand
 beer,Samuel Adams,Samuel Adams,ok,923304,0.000,10,views,hand
 beer,Budweiser,Budweiser,ok,745560,0.100,10,views,hand
 beer,Sierra Nevada,Sierra Nevada,ok,638616,0.182,10,views,hand
@@ -1017,6 +1164,111 @@ beer,Metropolitan Lager Bier Brewery,Metropolitan Lager Bier Brewery,ok,216,1.00
 beer,Eberhardt & Ober Brewery,Eberhardt and Ober Brewery,ok,216,1.000,100,views,wikidata
 beer,Gnarly Cider Brewery,Gnarly Cider Brewery,ok,168,1.000,100,views,wikidata
 beer,Rhodell Brewery,Rhodell Brewery,ok,72,1.000,100,views,wikidata
+bestpicture,Oppenheimer,Oppenheimer (film),ok,6926064,0.000,10,views,hand
+bestpicture,The Godfather,The Godfather,ok,5798976,0.056,10,views,hand
+bestpicture,No Country for Old Men,No Country for Old Men,ok,4879224,0.104,10,views,hand
+bestpicture,Titanic,Titanic (1997 film),ok,4847616,0.143,10,views,hand
+bestpicture,Anora,Anora,ok,4591608,0.183,10,views,hand
+bestpicture,Gladiator,Gladiator (2000 film),ok,4033968,0.220,10,views,hand
+bestpicture,The Silence of the Lambs,The Silence of the Lambs (film),ok,3385128,0.253,25,views,hand
+bestpicture,The Departed,The Departed,ok,3273960,0.280,25,views,hand
+bestpicture,Schindler's List,Schindler's List,ok,3263184,0.307,25,views,hand
+bestpicture,Parasite,Parasite (2019 film),ok,3180624,0.334,25,views,hand
+bestpicture,Forrest Gump,Forrest Gump,ok,3163752,0.360,25,views,hand
+bestpicture,The Godfather Part II,The Godfather Part II,ok,3101688,0.385,25,views,hand
+bestpicture,Everything Everywhere All at Once,Everything Everywhere All at Once,ok,3086880,0.411,25,views,hand
+bestpicture,The Sound of Music,The Sound of Music (film),ok,2931264,0.436,25,views,hand
+bestpicture,Gone with the Wind,Gone with the Wind (film),ok,2769072,0.460,25,views,hand
+bestpicture,Green Book,Green Book (film),ok,2662536,0.482,25,views,hand
+bestpicture,Casablanca,Casablanca (film),ok,2323224,0.504,40,views,hand
+bestpicture,Lawrence of Arabia,Lawrence of Arabia (film),ok,2282544,0.523,40,views,hand
+bestpicture,American Beauty,American Beauty (1999 film),ok,2215056,0.541,40,views,hand
+bestpicture,One Flew Over the Cuckoo's Nest,One Flew Over the Cuckoo's Nest (film),ok,2180880,0.559,40,views,hand
+bestpicture,Braveheart,Braveheart,ok,1992552,0.577,40,views,hand
+bestpicture,The Deer Hunter,The Deer Hunter,ok,1862304,0.593,40,views,hand
+bestpicture,Rocky,Rocky,ok,1855680,0.608,40,views,hand
+bestpicture,Moonlight,Moonlight (2016 film),ok,1809384,0.623,40,views,hand
+bestpicture,12 Years a Slave,12 Years a Slave (film),ok,1789008,0.638,40,views,hand
+bestpicture,Amadeus,Amadeus (film),ok,1781784,0.653,40,views,hand
+bestpicture,The Lord of the Rings: The Return of the King,The Lord of the Rings: The Return of the King,ok,1690296,0.667,40,views,hand
+bestpicture,Crash,Crash (2004 film),ok,1631592,0.681,40,views,hand
+bestpicture,Rain Man,Rain Man,ok,1608600,0.694,40,views,hand
+bestpicture,Slumdog Millionaire,Slumdog Millionaire,ok,1607256,0.707,60,views,hand
+bestpicture,Million Dollar Baby,Million Dollar Baby,ok,1546992,0.720,60,views,hand
+bestpicture,The Shape of Water,The Shape of Water,ok,1525104,0.733,60,views,hand
+bestpicture,Unforgiven,Unforgiven,ok,1462704,0.745,60,views,hand
+bestpicture,Ben-Hur,Ben-Hur (1959 film),ok,1458936,0.757,60,views,hand
+bestpicture,Platoon,Platoon (film),ok,1426680,0.769,60,views,hand
+bestpicture,Birdman,Birdman (film),ok,1418496,0.781,60,views,hand
+bestpicture,Spotlight,Spotlight (film),ok,1344480,0.792,60,views,hand
+bestpicture,CODA,CODA (2021 film),ok,1336032,0.803,60,views,hand
+bestpicture,Midnight Cowboy,Midnight Cowboy,ok,1249440,0.814,60,views,hand
+bestpicture,West Side Story,West Side Story,ok,1212696,0.824,60,views,hand
+bestpicture,The King's Speech,The King's Speech,ok,1162272,0.834,60,views,hand
+bestpicture,Kramer vs. Kramer,Kramer vs. Kramer,ok,1106664,0.844,60,views,hand
+bestpicture,Terms of Endearment,Terms of Endearment,ok,1097952,0.853,80,views,hand
+bestpicture,Chicago,Chicago (2002 film),ok,1078272,0.862,80,views,hand
+bestpicture,Dances with Wolves,Dances With Wolves,ok,1058256,0.870,80,views,hand
+bestpicture,The Sting,The Sting,ok,983928,0.879,80,views,hand
+bestpicture,The Last Emperor,The Last Emperor,ok,954192,0.887,80,views,hand
+bestpicture,Nomadland,Nomadland,ok,929808,0.895,80,views,hand
+bestpicture,Gandhi,Gandhi (film),ok,922344,0.902,80,views,hand
+bestpicture,The French Connection,The French Connection (film),ok,917832,0.910,80,views,hand
+bestpicture,Out of Africa,Out of Africa (film),ok,881232,0.917,80,views,hand
+bestpicture,Chariots of Fire,Chariots of Fire,ok,839016,0.925,80,views,hand
+bestpicture,Shakespeare in Love,Shakespeare in Love,ok,809040,0.931,80,views,hand
+bestpicture,My Fair Lady,My Fair Lady (film),ok,768480,0.938,80,views,hand
+bestpicture,All About Eve,All About Eve,ok,728952,0.944,80,views,hand
+bestpicture,On the Waterfront,On the Waterfront,ok,723816,0.950,80,views,hand
+bestpicture,Annie Hall,Annie Hall,ok,681648,0.956,80,views,hand
+bestpicture,Ordinary People,Ordinary People,ok,666984,0.962,80,views,hand
+bestpicture,Driving Miss Daisy,Driving Miss Daisy,ok,657672,0.967,80,views,hand
+bestpicture,The Apartment,The Apartment,ok,648480,0.972,80,views,hand
+bestpicture,It Happened One Night,It Happened One Night,ok,527352,0.978,80,views,hand
+bestpicture,Patton,Patton (film),ok,511680,0.982,80,views,hand
+bestpicture,From Here to Eternity,From Here to Eternity,ok,511296,0.986,80,views,hand
+bestpicture,The Artist,The Artist (film),ok,460032,0.990,100,views,hand
+bestpicture,The Best Years of Our Lives,The Best Years of Our Lives,ok,455952,0.994,100,views,hand
+bestpicture,Argo,Argo,ok,166800,0.998,100,views,hand
+bestpicture,Wings,Wing,ok,103920,0.999,100,views,hand
+bestpicture,A Beautiful Mind,A Beautiful Mind,ok,8184,1.000,100,views,hand
+bigcities,New York,New York City,ok,10144056,0.000,10,views,hand
+bigcities,Los Angeles,Los Angeles,ok,5347632,0.126,10,views,hand
+bigcities,Washington,"Washington, D.C.",ok,5305872,0.192,10,views,hand
+bigcities,Chicago,Chicago,ok,4240824,0.257,25,views,hand
+bigcities,Seattle,Seattle,ok,3148848,0.310,25,views,hand
+bigcities,Philadelphia,Philadelphia,ok,3055368,0.349,25,views,hand
+bigcities,San Francisco,San Francisco,ok,3038208,0.387,25,views,hand
+bigcities,Boston,Boston,ok,3019656,0.424,25,views,hand
+bigcities,Las Vegas,Las Vegas,ok,2410896,0.462,25,views,hand
+bigcities,Detroit,Detroit,ok,2159952,0.492,25,views,hand
+bigcities,Houston,Houston,ok,2138664,0.518,40,views,hand
+bigcities,Nashville,"Nashville, Tennessee",ok,1951416,0.545,40,views,hand
+bigcities,Austin,"Austin, Texas",ok,1945584,0.569,40,views,hand
+bigcities,Phoenix,"Phoenix, Arizona",ok,1875648,0.593,40,views,hand
+bigcities,Baltimore,Baltimore,ok,1860792,0.616,40,views,hand
+bigcities,Portland,"Portland, Oregon",ok,1831776,0.639,40,views,hand
+bigcities,San Diego,San Diego,ok,1779024,0.662,40,views,hand
+bigcities,Charlotte,"Charlotte, North Carolina",ok,1777704,0.684,40,views,hand
+bigcities,Denver,Denver,ok,1691616,0.706,60,views,hand
+bigcities,Milwaukee,Milwaukee,ok,1690680,0.727,60,views,hand
+bigcities,Kansas City,"Kansas City, Missouri",ok,1679256,0.748,60,views,hand
+bigcities,Dallas,Dallas,ok,1675944,0.769,60,views,hand
+bigcities,Albuquerque,"Albuquerque, New Mexico",ok,1591632,0.789,60,views,hand
+bigcities,Jacksonville,"Jacksonville, Florida",ok,1436952,0.809,60,views,hand
+bigcities,Memphis,"Memphis, Tennessee",ok,1436088,0.827,60,views,hand
+bigcities,Indianapolis,Indianapolis,ok,1385664,0.845,60,views,hand
+bigcities,Columbus,"Columbus, Ohio",ok,1363752,0.862,80,views,hand
+bigcities,San Antonio,San Antonio,ok,1237224,0.879,80,views,hand
+bigcities,Sacramento,"Sacramento, California",ok,1232376,0.894,80,views,hand
+bigcities,San Jose,"San Jose, California",ok,1173840,0.909,80,views,hand
+bigcities,Louisville,"Louisville, Kentucky",ok,1107768,0.924,80,views,hand
+bigcities,Tucson,"Tucson, Arizona",ok,1082208,0.937,80,views,hand
+bigcities,Oklahoma City,Oklahoma City,ok,1027968,0.951,80,views,hand
+bigcities,El Paso,"El Paso, Texas",ok,1001760,0.964,80,views,hand
+bigcities,Fort Worth,"Fort Worth, Texas",ok,971112,0.976,80,views,hand
+bigcities,Fresno,"Fresno, California",ok,656808,0.988,80,views,hand
+bigcities,Mesa,"Mesa, Arizona",ok,311040,0.996,100,views,hand
 canada,Alaska,Alaska,ok,3799344,0.000,10,views,hand
 canada,Pennsylvania,Pennsylvania,ok,3003576,0.131,10,views,hand
 canada,New York,New York (state),ok,2947968,0.234,10,views,hand
@@ -1623,6 +1875,316 @@ cereal,Cruncheroos,Cruncheroos,ok,6456,0.997,100,views,wikidata
 cereal,Halfsies,Halfsies,ok,2544,0.999,100,views,wikidata
 cereal,Kream Krunch,Kream Krunch,ok,2424,0.999,100,views,wikidata
 cereal,Basic 4,,missing,0,,100,hand,hand
+chips,Wise,Wise (company),ok,699000,0.000,10,views,hand
+chips,Lay's,Lay's,ok,641544,0.182,10,views,hand
+chips,Ruffles,,disambiguation,0,,10,hand,hand
+chips,Cape Cod,Cape Cod,ok,626904,0.349,25,views,hand
+chips,Lay's Kettle Cooked,,missing,0,,25,hand,hand
+chips,Pringles,Pringles,ok,587736,0.513,40,views,hand
+chips,Jays,Jay,ok,271392,0.666,40,views,hand
+chips,Wavy Lay's,,missing,0,,40,hand,hand
+chips,Boulder Canyon,,disambiguation,0,,40,hand,hand
+chips,Deep River,,disambiguation,0,,40,hand,hand
+chips,Utz,Utz Brands,ok,217488,0.737,60,views,hand
+chips,Miss Vickie's,Miss Vickie's,ok,147984,0.794,60,views,hand
+chips,Kettle Brand,Kettle Foods,ok,102456,0.832,60,views,hand
+chips,Hawaiian,,no page (TITLES),0,,60,hand,hand
+chips,Martin's,,disambiguation,0,,60,hand,hand
+chips,Middleswarth,,missing,0,,60,hand,hand
+chips,Gibble's,,missing,0,,60,hand,hand
+chips,Dirty,Dirt,ok,83568,0.859,80,views,hand
+chips,Old Dutch,Old Dutch,ok,80256,0.881,80,views,hand
+chips,Sun Chips,Sun Chips,ok,72384,0.902,80,views,hand
+chips,Zapp's,Zapp's,ok,54792,0.920,80,views,hand
+chips,Charles Chips,Charles Chips,ok,47616,0.935,80,views,hand
+chips,Herr's,Herr's,ok,42336,0.947,80,views,hand
+chips,Lay's Stax,Lay's Stax,ok,34248,0.958,80,views,hand
+chips,Popchips,Popchips,ok,21384,0.967,80,views,hand
+chips,Better Made,Better Made Potato Chips,ok,19464,0.973,80,views,hand
+chips,Golden Flake,Golden Flake,ok,18864,0.978,80,views,hand
+chips,Terra,Terra (company),ok,17592,0.983,80,views,hand
+chips,Mike-sell's,Mikesell's,ok,17256,0.987,80,views,hand
+chips,Ballreich's,,missing,0,,80,hand,hand
+chips,Snyder of Berlin,Utz Brands,shares page with Utz,0,,80,hand,hand
+chips,Kitchen Cooked,,missing,0,,80,hand,hand
+chips,Baked Lay's,,missing,0,,80,hand,hand
+chips,Grippo's,Grippo's,ok,14928,0.992,100,views,hand
+chips,Uncle Ray's,Uncle Ray's,ok,9576,0.996,100,views,hand
+chips,Good Health,Good Health,ok,5664,0.998,100,views,hand
+chips,Route 11,List of highways numbered 11,ok,1560,1.000,100,views,hand
+civilwar,Gettysburg,Battle of Gettysburg,ok,1921728,0.000,10,views,hand
+civilwar,Antietam,Battle of Antietam,ok,1284480,0.153,10,views,hand
+civilwar,Shiloh,Battle of Shiloh,ok,694248,0.256,25,views,hand
+civilwar,Bull Run,First Battle of Bull Run,ok,640752,0.311,25,views,hand
+civilwar,Appomattox,Battle of Appomattox Court House,ok,454416,0.362,25,views,hand
+civilwar,Fort Sumter,Battle of Fort Sumter,ok,426840,0.398,25,views,hand
+civilwar,Chickamauga,Battle of Chickamauga,ok,415944,0.432,25,views,hand
+civilwar,Chancellorsville,Battle of Chancellorsville,ok,408960,0.465,25,views,hand
+civilwar,Vicksburg,Siege of Vicksburg,ok,369816,0.498,25,views,hand
+civilwar,Fredericksburg,Battle of Fredericksburg,ok,349656,0.528,40,views,hand
+civilwar,The Wilderness,Battle of the Wilderness,ok,329376,0.555,40,views,hand
+civilwar,Cold Harbor,Battle of Cold Harbor,ok,288384,0.582,40,views,hand
+civilwar,Petersburg,Siege of Petersburg,ok,288168,0.605,40,views,hand
+civilwar,Hampton Roads,Battle of Hampton Roads,ok,228504,0.628,40,views,hand
+civilwar,Fort Wagner,Second Battle of Fort Wagner,ok,193824,0.646,40,views,hand
+civilwar,Franklin,Battle of Franklin,ok,193800,0.661,40,views,hand
+civilwar,Spotsylvania,Battle of Spotsylvania Court House,ok,183336,0.677,40,views,hand
+civilwar,Atlanta,Battle of Atlanta,ok,158448,0.691,40,views,hand
+civilwar,Stones River,Battle of Stones River,ok,157752,0.704,60,views,hand
+civilwar,Seven Days,Seven Days Battles,ok,145152,0.717,60,views,hand
+civilwar,Nashville,Battle of Nashville,ok,141120,0.728,60,views,hand
+civilwar,Fort Donelson,Battle of Fort Donelson,ok,125832,0.739,60,views,hand
+civilwar,Fort Pillow,Battle of Fort Pillow,ok,123312,0.749,60,views,hand
+civilwar,Pea Ridge,Battle of Pea Ridge,ok,119568,0.759,60,views,hand
+civilwar,Mobile Bay,Battle of Mobile Bay,ok,119328,0.769,60,views,hand
+civilwar,Glorieta Pass,Battle of Glorieta Pass,ok,117072,0.778,60,views,hand
+civilwar,Palmito Ranch,Battle of Palmito Ranch,ok,114240,0.788,60,views,hand
+civilwar,Wilson's Creek,Battle of Wilson's Creek,ok,110904,0.797,60,views,hand
+civilwar,Perryville,Battle of Perryville,ok,100368,0.806,60,views,hand
+civilwar,New Orleans,Capture of New Orleans,ok,92640,0.814,60,views,hand
+civilwar,Bentonville,Battle of Bentonville,ok,89544,0.821,60,views,hand
+civilwar,South Mountain,Battle of South Mountain,ok,88488,0.828,60,views,hand
+civilwar,Corinth,Siege of Corinth,ok,84816,0.835,60,views,hand
+civilwar,Seven Pines,Battle of Seven Pines,ok,84024,0.842,60,views,hand
+civilwar,Harpers Ferry,Battle of Harpers Ferry,ok,80400,0.849,60,views,hand
+civilwar,Chattanooga,Chattanooga campaign,ok,79872,0.855,80,views,hand
+civilwar,Five Forks,Battle of Five Forks,ok,79056,0.861,80,views,hand
+civilwar,Kennesaw Mountain,Battle of Kennesaw Mountain,ok,76440,0.868,80,views,hand
+civilwar,Malvern Hill,Battle of Malvern Hill,ok,76176,0.874,80,views,hand
+civilwar,Olustee,Battle of Olustee,ok,73776,0.880,80,views,hand
+civilwar,Fort Henry,Battle of Fort Henry,ok,71760,0.886,80,views,hand
+civilwar,Cedar Creek,Battle of Cedar Creek,ok,68496,0.891,80,views,hand
+civilwar,Yellow Tavern,Battle of Yellow Tavern,ok,66816,0.897,80,views,hand
+civilwar,Port Hudson,Siege of Port Hudson,ok,62112,0.902,80,views,hand
+civilwar,Ball's Bluff,Battle of Ball's Bluff,ok,61584,0.907,80,views,hand
+civilwar,Brandy Station,Battle of Brandy Station,ok,58224,0.912,80,views,hand
+civilwar,Valverde,Battle of Valverde,ok,51024,0.917,80,views,hand
+civilwar,Westport,Battle of Westport,ok,50760,0.921,80,views,hand
+civilwar,Picacho Pass,Battle of Picacho Pass,ok,47592,0.925,80,views,hand
+civilwar,North Anna,Battle of North Anna,ok,46944,0.929,80,views,hand
+civilwar,Fort Stevens,Battle of Fort Stevens,ok,46200,0.932,80,views,hand
+civilwar,Gaines' Mill,Battle of Gaines' Mill,ok,45144,0.936,80,views,hand
+civilwar,Monocacy,Battle of Monocacy,ok,45048,0.940,80,views,hand
+civilwar,Sailor's Creek,Battle of Sailor's Creek,ok,44712,0.943,80,views,hand
+civilwar,Champion Hill,Battle of Champion Hill,ok,43824,0.947,80,views,hand
+civilwar,Cedar Mountain,Battle of Cedar Mountain,ok,43248,0.950,80,views,hand
+civilwar,Mill Springs,Battle of Mill Springs,ok,42960,0.954,80,views,hand
+civilwar,Cross Keys,Battle of Cross Keys,ok,41856,0.957,80,views,hand
+civilwar,Big Bethel,Battle of Big Bethel,ok,35016,0.961,80,views,hand
+civilwar,Resaca,Battle of Resaca,ok,34584,0.963,80,views,hand
+civilwar,Trevilian Station,Battle of Trevilian Station,ok,33960,0.966,80,views,hand
+civilwar,Iuka,Battle of Iuka,ok,32376,0.969,80,views,hand
+civilwar,Peachtree Creek,Battle of Peachtree Creek,ok,31536,0.971,80,views,hand
+civilwar,Mansfield,Battle of Mansfield,ok,30768,0.974,80,views,hand
+civilwar,Jonesboro,Battle of Jonesborough,ok,28464,0.976,80,views,hand
+civilwar,Mine Run,Battle of Mine Run,ok,27192,0.979,80,views,hand
+civilwar,Honey Springs,Battle of Honey Springs,ok,26544,0.981,80,views,hand
+civilwar,Spring Hill,Battle of Spring Hill,ok,26016,0.983,80,views,hand
+civilwar,Winchester,First Battle of Winchester,ok,22104,0.985,80,views,hand
+civilwar,Drewry's Bluff,Battle of Drewry's Bluff,ok,21768,0.987,80,views,hand
+civilwar,Fort Fisher,First Battle of Fort Fisher,ok,20952,0.988,80,views,hand
+civilwar,Big Black River,Battle of Big Black River Bridge,ok,20712,0.990,100,views,hand
+civilwar,Fisher's Hill,Battle of Fisher's Hill,ok,20568,0.992,100,views,hand
+civilwar,Port Republic,Battle of Port Republic,ok,20376,0.993,100,views,hand
+civilwar,Front Royal,Battle of Front Royal,ok,18336,0.995,100,views,hand
+civilwar,Ringgold Gap,Battle of Ringgold Gap,ok,17088,0.996,100,views,hand
+civilwar,Allatoona,Battle of Allatoona,ok,16896,0.998,100,views,hand
+civilwar,Crater,Battle of Crater,ok,9624,0.999,100,views,hand
+civilwar,Kernstown,Battle of Kernstown,ok,408,1.000,100,views,hand
+colonies,Pennsylvania,Pennsylvania,ok,3003576,0.000,10,views,hand
+colonies,New York,New York (state),ok,2947968,0.104,10,views,hand
+colonies,Massachusetts,Massachusetts,ok,2737392,0.207,10,views,hand
+colonies,New Jersey,New Jersey,ok,2569704,0.302,25,views,hand
+colonies,Georgia,Georgia (U.S. state),ok,2431608,0.391,25,views,hand
+colonies,North Carolina,North Carolina,ok,2358696,0.476,25,views,hand
+colonies,Virginia,Virginia,ok,2322504,0.558,40,views,hand
+colonies,Connecticut,Connecticut,ok,2028600,0.639,40,views,hand
+colonies,Maryland,Maryland,ok,1997088,0.709,60,views,hand
+colonies,Rhode Island,Rhode Island,ok,1889856,0.779,60,views,hand
+colonies,New Hampshire,New Hampshire,ok,1525680,0.844,60,views,hand
+colonies,Delaware,Delaware,ok,1487952,0.897,80,views,hand
+colonies,South Carolina,South Carolina,ok,1462728,0.949,80,views,hand
+cookies,Oreo,Oreo,ok,,,10,hand,hand
+cookies,Chips Ahoy!,Chips Ahoy!,ok,,,10,hand,hand
+cookies,Nutter Butter,Nutter Butter,ok,,,10,hand,hand
+cookies,Fig Newtons,Newtons (cookie),ok,,,10,hand,hand
+cookies,Nilla Wafers,Nilla Wafers,ok,,,10,hand,hand
+cookies,Thin Mints,,disambiguation,,,25,hand,hand
+cookies,Milano,Milano (cookie),ok,,,25,hand,hand
+cookies,Famous Amos,Famous Amos,ok,,,25,hand,hand
+cookies,Keebler Fudge Stripes,,missing,,,25,hand,hand
+cookies,Samoas,Girl Scout Cookies,ok,,,25,hand,hand
+cookies,Pecan Sandies,,missing,,,40,hand,hand
+cookies,Teddy Grahams,Teddy Grahams,ok,,,40,hand,hand
+cookies,Animal Crackers,,disambiguation,,,40,hand,hand
+cookies,Vienna Fingers,Vienna Fingers,ok,,,40,hand,hand
+cookies,E.L. Fudge,E.L. Fudge,ok,,,40,hand,hand
+cookies,Lorna Doone,Lorna Doone (cookie),ok,,,40,hand,hand
+cookies,Chips Deluxe,Chips Deluxe,ok,,,40,hand,hand
+cookies,Oatmeal Creme Pies,,missing,,,60,hand,hand
+cookies,Tagalongs,Girl Scout Cookies,shares page with Samoas,,,60,hand,hand
+cookies,Do-si-dos,,missing,,,60,hand,hand
+cookies,Lofthouse,,disambiguation,,,60,hand,hand
+cookies,Tate's,,missing,,,60,hand,hand
+cookies,Chessmen,Chess piece,ok,,,60,hand,hand
+cookies,Archway,,disambiguation,,,60,hand,hand
+cookies,Mother's Circus Animals,,missing,,,80,hand,hand
+cookies,Hydrox,Hydrox,ok,,,80,hand,hand
+cookies,Mallomars,Chocolate-coated marshmallow treats,ok,,,80,hand,hand
+cookies,Pinwheels,,disambiguation,,,80,hand,hand
+cookies,Soft Batch,,missing,,,80,hand,hand
+cookies,Grandma's,Frito-Lay,ok,,,80,hand,hand
+cookies,SnackWell's,SnackWell's,ok,,,80,hand,hand
+cookies,Iced Oatmeal,,missing,,,100,hand,hand
+cookies,Keebler Grasshopper,,missing,,,100,hand,hand
+cookies,Nabisco Social Tea,,missing,,,100,hand,hand
+cookies,Biscos,,missing,,,100,hand,hand
+country,Taylor Swift,Taylor Swift,ok,13249728,0.000,10,views,hand
+country,Dolly Parton,Dolly Parton,ok,6033144,0.100,10,views,hand
+country,Jelly Roll,Jelly Roll (singer),ok,5291328,0.145,10,views,hand
+country,Johnny Cash,Johnny Cash,ok,5192784,0.185,10,views,hand
+country,Willie Nelson,Willie Nelson,ok,4871784,0.224,10,views,hand
+country,Morgan Wallen,Morgan Wallen,ok,4197432,0.260,25,views,hand
+country,Reba McEntire,Reba McEntire,ok,3846960,0.292,25,views,hand
+country,Lainey Wilson,Lainey Wilson,ok,3763992,0.321,25,views,hand
+country,Kris Kristofferson,Kris Kristofferson,ok,3563952,0.349,25,views,hand
+country,John Denver,John Denver,ok,3420288,0.376,25,views,hand
+country,Shania Twain,Shania Twain,ok,2804400,0.402,25,views,hand
+country,Billy Ray Cyrus,Billy Ray Cyrus,ok,2695776,0.423,25,views,hand
+country,Zach Bryan,Zach Bryan,ok,2485248,0.443,25,views,hand
+country,Keith Urban,Keith Urban,ok,2428536,0.462,25,views,hand
+country,Carrie Underwood,Carrie Underwood,ok,2393712,0.480,25,views,hand
+country,Tim McGraw,Tim McGraw,ok,2323080,0.498,25,views,hand
+country,Toby Keith,Toby Keith,ok,2283384,0.515,40,views,hand
+country,LeAnn Rimes,LeAnn Rimes,ok,2261304,0.532,40,views,hand
+country,Waylon Jennings,Waylon Jennings,ok,2078304,0.549,40,views,hand
+country,Kenny Rogers,Kenny Rogers,ok,2038944,0.565,40,views,hand
+country,Blake Shelton,Blake Shelton,ok,1940712,0.580,40,views,hand
+country,Chris Stapleton,Chris Stapleton,ok,1720824,0.595,40,views,hand
+country,Garth Brooks,Garth Brooks,ok,1714512,0.608,40,views,hand
+country,June Carter Cash,June Carter Cash,ok,1691592,0.621,40,views,hand
+country,George Strait,George Strait,ok,1667280,0.634,40,views,hand
+country,Randy Travis,Randy Travis,ok,1654776,0.646,40,views,hand
+country,Faith Hill,Faith Hill,ok,1649856,0.659,40,views,hand
+country,Hank Williams,Hank Williams,ok,1629240,0.671,40,views,hand
+country,Vince Gill,Vince Gill,ok,1621392,0.683,40,views,hand
+country,Kacey Musgraves,Kacey Musgraves,ok,1611912,0.695,40,views,hand
+country,Glen Campbell,Glen Campbell,ok,1575960,0.707,60,views,hand
+country,Patsy Cline,Patsy Cline,ok,1554576,0.719,60,views,hand
+country,Alan Jackson,Alan Jackson,ok,1521576,0.731,60,views,hand
+country,Loretta Lynn,Loretta Lynn,ok,1458312,0.742,60,views,hand
+country,Luke Combs,Luke Combs,ok,1402872,0.753,60,views,hand
+country,Kenny Chesney,Kenny Chesney,ok,1388256,0.764,60,views,hand
+country,Dwight Yoakam,Dwight Yoakam,ok,1328472,0.774,60,views,hand
+country,Miranda Lambert,Miranda Lambert,ok,1324920,0.784,60,views,hand
+country,Luke Bryan,Luke Bryan,ok,1276512,0.794,60,views,hand
+country,Lyle Lovett,Lyle Lovett,ok,1170288,0.804,60,views,hand
+country,Sturgill Simpson,Sturgill Simpson,ok,1161936,0.813,60,views,hand
+country,Darius Rucker,Darius Rucker,ok,1137480,0.821,60,views,hand
+country,Emmylou Harris,Emmylou Harris,ok,1128096,0.830,60,views,hand
+country,Wynonna Judd,Wynonna Judd,ok,1088736,0.838,60,views,hand
+country,The Chicks,The Chicks,ok,1068792,0.847,60,views,hand
+country,Brad Paisley,Brad Paisley,ok,1061256,0.855,80,views,hand
+country,Merle Haggard,Merle Haggard,ok,1051368,0.863,80,views,hand
+country,Tammy Wynette,Tammy Wynette,ok,1051368,0.871,80,views,hand
+country,Tyler Childers,Tyler Childers,ok,938688,0.878,80,views,hand
+country,Jason Aldean,Jason Aldean,ok,921672,0.886,80,views,hand
+country,Maren Morris,Maren Morris,ok,899040,0.892,80,views,hand
+country,Kane Brown,Kane Brown,ok,860640,0.899,80,views,hand
+country,Conway Twitty,Conway Twitty,ok,776616,0.906,80,views,hand
+country,Gene Autry,Gene Autry,ok,758328,0.912,80,views,hand
+country,Trisha Yearwood,Trisha Yearwood,ok,681792,0.917,80,views,hand
+country,Eric Church,Eric Church,ok,678048,0.922,80,views,hand
+country,Brooks & Dunn,Brooks & Dunn,ok,672000,0.927,80,views,hand
+country,Lady A,Lady A,ok,652752,0.933,80,views,hand
+country,Brenda Lee,Brenda Lee,ok,641088,0.937,80,views,hand
+country,Roy Rogers,Roy Rogers,ok,635520,0.942,80,views,hand
+country,Gretchen Wilson,Gretchen Wilson,ok,596832,0.947,80,views,hand
+country,Rascal Flatts,Rascal Flatts,ok,571800,0.951,80,views,hand
+country,Clint Black,Clint Black,ok,548064,0.956,80,views,hand
+country,Thomas Rhett,Thomas Rhett,ok,521424,0.960,80,views,hand
+country,Travis Tritt,Travis Tritt,ok,519744,0.964,80,views,hand
+country,Buck Owens,Buck Owens,ok,508824,0.968,80,views,hand
+country,Alabama,Alabama (band),ok,505944,0.972,80,views,hand
+country,Sara Evans,Sara Evans,ok,479952,0.975,80,views,hand
+country,Charley Pride,Charley Pride,ok,474816,0.979,80,views,hand
+country,Martina McBride,Martina McBride,ok,450696,0.983,80,views,hand
+country,Florida Georgia Line,Florida Georgia Line,ok,384024,0.986,80,views,hand
+country,Dierks Bentley,Dierks Bentley,ok,369000,0.989,80,views,hand
+country,The Judds,The Judds,ok,308784,0.992,100,views,hand
+country,Jo Dee Messina,Jo Dee Messina,ok,294960,0.994,100,views,hand
+country,Lee Ann Womack,Lee Ann Womack,ok,259320,0.996,100,views,hand
+country,Jimmie Rodgers,Jimmie Rodgers,ok,256512,0.998,100,views,hand
+dempresidents,Barack Obama,Barack Obama,ok,13347768,0.000,10,views,hand
+dempresidents,John F Kennedy,John F. Kennedy,ok,11676288,0.152,10,views,hand
+dempresidents,Joe Biden,Joe Biden,ok,9712968,0.285,25,views,hand
+dempresidents,Franklin D Roosevelt,Franklin D. Roosevelt,ok,9422304,0.396,25,views,hand
+dempresidents,Bill Clinton,Bill Clinton,ok,7831776,0.503,40,views,hand
+dempresidents,Jimmy Carter,Jimmy Carter,ok,5779632,0.592,40,views,hand
+dempresidents,Lyndon B Johnson,Lyndon B. Johnson,ok,5523912,0.658,40,views,hand
+dempresidents,Harry Truman,Harry S. Truman,ok,4754376,0.721,60,views,hand
+dempresidents,Andrew Jackson,Andrew Jackson,ok,3738384,0.775,60,views,hand
+dempresidents,Woodrow Wilson,Woodrow Wilson,ok,3409872,0.817,60,views,hand
+dempresidents,Grover Cleveland,Grover Cleveland,ok,2987904,0.856,80,views,hand
+dempresidents,Andrew Johnson,Andrew Johnson,ok,2238312,0.890,80,views,hand
+dempresidents,James Buchanan,James Buchanan,ok,2237760,0.916,80,views,hand
+dempresidents,Martin Van Buren,Martin Van Buren,ok,1908528,0.941,80,views,hand
+dempresidents,James K Polk,James K. Polk,ok,1737096,0.963,80,views,hand
+dempresidents,Franklin Pierce,Franklin Pierce,ok,1511184,0.983,80,views,hand
+disneyfilms,Zootopia 2,Zootopia 2,ok,3741168,0.000,10,views,hand
+disneyfilms,Dinosaur,Dinosaur,ok,3029616,0.061,10,views,hand
+disneyfilms,The Lion King,The Lion King,ok,2432640,0.111,10,views,hand
+disneyfilms,Moana,Moana (2016 film),ok,2377680,0.151,10,views,hand
+disneyfilms,Moana 2,Moana 2,ok,2162544,0.190,10,views,hand
+disneyfilms,Zootopia,Zootopia,ok,2004048,0.226,10,views,hand
+disneyfilms,Lilo & Stitch,Lilo & Stitch,ok,1911096,0.259,25,views,hand
+disneyfilms,Frozen,Frozen (2013 film),ok,1891800,0.290,25,views,hand
+disneyfilms,Encanto,Encanto,ok,1726248,0.321,25,views,hand
+disneyfilms,Tangled,Tangled,ok,1674552,0.350,25,views,hand
+disneyfilms,Beauty and the Beast,Beauty and the Beast (1991 film),ok,1436232,0.377,25,views,hand
+disneyfilms,Mulan,Mulan (1998 film),ok,1430424,0.401,25,views,hand
+disneyfilms,Aladdin,Aladdin (1992 Disney film),ok,1379328,0.424,25,views,hand
+disneyfilms,Hercules,Hercules (1997 film),ok,1360848,0.447,25,views,hand
+disneyfilms,The Princess and the Frog,The Princess and the Frog,ok,1259448,0.469,25,views,hand
+disneyfilms,Atlantis: The Lost Empire,Atlantis: The Lost Empire,ok,1257792,0.490,25,views,hand
+disneyfilms,Big Hero 6,Big Hero 6 (film),ok,1252344,0.511,40,views,hand
+disneyfilms,The Little Mermaid,The Little Mermaid (1989 film),ok,1251120,0.531,40,views,hand
+disneyfilms,The Emperor's New Groove,The Emperor's New Groove,ok,1160352,0.552,40,views,hand
+disneyfilms,Fantasia,Fantasia (1940 film),ok,1101984,0.571,40,views,hand
+disneyfilms,Tarzan,Tarzan (1999 film),ok,1063608,0.589,40,views,hand
+disneyfilms,Frozen II,Frozen 2,ok,1047960,0.606,40,views,hand
+disneyfilms,Treasure Planet,Treasure Planet,ok,1026144,0.624,40,views,hand
+disneyfilms,Pocahontas,Pocahontas (1995 film),ok,1024248,0.641,40,views,hand
+disneyfilms,Meet the Robinsons,Meet the Robinsons,ok,981120,0.657,40,views,hand
+disneyfilms,The Jungle Book,The Jungle Book (1967 film),ok,969672,0.673,40,views,hand
+disneyfilms,Wish,Wish (film),ok,939048,0.689,40,views,hand
+disneyfilms,Wreck-It Ralph,Wreck-It Ralph,ok,932232,0.705,60,views,hand
+disneyfilms,The Hunchback of Notre Dame,The Hunchback of Notre-Dame,ok,932184,0.720,60,views,hand
+disneyfilms,The Fox and the Hound,The Fox and the Hound,ok,911664,0.735,60,views,hand
+disneyfilms,The Aristocats,The Aristocats,ok,909984,0.750,60,views,hand
+disneyfilms,101 Dalmatians,One Hundred and One Dalmatians,ok,907224,0.765,60,views,hand
+disneyfilms,Sleeping Beauty,Sleeping Beauty (1959 film),ok,862560,0.780,60,views,hand
+disneyfilms,Raya and the Last Dragon,Raya and the Last Dragon,ok,860640,0.794,60,views,hand
+disneyfilms,Pinocchio,Pinocchio (1940 film),ok,815448,0.809,60,views,hand
+disneyfilms,Bambi,Bambi,ok,807576,0.822,60,views,hand
+disneyfilms,Brother Bear,Brother Bear,ok,756840,0.835,60,views,hand
+disneyfilms,The Black Cauldron,The Black Cauldron (film),ok,744264,0.848,60,views,hand
+disneyfilms,Lady and the Tramp,Lady and the Tramp,ok,733056,0.860,80,views,hand
+disneyfilms,Ralph Breaks the Internet,Ralph Breaks the Internet,ok,712272,0.872,80,views,hand
+disneyfilms,Cinderella,Cinderella (1950 film),ok,681600,0.884,80,views,hand
+disneyfilms,Robin Hood,Robin Hood (1973 film),ok,661440,0.895,80,views,hand
+disneyfilms,Peter Pan,Peter Pan (1953 film),ok,656904,0.906,80,views,hand
+disneyfilms,Oliver & Company,Oliver & Company,ok,651744,0.917,80,views,hand
+disneyfilms,Bolt,Bolt (2008 film),ok,650832,0.927,80,views,hand
+disneyfilms,Strange World,Strange World (film),ok,620184,0.938,80,views,hand
+disneyfilms,Alice in Wonderland,Alice in Wonderland (1951 film),ok,612144,0.948,80,views,hand
+disneyfilms,Dumbo,Dumbo,ok,588960,0.958,80,views,hand
+disneyfilms,The Rescuers,The Rescuers,ok,579456,0.968,80,views,hand
+disneyfilms,The Great Mouse Detective,The Great Mouse Detective,ok,510816,0.977,80,views,hand
+disneyfilms,The Sword in the Stone,The Sword in the Stone (1963 film),ok,495432,0.986,80,views,hand
+disneyfilms,Chicken Little,Henny Penny,ok,246576,0.994,100,views,hand
+disneyfilms,Home on the Range,Home on the Range,ok,119952,0.998,100,views,hand
+disneyfilms,Snow White and the Seven Dwarfs,Snow White and the Seven Dwarfs (film),ok,144,1.000,100,views,hand
 dogs,American Bully,American Bully,ok,1017504,0.000,10,views,wikidata
 dogs,Australian Shepherd,Australian Shepherd,ok,952896,0.096,10,views,wikidata
 dogs,American Pit Bull Terrier,American Pit Bull Terrier,ok,950760,0.186,10,views,wikidata
@@ -1670,6 +2232,56 @@ dogs,Morkie,Morkie,ok,5424,0.999,100,views,wikidata
 dogs,Shiloh Shepherd,Shiloh Shepherd dog,ok,2472,1.000,100,views,wikidata
 dogs,Leavitt Bulldog,Leavitt Bulldog,ok,1032,1.000,100,views,wikidata
 dogs,Zuchon,Zuchon,ok,864,1.000,100,views,wikidata
+elvis,Can't Help Falling in Love,Can't Help Falling in Love,ok,593928,0.000,10,views,hand
+elvis,Always on My Mind,Always on My Mind,ok,549072,0.139,10,views,hand
+elvis,Hound Dog,Hound Dog (song),ok,270648,0.268,25,views,hand
+elvis,Suspicious Minds,Suspicious Minds,ok,250464,0.331,25,views,hand
+elvis,A Little Less Conversation,A Little Less Conversation,ok,165168,0.390,25,views,hand
+elvis,Heartbreak Hotel,Heartbreak Hotel,ok,164664,0.429,25,views,hand
+elvis,Jailhouse Rock,Jailhouse Rock (song),ok,159120,0.467,25,views,hand
+elvis,Blue Suede Shoes,Blue Suede Shoes,ok,151680,0.505,40,views,hand
+elvis,In the Ghetto,In the Ghetto,ok,126792,0.540,40,views,hand
+elvis,Burning Love,Burning Love,ok,125040,0.570,40,views,hand
+elvis,If I Can Dream,If I Can Dream,ok,118968,0.599,40,views,hand
+elvis,It's Now or Never,It's Now or Never (song),ok,111264,0.627,40,views,hand
+elvis,That's All Right,That's All Right,ok,105072,0.653,40,views,hand
+elvis,Love Me Tender,Love Me Tender (song),ok,98040,0.678,40,views,hand
+elvis,Polk Salad Annie,Polk Salad Annie,ok,85128,0.701,60,views,hand
+elvis,Don't Be Cruel,Don't Be Cruel,ok,83136,0.721,60,views,hand
+elvis,All Shook Up,All Shook Up,ok,71640,0.740,60,views,hand
+elvis,Are You Lonesome Tonight?,Are You Lonesome Tonight?,ok,68808,0.757,60,views,hand
+elvis,Viva Las Vegas,Viva Las Vegas (song),ok,65064,0.773,60,views,hand
+elvis,An American Trilogy,An American Trilogy,ok,62352,0.789,60,views,hand
+elvis,Devil in Disguise,(You're the) Devil in Disguise,ok,61752,0.803,60,views,hand
+elvis,Return to Sender,Return to Sender (song),ok,60696,0.818,60,views,hand
+elvis,Kentucky Rain,Kentucky Rain,ok,47832,0.832,60,views,hand
+elvis,Blue Moon of Kentucky,Blue Moon of Kentucky,ok,44664,0.843,60,views,hand
+elvis,Mystery Train,Mystery Train,ok,44232,0.854,80,views,hand
+elvis,Little Sister,Little Sister (Elvis Presley song),ok,41760,0.864,80,views,hand
+elvis,Way Down,Way Down,ok,40656,0.874,80,views,hand
+elvis,Wooden Heart,Wooden Heart,ok,40296,0.883,80,views,hand
+elvis,Crying in the Chapel,Crying in the Chapel,ok,38376,0.893,80,views,hand
+elvis,Blue Christmas,Blue Christmas (song),ok,37536,0.902,80,views,hand
+elvis,Promised Land,Promised Land (Chuck Berry song),ok,35040,0.911,80,views,hand
+elvis,(Marie's the Name) His Latest Flame,(Marie's the Name) His Latest Flame,ok,33480,0.919,80,views,hand
+elvis,Trouble,Trouble (Elvis Presley song),ok,33192,0.927,80,views,hand
+elvis,Teddy Bear,(Let Me Be Your) Teddy Bear,ok,31080,0.934,80,views,hand
+elvis,Stuck on You,Stuck on You (Elvis Presley song),ok,27000,0.942,80,views,hand
+elvis,Surrender,Surrender (Elvis Presley song),ok,23520,0.948,80,views,hand
+elvis,Hard Headed Woman,Hard Headed Woman,ok,22896,0.954,80,views,hand
+elvis,Good Luck Charm,Good Luck Charm,ok,20160,0.959,80,views,hand
+elvis,A Big Hunk o' Love,A Big Hunk o' Love,ok,20040,0.964,80,views,hand
+elvis,Moody Blue,Moody Blue (song),ok,18912,0.968,80,views,hand
+elvis,Rubberneckin',Rubberneckin',ok,17400,0.973,80,views,hand
+elvis,Too Much,Too Much (Elvis Presley song),ok,15648,0.977,80,views,hand
+elvis,Bossa Nova Baby,Bossa Nova Baby,ok,14136,0.981,80,views,hand
+elvis,Wear My Ring Around Your Neck,Wear My Ring Around Your Neck,ok,13416,0.984,80,views,hand
+elvis,She's Not You,She's Not You,ok,12984,0.987,80,views,hand
+elvis,Separate Ways,Separate Ways (Elvis Presley song),ok,10608,0.990,100,views,hand
+elvis,One Night,One Night (Smiley Lewis song),ok,9384,0.993,100,views,hand
+elvis,King Creole,King Creole (song),ok,8088,0.995,100,views,hand
+elvis,I Got Stung,I Got Stung,ok,7656,0.997,100,views,hand
+elvis,Follow That Dream,Follow That Dream (song),ok,6792,0.998,100,views,hand
 fastfood,McDonald's,McDonald's,ok,3386952,0.000,10,views,wikidata
 fastfood,Starbucks,Starbucks,ok,2053344,0.095,10,views,hand
 fastfood,KFC,KFC,ok,1618392,0.152,10,views,wikidata
@@ -1947,6 +2559,14 @@ friends,Gavin Mitchell,,disambiguation,,,100,hand,hand
 friends,Leonard Green,,disambiguation,,,100,hand,hand
 friends,Sandra Green,List of Friends and Joey characters,shares page with Janice,,,100,hand,hand
 friends,Erica,,no page (TITLES),,,100,hand,hand
+greatlakes,Pennsylvania,Pennsylvania,ok,3003576,0.000,10,views,hand
+greatlakes,New York,New York (state),ok,2947968,0.158,10,views,hand
+greatlakes,Minnesota,Minnesota,ok,2651088,0.313,25,views,hand
+greatlakes,Ohio,Ohio,ok,2385216,0.452,25,views,hand
+greatlakes,Michigan,Michigan,ok,2280936,0.578,40,views,hand
+greatlakes,Illinois,Illinois,ok,2052336,0.698,40,views,hand
+greatlakes,Wisconsin,Wisconsin,ok,1967424,0.806,60,views,hand
+greatlakes,Indiana,Indiana,ok,1731840,0.909,80,views,hand
 holidays,Diwali,Diwali,ok,1614096,0.000,10,views,hand
 holidays,Juneteenth,Juneteenth,ok,1536744,0.063,10,views,hand
 holidays,Eid al-Fitr,Eid al-Fitr,ok,1338192,0.122,10,views,hand
@@ -2005,6 +2625,306 @@ holidays,Kamehameha Day,King Kamehameha Day,ok,13416,0.999,100,views,hand
 holidays,Native American Heritage Day,Native American Heritage Day,ok,10464,0.999,100,views,hand
 holidays,Seward's Day,Seward's Day,ok,5232,1.000,100,views,hand
 holidays,Leap Day,,disambiguation,0,,100,hand,hand
+icecream,Ben & Jerry's,Ben & Jerry's,ok,857112,0.000,10,views,hand
+icecream,Häagen-Dazs,Häagen-Dazs,ok,775344,0.160,10,views,hand
+icecream,Dairy Queen,Dairy Queen,ok,562128,0.305,25,views,hand
+icecream,Baskin-Robbins,Baskin-Robbins,ok,448680,0.410,25,views,hand
+icecream,Culver's,Culver's,ok,395496,0.494,25,views,hand
+icecream,Howard Johnson's,Howard Johnson's,ok,304560,0.568,40,views,hand
+icecream,Dippin' Dots,Dippin' Dots,ok,153264,0.625,40,views,hand
+icecream,Choco Taco,Choco Taco,ok,146520,0.653,40,views,hand
+icecream,Friendly's,Friendly's,ok,130008,0.681,40,views,hand
+icecream,Blue Bunny,,disambiguation,0,,40,hand,hand
+icecream,Carvel,,disambiguation,0,,40,hand,hand
+icecream,Cold Stone Creamery,Cold Stone Creamery,ok,129216,0.705,60,views,hand
+icecream,Popsicle,Popsicle (brand),ok,110496,0.729,60,views,hand
+icecream,Blue Bell,Blue Bell Creameries,ok,107976,0.750,60,views,hand
+icecream,Dreyer's,Dreyer's,ok,99120,0.770,60,views,hand
+icecream,Rita's,Rita's Italian Ice,ok,95712,0.789,60,views,hand
+icecream,Klondike,Klondike bar,ok,93768,0.806,60,views,hand
+icecream,Jeni's,Jeni's Splendid Ice Creams,ok,90720,0.824,60,views,hand
+icecream,Breyers,Breyers,ok,88272,0.841,60,views,hand
+icecream,Bassetts,,disambiguation,0,,60,hand,hand
+icecream,Van Leeuwen,,disambiguation,0,,60,hand,hand
+icecream,Stewart's,,disambiguation,0,,60,hand,hand
+icecream,Good Humor,Good Humor,ok,80016,0.857,80,views,hand
+icecream,Tillamook,Tillamook County Creamery Association,ok,71640,0.872,80,views,hand
+icecream,Salt & Straw,Salt & Straw,ok,63600,0.886,80,views,hand
+icecream,Swensen's,Swensen's,ok,60384,0.898,80,views,hand
+icecream,Drumstick,Drumstick (frozen dairy dessert),ok,52296,0.909,80,views,hand
+icecream,Hood,HP Hood,ok,47400,0.919,80,views,hand
+icecream,Eskimo Pie,Edy's Pie,ok,46320,0.928,80,views,hand
+icecream,Graeter's,Graeter's,ok,44400,0.936,80,views,hand
+icecream,Talenti,Talenti,ok,44064,0.945,80,views,hand
+icecream,Halo Top,Halo Top Creamery,ok,41448,0.953,80,views,hand
+icecream,Sealtest,Sealtest Dairy,ok,39024,0.960,80,views,hand
+icecream,Prairie Farms,Prairie Farms Dairy,ok,33432,0.968,80,views,hand
+icecream,Bruster's,Bruster's Ice Cream,ok,32496,0.974,80,views,hand
+icecream,Marble Slab,Marble Slab Creamery,ok,30048,0.980,80,views,hand
+icecream,Turkey Hill,Turkey Hill Dairy,ok,29592,0.986,80,views,hand
+icecream,Steve's,,missing,0,,80,hand,hand
+icecream,Herrell's,,missing,0,,80,hand,hand
+icecream,Thrifty,,disambiguation,0,,80,hand,hand
+icecream,Brigham's,Brigham's Ice Cream,ok,19992,0.991,100,views,hand
+icecream,Kemps,Kemps (company),ok,16368,0.995,100,views,hand
+icecream,Ample Hills,Ample Hills,ok,8064,0.998,100,views,hand
+icecream,Mayfield,Thomas J. Davis Jr.,ok,2376,1.000,100,views,hand
+icecream,Fudgsicle,Popsicle (brand),shares page with Popsicle,0,,100,hand,hand
+interstates,I-95,Interstate 95,ok,505128,0.000,10,views,hand
+interstates,I-90,Interstate 90,ok,406104,0.086,10,views,hand
+interstates,I-40,Interstate 40,ok,347496,0.155,10,views,hand
+interstates,I-80,Interstate 80,ok,333072,0.214,10,views,hand
+interstates,I-10,Interstate 10,ok,286248,0.270,25,views,hand
+interstates,I-70,Interstate 70,ok,262392,0.319,25,views,hand
+interstates,I-75,Interstate 75,ok,215016,0.363,25,views,hand
+interstates,I-5,Interstate 5,ok,209352,0.400,25,views,hand
+interstates,I-69,Interstate 69,ok,156384,0.435,25,views,hand
+interstates,I-35,Interstate 35,ok,155664,0.462,25,views,hand
+interstates,I-20,Interstate 20,ok,132144,0.488,25,views,hand
+interstates,I-76,,disambiguation,0,,25,hand,hand
+interstates,I-81,Interstate 81,ok,128088,0.511,40,views,hand
+interstates,I-15,Interstate 15,ok,125352,0.532,40,views,hand
+interstates,I-94,Interstate 94,ok,122184,0.554,40,views,hand
+interstates,I-85,Interstate 85,ok,108768,0.574,40,views,hand
+interstates,I-4,Interstate 4,ok,108288,0.593,40,views,hand
+interstates,I-65,Interstate 65,ok,103536,0.611,40,views,hand
+interstates,I-45,Interstate 45,ok,93960,0.629,40,views,hand
+interstates,I-55,Interstate 55,ok,88104,0.645,40,views,hand
+interstates,I-57,Interstate 57,ok,86400,0.660,40,views,hand
+interstates,I-64,Interstate 64,ok,86088,0.674,40,views,hand
+interstates,I-77,Interstate 77,ok,82608,0.689,40,views,hand
+interstates,I-84,,disambiguation,0,,40,hand,hand
+interstates,I-87,,disambiguation,0,,40,hand,hand
+interstates,I-30,Interstate 30,ok,80376,0.703,60,views,hand
+interstates,I-8,Interstate 8,ok,78648,0.717,60,views,hand
+interstates,I-71,Interstate 71,ok,72984,0.730,60,views,hand
+interstates,I-25,Interstate 25,ok,71040,0.742,60,views,hand
+interstates,I-74,Interstate 74,ok,69432,0.754,60,views,hand
+interstates,I-93,Interstate 93,ok,66528,0.766,60,views,hand
+interstates,I-99,Interstate 99,ok,64032,0.777,60,views,hand
+interstates,I-66,Interstate 66,ok,63096,0.788,60,views,hand
+interstates,I-49,Interstate 49,ok,62712,0.799,60,views,hand
+interstates,I-24,Interstate 24,ok,61776,0.810,60,views,hand
+interstates,I-91,Interstate 91,ok,59040,0.820,60,views,hand
+interstates,I-2,Interstate 2,ok,54528,0.830,60,views,hand
+interstates,I-44,Interstate 44,ok,54336,0.839,60,views,hand
+interstates,I-26,Interstate 26,ok,53832,0.849,60,views,hand
+interstates,I-35E,,disambiguation,0,,60,hand,hand
+interstates,I-35W,,disambiguation,0,,60,hand,hand
+interstates,I-79,Interstate 79,ok,49728,0.858,80,views,hand
+interstates,I-96,Interstate 96,ok,49344,0.866,80,views,hand
+interstates,I-17,Interstate 17,ok,49248,0.875,80,views,hand
+interstates,I-78,Interstate 78,ok,47208,0.883,80,views,hand
+interstates,I-19,Interstate 19,ok,46776,0.891,80,views,hand
+interstates,I-73,Interstate 73,ok,46368,0.899,80,views,hand
+interstates,I-29,Interstate 29,ok,45240,0.907,80,views,hand
+interstates,I-22,Interstate 22,ok,41304,0.914,80,views,hand
+interstates,I-27,Interstate 27,ok,40464,0.921,80,views,hand
+interstates,I-68,Interstate 68,ok,39696,0.928,80,views,hand
+interstates,I-39,Interstate 39,ok,39528,0.935,80,views,hand
+interstates,I-41,Interstate 41,ok,38688,0.942,80,views,hand
+interstates,I-89,Interstate 89,ok,38496,0.948,80,views,hand
+interstates,I-83,Interstate 83,ok,34512,0.955,80,views,hand
+interstates,I-16,Interstate 16,ok,34464,0.961,80,views,hand
+interstates,I-43,Interstate 43,ok,32592,0.967,80,views,hand
+interstates,I-59,Interstate 59,ok,31632,0.972,80,views,hand
+interstates,I-97,Interstate 97,ok,30144,0.977,80,views,hand
+interstates,I-72,Interstate 72,ok,28344,0.983,80,views,hand
+interstates,I-82,Interstate 82,ok,26568,0.987,80,views,hand
+interstates,I-86,,disambiguation,0,,80,hand,hand
+interstates,I-88,,disambiguation,0,,80,hand,hand
+interstates,I-12,Interstate 12,ok,25488,0.992,100,views,hand
+interstates,I-37,Interstate 37,ok,22104,0.996,100,views,hand
+justices,William Howard Taft,William Howard Taft,ok,2438616,0.000,10,views,hand
+justices,Clarence Thomas,Clarence Thomas,ok,1978080,0.087,10,views,hand
+justices,Ruth Bader Ginsburg,Ruth Bader Ginsburg,ok,1935072,0.158,10,views,hand
+justices,John Roberts,John Roberts,ok,1686984,0.227,10,views,hand
+justices,Ketanji Brown Jackson,Ketanji Brown Jackson,ok,1585872,0.287,25,views,hand
+justices,Thurgood Marshall,Thurgood Marshall,ok,1350672,0.344,25,views,hand
+justices,Amy Coney Barrett,Amy Coney Barrett,ok,1300080,0.392,25,views,hand
+justices,Sonia Sotomayor,Sonia Sotomayor,ok,1220208,0.438,25,views,hand
+justices,Brett Kavanaugh,Brett Kavanaugh,ok,1202424,0.482,25,views,hand
+justices,Antonin Scalia,Antonin Scalia,ok,954216,0.525,40,views,hand
+justices,Neil Gorsuch,Neil Gorsuch,ok,917208,0.559,40,views,hand
+justices,Samuel Alito,Samuel Alito,ok,873456,0.591,40,views,hand
+justices,Elena Kagan,Elena Kagan,ok,841992,0.623,40,views,hand
+justices,Sandra Day O'Connor,Sandra Day O'Connor,ok,747648,0.653,40,views,hand
+justices,Earl Warren,Earl Warren,ok,673320,0.679,40,views,hand
+justices,Anthony Kennedy,Anthony Kennedy,ok,597288,0.703,60,views,hand
+justices,Stephen Breyer,Stephen Breyer,ok,585264,0.725,60,views,hand
+justices,William Rehnquist,William Rehnquist,ok,584784,0.746,60,views,hand
+justices,John Jay,John Jay,ok,571608,0.767,60,views,hand
+justices,John Marshall,John Marshall,ok,492408,0.787,60,views,hand
+justices,Robert H. Jackson,Robert H. Jackson,ok,458880,0.805,60,views,hand
+justices,John Paul Stevens,John Paul Stevens,ok,401736,0.821,60,views,hand
+justices,William O. Douglas,William O. Douglas,ok,363600,0.835,60,views,hand
+justices,Salmon P. Chase,Salmon P. Chase,ok,358872,0.848,60,views,hand
+justices,David Souter,David Souter,ok,346704,0.861,80,views,hand
+justices,Oliver Wendell Holmes Jr.,Oliver Wendell Holmes Jr.,ok,342144,0.873,80,views,hand
+justices,Warren Burger,Warren E. Burger,ok,322680,0.886,80,views,hand
+justices,Charles Evans Hughes,Charles Evans Hughes,ok,321960,0.897,80,views,hand
+justices,Roger Taney,Roger B. Taney,ok,309264,0.909,80,views,hand
+justices,Louis Brandeis,Louis Brandeis,ok,297048,0.920,80,views,hand
+justices,Byron White,Byron White,ok,282864,0.930,80,views,hand
+justices,Hugo Black,Hugo Black,ok,245424,0.940,80,views,hand
+justices,Lewis Powell,Lewis F. Powell Jr.,ok,223128,0.949,80,views,hand
+justices,William Brennan,William J. Brennan Jr.,ok,194736,0.957,80,views,hand
+justices,Felix Frankfurter,Felix Frankfurter,ok,186432,0.964,80,views,hand
+justices,Harry Blackmun,Harry Blackmun,ok,167784,0.971,80,views,hand
+justices,John Marshall Harlan,John Marshall Harlan,ok,153216,0.977,80,views,hand
+justices,Abe Fortas,Abe Fortas,ok,149208,0.982,80,views,hand
+justices,Potter Stewart,Potter Stewart,ok,148032,0.988,80,views,hand
+justices,Benjamin Cardozo,Benjamin N. Cardozo,ok,128808,0.993,100,views,hand
+justices,Joseph Story,Joseph Story,ok,73272,0.997,100,views,hand
+landlocked,Pennsylvania,Pennsylvania,ok,3003576,0.000,10,views,hand
+landlocked,Minnesota,Minnesota,ok,2651088,0.059,10,views,hand
+landlocked,Ohio,Ohio,ok,2385216,0.112,10,views,hand
+landlocked,Michigan,Michigan,ok,2280936,0.159,10,views,hand
+landlocked,Utah,Utah,ok,2167872,0.204,10,views,hand
+landlocked,Wyoming,Wyoming,ok,2140104,0.247,10,views,hand
+landlocked,Missouri,Missouri,ok,2131488,0.289,25,views,hand
+landlocked,New Mexico,New Mexico,ok,2077752,0.332,25,views,hand
+landlocked,Illinois,Illinois,ok,2052336,0.373,25,views,hand
+landlocked,Colorado,Colorado,ok,2033472,0.413,25,views,hand
+landlocked,Arizona,Arizona,ok,2029176,0.453,25,views,hand
+landlocked,Montana,Montana,ok,2015880,0.494,25,views,hand
+landlocked,Tennessee,Tennessee,ok,1990176,0.533,40,views,hand
+landlocked,Wisconsin,Wisconsin,ok,1967424,0.573,40,views,hand
+landlocked,Oklahoma,Oklahoma,ok,1908264,0.612,40,views,hand
+landlocked,Indiana,Indiana,ok,1731840,0.649,40,views,hand
+landlocked,Kentucky,Kentucky,ok,1664904,0.684,40,views,hand
+landlocked,Vermont,Vermont,ok,1663896,0.717,60,views,hand
+landlocked,West Virginia,West Virginia,ok,1627824,0.750,60,views,hand
+landlocked,Kansas,Kansas,ok,1592472,0.782,60,views,hand
+landlocked,Arkansas,Arkansas,ok,1555608,0.813,60,views,hand
+landlocked,Nevada,Nevada,ok,1488144,0.844,60,views,hand
+landlocked,Iowa,Iowa,ok,1448304,0.873,80,views,hand
+landlocked,Nebraska,Nebraska,ok,1386960,0.902,80,views,hand
+landlocked,Idaho,Idaho,ok,1366608,0.930,80,views,hand
+landlocked,South Dakota,South Dakota,ok,1134120,0.957,80,views,hand
+landlocked,North Dakota,North Dakota,ok,1060608,0.979,80,views,hand
+looney,Bugs Bunny,Bugs Bunny,ok,917064,0.000,10,views,hand
+looney,Road Runner,Wile E. Coyote and the Road Runner,ok,727104,0.107,10,views,hand
+looney,Speedy Gonzales,Speedy Gonzales,ok,472104,0.191,10,views,hand
+looney,Daffy Duck,Daffy Duck,ok,453840,0.246,10,views,hand
+looney,Pepé Le Pew,Pepé Le Pew,ok,433416,0.299,25,views,hand
+looney,Foghorn Leghorn,Foghorn Leghorn,ok,431064,0.349,25,views,hand
+looney,Tweety,Tweety,ok,417792,0.399,25,views,hand
+looney,Tasmanian Devil,Tasmanian Devil (Looney Tunes),ok,395448,0.448,25,views,hand
+looney,Elmer Fudd,Elmer Fudd,ok,390792,0.494,25,views,hand
+looney,Yosemite Sam,Yosemite Sam,ok,344472,0.539,40,views,hand
+looney,Pete Puma,List of Looney Tunes and Merrie Melodies characters,ok,339888,0.579,40,views,hand
+looney,Lola Bunny,Lola Bunny,ok,318936,0.619,40,views,hand
+looney,Gremlin,Gremlin,ok,313896,0.656,40,views,hand
+looney,Marvin the Martian,Marvin the Martian,ok,303192,0.693,40,views,hand
+looney,Sam Sheepdog,Ralph Wolf and Sam Sheepdog,shares page with Ralph Wolf,0,,40,hand,hand
+looney,Porky Pig,Porky Pig,ok,270504,0.728,60,views,hand
+looney,Sylvester,Sylvester the Cat,ok,265752,0.759,60,views,hand
+looney,Michigan J. Frog,Michigan J. Frog,ok,211104,0.790,60,views,hand
+looney,Ralph Wolf,Ralph Wolf and Sam Sheepdog,ok,174072,0.815,60,views,hand
+looney,Gossamer,Gossamer (Looney Tunes),ok,163440,0.835,60,views,hand
+looney,Gabby Goat,List of Looney Tunes and Merrie Melodies characters,shares page with Pete Puma,0,,60,hand,hand
+looney,Slowpoke Rodriguez,List of Looney Tunes and Merrie Melodies characters,shares page with Pete Puma,0,,60,hand,hand
+looney,Hector the Bulldog,List of Looney Tunes and Merrie Melodies characters,shares page with Pete Puma,0,,60,hand,hand
+looney,Bosko,Bosko,ok,132672,0.854,80,views,hand
+looney,Granny,Granny (Looney Tunes),ok,96048,0.869,80,views,hand
+looney,Penelope Pussycat,Penelope Pussycat,ok,92136,0.881,80,views,hand
+looney,Petunia Pig,Petunia Pig,ok,87312,0.891,80,views,hand
+looney,Goofy Gophers,Goofy Gophers,ok,73776,0.901,80,views,hand
+looney,Henery Hawk,Henery Hawk,ok,70944,0.910,80,views,hand
+looney,Beaky Buzzard,Beaky Buzzard,ok,69240,0.918,80,views,hand
+looney,Witch Hazel,Witch Hazel (Looney Tunes),ok,65088,0.926,80,views,hand
+looney,Cecil Turtle,Cecil Turtle,ok,64344,0.934,80,views,hand
+looney,Barnyard Dawg,Barnyard Dawg,ok,57792,0.941,80,views,hand
+looney,Marc Antony and Pussyfoot,Marc Antony and Pussyfoot,ok,56016,0.948,80,views,hand
+looney,Miss Prissy,Miss Prissy,ok,48768,0.955,80,views,hand
+looney,The Three Bears,The Three Bears (Looney Tunes),ok,43560,0.960,80,views,hand
+looney,Cool Cat,Cool Cat (Looney Tunes),ok,42432,0.965,80,views,hand
+looney,Charlie Dog,Charlie Dog,ok,34848,0.970,80,views,hand
+looney,Hubie and Bertie,Hubie and Bertie,ok,34032,0.974,80,views,hand
+looney,Claude Cat,Claude Cat,ok,33768,0.978,80,views,hand
+looney,Hippety Hopper,Hippety Hopper,ok,28128,0.982,80,views,hand
+looney,Wile E. Coyote,Wile E. Coyote,ok,26160,0.985,80,views,hand
+looney,Nasty Canasta,Nasty Canasta,ok,24792,0.989,80,views,hand
+looney,Rocky and Mugsy,List of Looney Tunes and Merrie Melodies characters,shares page with Pete Puma,0,,80,hand,hand
+looney,K-9,List of Looney Tunes and Merrie Melodies characters,shares page with Pete Puma,0,,80,hand,hand
+looney,Babbit and Catstello,Babbit and Catstello,ok,22200,0.991,100,views,hand
+looney,Count Bloodcount,Transylvania 6-5000 (1963 film),ok,20952,0.994,100,views,hand
+looney,Merlin the Magic Mouse,Merlin the Magic Mouse,ok,20232,0.996,100,views,hand
+looney,Instant Martians,Jumpin' Jupiter,ok,10512,0.999,100,views,hand
+looney,Bunny and Claude,List of Looney Tunes and Merrie Melodies characters,shares page with Pete Puma,0,,100,hand,hand
+looney,Spike and Chester,List of Looney Tunes and Merrie Melodies characters,shares page with Pete Puma,0,,100,hand,hand
+looney,Egghead,Elmer Fudd,shares page with Elmer Fudd,0,,100,hand,hand
+midwest,Minnesota,Minnesota,ok,2651088,0.000,10,views,hand
+midwest,Ohio,Ohio,ok,2385216,0.121,10,views,hand
+midwest,Michigan,Michigan,ok,2280936,0.231,10,views,hand
+midwest,Missouri,Missouri,ok,2131488,0.335,25,views,hand
+midwest,Illinois,Illinois,ok,2052336,0.433,25,views,hand
+midwest,Wisconsin,Wisconsin,ok,1967424,0.527,40,views,hand
+midwest,Indiana,Indiana,ok,1731840,0.617,40,views,hand
+midwest,Kansas,Kansas,ok,1592472,0.697,40,views,hand
+midwest,Iowa,Iowa,ok,1448304,0.770,60,views,hand
+midwest,Nebraska,Nebraska,ok,1386960,0.836,60,views,hand
+midwest,South Dakota,South Dakota,ok,1134120,0.899,80,views,hand
+midwest,North Dakota,North Dakota,ok,1060608,0.951,80,views,hand
+mississippistates,Minnesota,Minnesota,ok,2651088,0.000,10,views,hand
+mississippistates,Missouri,Missouri,ok,2131488,0.139,10,views,hand
+mississippistates,Illinois,Illinois,ok,2052336,0.251,25,views,hand
+mississippistates,Tennessee,Tennessee,ok,1990176,0.358,25,views,hand
+mississippistates,Wisconsin,Wisconsin,ok,1967424,0.463,25,views,hand
+mississippistates,Louisiana,Louisiana,ok,1948968,0.566,40,views,hand
+mississippistates,Mississippi,Mississippi,ok,1668336,0.668,40,views,hand
+mississippistates,Kentucky,Kentucky,ok,1664904,0.755,60,views,hand
+mississippistates,Arkansas,Arkansas,ok,1555608,0.843,60,views,hand
+mississippistates,Iowa,Iowa,ok,1448304,0.924,80,views,hand
+mjsongs,Billie Jean,Billie Jean,ok,769728,0.000,10,views,hand
+mjsongs,They Don't Care About Us,They Don't Care About Us,ok,628248,0.076,10,views,hand
+mjsongs,Thriller,Thriller (song),ok,600528,0.139,10,views,hand
+mjsongs,Smooth Criminal,Smooth Criminal,ok,575784,0.198,10,views,hand
+mjsongs,Beat It,Beat It,ok,565680,0.255,25,views,hand
+mjsongs,Black or White,Black or White,ok,384336,0.311,25,views,hand
+mjsongs,Man in the Mirror,Man in the Mirror,ok,333624,0.349,25,views,hand
+mjsongs,Human Nature,Human Nature (Michael Jackson song),ok,323640,0.383,25,views,hand
+mjsongs,Dirty Diana,Dirty Diana,ok,313824,0.415,25,views,hand
+mjsongs,Bad,Bad (Michael Jackson song),ok,298104,0.446,25,views,hand
+mjsongs,Earth Song,Earth Song,ok,270408,0.475,25,views,hand
+mjsongs,Remember the Time,Remember the Time,ok,263976,0.502,40,views,hand
+mjsongs,You Are Not Alone,You Are Not Alone,ok,261336,0.528,40,views,hand
+mjsongs,Don't Stop 'Til You Get Enough,Don't Stop 'Til You Get Enough,ok,248400,0.554,40,views,hand
+mjsongs,Say Say Say,Say Say Say,ok,233544,0.579,40,views,hand
+mjsongs,Wanna Be Startin' Somethin',Wanna Be Startin' Somethin',ok,231576,0.602,40,views,hand
+mjsongs,The Girl Is Mine,The Girl Is Mine,ok,229440,0.625,40,views,hand
+mjsongs,The Way You Make Me Feel,The Way You Make Me Feel,ok,217392,0.648,40,views,hand
+mjsongs,You Rock My World,You Rock My World,ok,217056,0.669,40,views,hand
+mjsongs,Rock with You,Rock with You,ok,206088,0.691,40,views,hand
+mjsongs,Scream,Scream (Michael Jackson and Janet Jackson song),ok,201840,0.711,60,views,hand
+mjsongs,Heal the World,Heal the World,ok,195552,0.731,60,views,hand
+mjsongs,Liberian Girl,Liberian Girl,ok,191184,0.751,60,views,hand
+mjsongs,P.Y.T. (Pretty Young Thing),P.Y.T. (Pretty Young Thing),ok,176520,0.770,60,views,hand
+mjsongs,Love Never Felt So Good,Love Never Felt So Good,ok,159480,0.787,60,views,hand
+mjsongs,Ben,Ben (song),ok,158760,0.803,60,views,hand
+mjsongs,I Just Can't Stop Loving You,I Just Can't Stop Loving You,ok,143208,0.819,60,views,hand
+mjsongs,Will You Be There,Will You Be There,ok,131184,0.833,60,views,hand
+mjsongs,In the Closet,In the Closet,ok,120576,0.846,60,views,hand
+mjsongs,Leave Me Alone,Leave Me Alone (Michael Jackson song),ok,118584,0.858,80,views,hand
+mjsongs,Rockin' Robin,Rockin' Robin (song),ok,116856,0.870,80,views,hand
+mjsongs,Stranger in Moscow,Stranger in Moscow,ok,115152,0.881,80,views,hand
+mjsongs,Who Is It,Who Is It (Michael Jackson song),ok,104520,0.893,80,views,hand
+mjsongs,Blood on the Dance Floor,Blood on the Dance Floor (song),ok,103152,0.903,80,views,hand
+mjsongs,Jam,Jam (Michael Jackson song),ok,101016,0.913,80,views,hand
+mjsongs,Give In to Me,Give In to Me,ok,89616,0.923,80,views,hand
+mjsongs,She's Out of My Life,She's Out of My Life,ok,84840,0.932,80,views,hand
+mjsongs,Off the Wall,Off the Wall (Michael Jackson song),ok,84672,0.940,80,views,hand
+mjsongs,Another Part of Me,Another Part of Me,ok,81600,0.949,80,views,hand
+mjsongs,Childhood,Childhood (Michael Jackson song),ok,66984,0.957,80,views,hand
+mjsongs,Behind the Mask,Behind the Mask (song),ok,57192,0.964,80,views,hand
+mjsongs,Butterflies,Butterflies (Michael Jackson song),ok,55848,0.969,80,views,hand
+mjsongs,Ghosts,Ghosts (Michael Jackson song),ok,50352,0.975,80,views,hand
+mjsongs,Speed Demon,Speed Demon (Michael Jackson song),ok,44424,0.980,80,views,hand
+mjsongs,Got to Be There,Got to Be There (song),ok,42480,0.984,80,views,hand
+mjsongs,Dangerous,Dangerous (Michael Jackson song),ok,40608,0.988,80,views,hand
+mjsongs,Workin' Day and Night,Working Day and Night,ok,38568,0.992,100,views,hand
+mjsongs,Hollywood Tonight,Hollywood Tonight,ok,37656,0.996,100,views,hand
 mlb,New York Yankees,New York Yankees,ok,2596608,0.000,10,views,wikidata
 mlb,Los Angeles Dodgers,Los Angeles Dodgers,ok,2147976,0.078,10,views,wikidata
 mlb,Boston Red Sox,Boston Red Sox,ok,1723512,0.143,10,views,wikidata
@@ -2100,6 +3020,90 @@ nba,Atlanta Hawks,Atlanta Hawks,ok,869784,0.913,80,views,wikidata
 nba,Phoenix Suns,Phoenix Suns,ok,869064,0.936,80,views,wikidata
 nba,Orlando Magic,Orlando Magic,ok,843528,0.959,80,views,wikidata
 nba,Indiana Pacers,Indiana Pacers,ok,729696,0.981,80,views,wikidata
+nbaplayers,LeBron James,LeBron James,ok,12285744,0.000,10,views,hand
+nbaplayers,Michael Jordan,Michael Jordan,ok,9028464,0.071,10,views,hand
+nbaplayers,Shaquille O'Neal,Shaquille O'Neal,ok,7369296,0.123,10,views,hand
+nbaplayers,Kobe Bryant,Kobe Bryant,ok,6913704,0.165,10,views,hand
+nbaplayers,Stephen Curry,Stephen Curry,ok,6479112,0.205,10,views,hand
+nbaplayers,Kevin Durant,Kevin Durant,ok,4721136,0.242,10,views,hand
+nbaplayers,Shai Gilgeous-Alexander,Shai Gilgeous-Alexander,ok,4593768,0.269,25,views,hand
+nbaplayers,Victor Wembanyama,Victor Wembanyama,ok,4537488,0.296,25,views,hand
+nbaplayers,Magic Johnson,Magic Johnson,ok,4455528,0.322,25,views,hand
+nbaplayers,Giannis Antetokounmpo,Giannis Antetokounmpo,ok,3980112,0.347,25,views,hand
+nbaplayers,Nikola Jokić,Nikola Jokić,ok,3840048,0.370,25,views,hand
+nbaplayers,Kareem Abdul-Jabbar,Kareem Abdul-Jabbar,ok,3769848,0.392,25,views,hand
+nbaplayers,Dennis Rodman,Dennis Rodman,ok,3640944,0.414,25,views,hand
+nbaplayers,Luka Dončić,Luka Dončić,ok,3512616,0.435,25,views,hand
+nbaplayers,Larry Bird,Larry Bird,ok,3255048,0.455,25,views,hand
+nbaplayers,Russell Westbrook,Russell Westbrook,ok,2898096,0.474,25,views,hand
+nbaplayers,James Harden,James Harden,ok,2748120,0.490,25,views,hand
+nbaplayers,Chris Paul,Chris Paul,ok,2686296,0.506,40,views,hand
+nbaplayers,Wilt Chamberlain,Wilt Chamberlain,ok,2656560,0.522,40,views,hand
+nbaplayers,Anthony Edwards,Anthony Edwards (basketball),ok,2494296,0.537,40,views,hand
+nbaplayers,Kyrie Irving,Kyrie Irving,ok,2434488,0.551,40,views,hand
+nbaplayers,Kawhi Leonard,Kawhi Leonard,ok,2371608,0.565,40,views,hand
+nbaplayers,Allen Iverson,Allen Iverson,ok,2323608,0.579,40,views,hand
+nbaplayers,Klay Thompson,Klay Thompson,ok,2251800,0.592,40,views,hand
+nbaplayers,Carmelo Anthony,Carmelo Anthony,ok,2250336,0.605,40,views,hand
+nbaplayers,Jayson Tatum,Jayson Tatum,ok,2223360,0.618,40,views,hand
+nbaplayers,Dwyane Wade,Dwyane Wade,ok,2198400,0.631,40,views,hand
+nbaplayers,Charles Barkley,Charles Barkley,ok,2114760,0.644,40,views,hand
+nbaplayers,Scottie Pippen,Scottie Pippen,ok,2057472,0.656,40,views,hand
+nbaplayers,Tim Duncan,Tim Duncan,ok,2024760,0.668,40,views,hand
+nbaplayers,Dwight Howard,Dwight Howard,ok,1975224,0.679,40,views,hand
+nbaplayers,Anthony Davis,Anthony Davis,ok,1882704,0.691,40,views,hand
+nbaplayers,Steve Nash,Steve Nash,ok,1878984,0.701,60,views,hand
+nbaplayers,Yao Ming,Yao Ming,ok,1874160,0.712,60,views,hand
+nbaplayers,Ja Morant,Ja Morant,ok,1774920,0.723,60,views,hand
+nbaplayers,Damian Lillard,Damian Lillard,ok,1750536,0.733,60,views,hand
+nbaplayers,Karl Malone,Karl Malone,ok,1748496,0.743,60,views,hand
+nbaplayers,Kevin Garnett,Kevin Garnett,ok,1703496,0.753,60,views,hand
+nbaplayers,Tony Parker,Tony Parker,ok,1628400,0.763,60,views,hand
+nbaplayers,Devin Booker,Devin Booker,ok,1618464,0.773,60,views,hand
+nbaplayers,Bill Russell,Bill Russell,ok,1580904,0.782,60,views,hand
+nbaplayers,Jeremy Lin,Jeremy Lin,ok,1553976,0.791,60,views,hand
+nbaplayers,Jimmy Butler,Jimmy Butler,ok,1547448,0.800,60,views,hand
+nbaplayers,Draymond Green,Draymond Green,ok,1529760,0.809,60,views,hand
+nbaplayers,Zion Williamson,Zion Williamson,ok,1475400,0.818,60,views,hand
+nbaplayers,Dirk Nowitzki,Dirk Nowitzki,ok,1454160,0.826,60,views,hand
+nbaplayers,Hakeem Olajuwon,Hakeem Olajuwon,ok,1392576,0.834,60,views,hand
+nbaplayers,Vince Carter,Vince Carter,ok,1352616,0.842,60,views,hand
+nbaplayers,Joel Embiid,Joel Embiid,ok,1345488,0.850,80,views,hand
+nbaplayers,Jason Kidd,Jason Kidd,ok,1300056,0.858,80,views,hand
+nbaplayers,Muggsy Bogues,Muggsy Bogues,ok,1276800,0.865,80,views,hand
+nbaplayers,Tracy McGrady,Tracy McGrady,ok,1276176,0.873,80,views,hand
+nbaplayers,Julius Erving,Julius Erving,ok,1238760,0.880,80,views,hand
+nbaplayers,Jerry West,Jerry West,ok,1210416,0.887,80,views,hand
+nbaplayers,Isiah Thomas,Isiah Thomas,ok,1145640,0.894,80,views,hand
+nbaplayers,Manute Bol,Manute Bol,ok,1103040,0.901,80,views,hand
+nbaplayers,Pete Maravich,Pete Maravich,ok,1094952,0.907,80,views,hand
+nbaplayers,Patrick Ewing,Patrick Ewing,ok,1072800,0.913,80,views,hand
+nbaplayers,John Stockton,John Stockton,ok,1069416,0.920,80,views,hand
+nbaplayers,Reggie Miller,Reggie Miller,ok,943464,0.926,80,views,hand
+nbaplayers,Gary Payton,Gary Payton,ok,906984,0.931,80,views,hand
+nbaplayers,Ray Allen,Ray Allen,ok,893016,0.936,80,views,hand
+nbaplayers,Penny Hardaway,Penny Hardaway,ok,891288,0.941,80,views,hand
+nbaplayers,Pau Gasol,Pau Gasol,ok,821736,0.947,80,views,hand
+nbaplayers,Paul Pierce,Paul Pierce,ok,796536,0.951,80,views,hand
+nbaplayers,Ben Wallace,Ben Wallace (basketball),ok,777768,0.956,80,views,hand
+nbaplayers,Moses Malone,Moses Malone,ok,760824,0.960,80,views,hand
+nbaplayers,Chris Webber,Chris Webber,ok,743904,0.965,80,views,hand
+nbaplayers,Grant Hill,Grant Hill,ok,729024,0.969,80,views,hand
+nbaplayers,Manu Ginóbili,Manu Ginóbili,ok,688608,0.973,80,views,hand
+nbaplayers,Oscar Robertson,Oscar Robertson,ok,643464,0.977,80,views,hand
+nbaplayers,Rasheed Wallace,Rasheed Wallace,ok,617784,0.981,80,views,hand
+nbaplayers,Bob Cousy,Bob Cousy,ok,569400,0.984,80,views,hand
+nbaplayers,Kevin McHale,Kevin McHale (basketball),ok,529080,0.988,80,views,hand
+nbaplayers,Elgin Baylor,Elgin Baylor,ok,422208,0.991,100,views,hand
+nbaplayers,Larry Johnson,"Larry Johnson (basketball, born 1969)",ok,410520,0.993,100,views,hand
+nbaplayers,George Mikan,George Mikan,ok,401448,0.996,100,views,hand
+nbaplayers,Spud Webb,Spud Webb,ok,370296,0.998,100,views,hand
+newengland,Massachusetts,Massachusetts,ok,2737392,0.000,10,views,hand
+newengland,Connecticut,Connecticut,ok,2028600,0.232,10,views,hand
+newengland,Maine,Maine,ok,1964064,0.404,25,views,hand
+newengland,Rhode Island,Rhode Island,ok,1889856,0.570,40,views,hand
+newengland,Vermont,Vermont,ok,1663896,0.730,60,views,hand
+newengland,New Hampshire,New Hampshire,ok,1525680,0.871,80,views,hand
 nfl,Dallas Cowboys,Dallas Cowboys,ok,2393040,0.000,10,views,wikidata
 nfl,Philadelphia Eagles,Philadelphia Eagles,ok,2343480,0.044,10,views,wikidata
 nfl,Washington Commanders,Washington Commanders,ok,2341392,0.087,10,views,wikidata
@@ -2133,6 +3137,38 @@ nfl,Cincinnati Bengals,Cincinnati Bengals,ok,1072488,0.930,80,views,wikidata
 nfl,Carolina Panthers,Carolina Panthers,ok,1040616,0.949,80,views,wikidata
 nfl,Atlanta Falcons,Atlanta Falcons,ok,985608,0.968,80,views,wikidata
 nfl,Oakland Raiders,Oakland Raiders,ok,748512,0.986,80,views,wikidata
+nhl,Utah Mammoth,Utah Mammoth,ok,1625832,0.000,10,views,hand
+nhl,Montreal Canadiens,Montreal Canadiens,ok,1407936,0.059,10,views,hand
+nhl,Anaheim Ducks,Anaheim Ducks,ok,1128696,0.110,10,views,hand
+nhl,Toronto Maple Leafs,Toronto Maple Leafs,ok,1084344,0.151,10,views,hand
+nhl,Florida Panthers,Florida Panthers,ok,1034880,0.191,10,views,hand
+nhl,Edmonton Oilers,Edmonton Oilers,ok,1006560,0.229,10,views,hand
+nhl,Detroit Red Wings,Detroit Red Wings,ok,967680,0.265,25,views,hand
+nhl,Colorado Avalanche,Colorado Avalanche,ok,946488,0.300,25,views,hand
+nhl,Seattle Kraken,Seattle Kraken,ok,946152,0.335,25,views,hand
+nhl,New York Rangers,New York Rangers,ok,936408,0.369,25,views,hand
+nhl,Vegas Golden Knights,Vegas Golden Knights,ok,927960,0.403,25,views,hand
+nhl,Boston Bruins,Boston Bruins,ok,922176,0.437,25,views,hand
+nhl,Chicago Blackhawks,Chicago Blackhawks,ok,901320,0.471,25,views,hand
+nhl,Winnipeg Jets,Winnipeg Jets,ok,891648,0.504,40,views,hand
+nhl,Pittsburgh Penguins,Pittsburgh Penguins,ok,858528,0.536,40,views,hand
+nhl,Vancouver Canucks,Vancouver Canucks,ok,835008,0.567,40,views,hand
+nhl,New York Islanders,New York Islanders,ok,818856,0.598,40,views,hand
+nhl,San Jose Sharks,San Jose Sharks,ok,812448,0.627,40,views,hand
+nhl,New Jersey Devils,New Jersey Devils,ok,802008,0.657,40,views,hand
+nhl,Columbus Blue Jackets,Columbus Blue Jackets,ok,778272,0.686,40,views,hand
+nhl,Carolina Hurricanes,Carolina Hurricanes,ok,768768,0.715,60,views,hand
+nhl,Los Angeles Kings,Los Angeles Kings,ok,763272,0.743,60,views,hand
+nhl,Minnesota Wild,Minnesota Wild,ok,734760,0.770,60,views,hand
+nhl,Ottawa Senators,Ottawa Senators,ok,670248,0.797,60,views,hand
+nhl,Tampa Bay Lightning,Tampa Bay Lightning,ok,652344,0.821,60,views,hand
+nhl,Calgary Flames,Calgary Flames,ok,650760,0.845,60,views,hand
+nhl,Dallas Stars,Dallas Stars,ok,646440,0.869,80,views,hand
+nhl,Buffalo Sabres,Buffalo Sabres,ok,633264,0.892,80,views,hand
+nhl,Philadelphia Flyers,Philadelphia Flyers,ok,624672,0.915,80,views,hand
+nhl,St. Louis Blues,St. Louis Blues,ok,592560,0.938,80,views,hand
+nhl,Washington Capitals,Washington Capitals,ok,574992,0.960,80,views,hand
+nhl,Nashville Predators,Nashville Predators,ok,531720,0.981,80,views,hand
 notstate,Washington DC,"Washington, D.C.",ok,5305872,0.000,10,views,hand
 notstate,Puerto Rico,Puerto Rico,ok,4668720,0.261,25,views,hand
 notstate,Guam,Guam,ok,2513568,0.491,25,views,hand
@@ -2148,6 +3184,14 @@ notstate,Navassa Island,Navassa Island,ok,268368,0.961,80,views,hand
 notstate,Baker Island,Baker Island,ok,238560,0.974,80,views,hand
 notstate,Jarvis Island,Jarvis Island,ok,172968,0.986,80,views,hand
 notstate,Kingman Reef,Kingman Reef,ok,116880,0.994,100,views,hand
+nstates,New York,New York (state),ok,2947968,0.000,10,views,hand
+nstates,New Jersey,New Jersey,ok,2569704,0.191,10,views,hand
+nstates,North Carolina,North Carolina,ok,2358696,0.358,25,views,hand
+nstates,New Mexico,New Mexico,ok,2077752,0.511,40,views,hand
+nstates,New Hampshire,New Hampshire,ok,1525680,0.646,40,views,hand
+nstates,Nevada,Nevada,ok,1488144,0.745,60,views,hand
+nstates,Nebraska,Nebraska,ok,1386960,0.841,60,views,hand
+nstates,North Dakota,North Dakota,ok,1060608,0.931,80,views,hand
 parks,Yellowstone,Yellowstone National Park,ok,1672608,0.000,10,views,wikidata
 parks,Yosemite,Yosemite National Park,ok,807864,0.126,10,views,wikidata
 parks,Chiricahua National Park,Chiricahua National Park,ok,698184,0.186,10,views,wikidata
@@ -2218,6 +3262,35 @@ parks,Glacier Bay,Glacier Bay National Park,ok,2856,1.000,100,views,wikidata
 parks,Gates of the Arctic,Gates of the Arctic National Park,ok,2736,1.000,100,views,wikidata
 parks,New River Gorge,New River Gorge National Park,ok,576,1.000,100,views,wikidata
 parks,Wrangell St Elias,Wrangell–St. Elias National Park,ok,96,1.000,100,views,wikidata
+pixar,Inside Out 2,Inside Out 2,ok,2494080,0.000,10,views,hand
+pixar,Cars,Cars (film),ok,2370600,0.062,10,views,hand
+pixar,Toy Story,Toy Story,ok,2257320,0.121,10,views,hand
+pixar,Ratatouille,Ratatouille (film),ok,2095920,0.178,10,views,hand
+pixar,Elio,Elio (film),ok,2082768,0.230,10,views,hand
+pixar,Coco,Coco (2017 film),ok,2026656,0.282,25,views,hand
+pixar,The Incredibles,The Incredibles,ok,1693176,0.332,25,views,hand
+pixar,Toy Story 4,Toy Story 4,ok,1574952,0.374,25,views,hand
+pixar,Finding Nemo,Finding Nemo,ok,1573440,0.414,25,views,hand
+pixar,WALL-E,WALL-E,ok,1561080,0.453,25,views,hand
+pixar,Up,Up (2009 film),ok,1554480,0.492,25,views,hand
+pixar,Inside Out,,no page (TITLES),0,,25,hand,hand
+pixar,"Monsters, Inc.","Monsters, Inc.",ok,1540128,0.531,40,views,hand
+pixar,Elemental,Elemental (2023 film),ok,1381536,0.569,40,views,hand
+pixar,Toy Story 3,Toy Story 3,ok,1350336,0.603,40,views,hand
+pixar,A Bug's Life,A Bug's Life,ok,1309608,0.637,40,views,hand
+pixar,Incredibles 2,Incredibles 2,ok,1295496,0.670,40,views,hand
+pixar,Soul,Soul (2020 film),ok,1218000,0.702,60,views,hand
+pixar,Luca,Luca (2021 film),ok,1150104,0.732,60,views,hand
+pixar,Brave,Brave (2012 film),ok,1115136,0.761,60,views,hand
+pixar,Turning Red,Turning Red,ok,1087968,0.789,60,views,hand
+pixar,Toy Story 2,Toy Story 2,ok,1086744,0.816,60,views,hand
+pixar,Cars 3,Cars 3,ok,1043304,0.843,60,views,hand
+pixar,Lightyear,Lightyear (film),ok,1009464,0.869,80,views,hand
+pixar,Cars 2,Cars 2,ok,982008,0.894,80,views,hand
+pixar,Finding Dory,Finding Dory,ok,887784,0.919,80,views,hand
+pixar,Onward,Onward (film),ok,830304,0.941,80,views,hand
+pixar,The Good Dinosaur,The Good Dinosaur,ok,773784,0.962,80,views,hand
+pixar,Monsters University,Monsters University,ok,766464,0.981,80,views,hand
 presidents,Donald Trump,Donald Trump,ok,40054584,0.000,10,views,wikidata
 presidents,Barack Obama,Barack Obama,ok,13347768,0.164,10,views,wikidata
 presidents,John F Kennedy,John F. Kennedy,ok,11676288,0.218,10,views,wikidata
@@ -2272,6 +3345,105 @@ presidents,Prez,Prez (character),ok,17760,1.000,100,views,wikidata
 presidents,President Robert L. Booth,President Robert L. Booth,ok,3792,1.000,100,views,wikidata
 presidents,Ed Kealty,Ed Kealty,ok,1584,1.000,100,views,wikidata
 presidents,President Winthrop,President Winthrop,ok,168,1.000,100,views,wikidata
+presidents20,John F Kennedy,John F. Kennedy,ok,11676288,0.000,10,views,hand
+presidents20,Franklin D Roosevelt,Franklin D. Roosevelt,ok,9422304,0.113,10,views,hand
+presidents20,Ronald Reagan,Ronald Reagan,ok,8835648,0.204,10,views,hand
+presidents20,Bill Clinton,Bill Clinton,ok,7831776,0.290,25,views,hand
+presidents20,Theodore Roosevelt,Theodore Roosevelt,ok,7731672,0.366,25,views,hand
+presidents20,George H W Bush,George H. W. Bush,ok,6749760,0.441,25,views,hand
+presidents20,Richard Nixon,Richard Nixon,ok,6675000,0.506,40,views,hand
+presidents20,Dwight Eisenhower,Dwight D. Eisenhower,ok,6570504,0.571,40,views,hand
+presidents20,Jimmy Carter,Jimmy Carter,ok,5779632,0.634,40,views,hand
+presidents20,Lyndon B Johnson,Lyndon B. Johnson,ok,5523912,0.690,40,views,hand
+presidents20,Harry Truman,Harry S. Truman,ok,4754376,0.744,60,views,hand
+presidents20,Gerald Ford,Gerald Ford,ok,4577856,0.790,60,views,hand
+presidents20,Woodrow Wilson,Woodrow Wilson,ok,3409872,0.834,60,views,hand
+presidents20,William McKinley,William McKinley,ok,3162144,0.867,80,views,hand
+presidents20,Herbert Hoover,Herbert Hoover,ok,2934648,0.898,80,views,hand
+presidents20,Warren G Harding,Warren G. Harding,ok,2601264,0.926,80,views,hand
+presidents20,Calvin Coolidge,Calvin Coolidge,ok,2553120,0.952,80,views,hand
+presidents20,William Howard Taft,William Howard Taft,ok,2438616,0.976,80,views,hand
+qbs,Tom Brady,Tom Brady,ok,7869120,0.000,10,views,hand
+qbs,Josh Allen,Josh Allen,ok,7663392,0.060,10,views,hand
+qbs,Aaron Rodgers,Aaron Rodgers,ok,6348312,0.119,10,views,hand
+qbs,Patrick Mahomes,Patrick Mahomes,ok,5078520,0.168,10,views,hand
+qbs,Peyton Manning,Peyton Manning,ok,4400424,0.207,10,views,hand
+qbs,Russell Wilson,Russell Wilson,ok,3643584,0.240,10,views,hand
+qbs,Jalen Hurts,Jalen Hurts,ok,3420216,0.268,25,views,hand
+qbs,Joe Burrow,Joe Burrow,ok,3375552,0.294,25,views,hand
+qbs,Eli Manning,Eli Manning,ok,3060648,0.320,25,views,hand
+qbs,Sam Darnold,Sam Darnold,ok,3006528,0.344,25,views,hand
+qbs,Jayden Daniels,Jayden Daniels,ok,2548824,0.367,25,views,hand
+qbs,Lamar Jackson,Lamar Jackson,ok,2531760,0.386,25,views,hand
+qbs,Baker Mayfield,Baker Mayfield,ok,2506992,0.406,25,views,hand
+qbs,Matthew Stafford,Matthew Stafford,ok,2482680,0.425,25,views,hand
+qbs,Kurt Warner,Kurt Warner,ok,2435496,0.444,25,views,hand
+qbs,Brett Favre,Brett Favre,ok,2345808,0.463,25,views,hand
+qbs,Cam Newton,Cam Newton,ok,2332992,0.481,25,views,hand
+qbs,Michael Vick,Michael Vick,ok,2193216,0.499,25,views,hand
+qbs,Kirk Cousins,Kirk Cousins,ok,2169816,0.515,40,views,hand
+qbs,Tim Tebow,Tim Tebow,ok,2135928,0.532,40,views,hand
+qbs,Jared Goff,Jared Goff,ok,2081856,0.548,40,views,hand
+qbs,Joe Flacco,Joe Flacco,ok,2043360,0.564,40,views,hand
+qbs,Colin Kaepernick,Colin Kaepernick,ok,2042976,0.580,40,views,hand
+qbs,Drew Brees,Drew Brees,ok,1915656,0.596,40,views,hand
+qbs,Tony Romo,Tony Romo,ok,1887624,0.610,40,views,hand
+qbs,Justin Herbert,Justin Herbert,ok,1818384,0.625,40,views,hand
+qbs,Brock Purdy,Brock Purdy,ok,1796904,0.639,40,views,hand
+qbs,Tua Tagovailoa,Tua Tagovailoa,ok,1698912,0.652,40,views,hand
+qbs,Joe Montana,Joe Montana,ok,1696992,0.666,40,views,hand
+qbs,Deshaun Watson,Deshaun Watson,ok,1655256,0.679,40,views,hand
+qbs,Terry Bradshaw,Terry Bradshaw,ok,1610376,0.691,40,views,hand
+qbs,Ben Roethlisberger,Ben Roethlisberger,ok,1469208,0.704,60,views,hand
+qbs,Drake Maye,Drake Maye,ok,1458840,0.715,60,views,hand
+qbs,John Elway,John Elway,ok,1446648,0.726,60,views,hand
+qbs,Dak Prescott,Dak Prescott,ok,1417872,0.737,60,views,hand
+qbs,Justin Fields,Justin Fields,ok,1410456,0.748,60,views,hand
+qbs,Kyler Murray,Kyler Murray,ok,1404912,0.759,60,views,hand
+qbs,Andrew Luck,Andrew Luck,ok,1392816,0.770,60,views,hand
+qbs,Troy Aikman,Troy Aikman,ok,1375008,0.780,60,views,hand
+qbs,Joe Namath,Joe Namath,ok,1354224,0.791,60,views,hand
+qbs,Dan Marino,Dan Marino,ok,1296408,0.801,60,views,hand
+qbs,Steve McNair,Steve McNair,ok,1217328,0.811,60,views,hand
+qbs,Caleb Williams,Caleb Williams,ok,1186080,0.820,60,views,hand
+qbs,Mac Jones,Mac Jones,ok,1119360,0.829,60,views,hand
+qbs,Bo Nix,Bo Nix,ok,1099008,0.838,60,views,hand
+qbs,C. J. Stroud,C. J. Stroud,ok,1028400,0.846,60,views,hand
+qbs,Steve Young,Steve Young,ok,988296,0.854,80,views,hand
+qbs,Trevor Lawrence,Trevor Lawrence,ok,980400,0.862,80,views,hand
+qbs,Doug Flutie,Doug Flutie,ok,977664,0.869,80,views,hand
+qbs,Jay Cutler,Jay Cutler,ok,969384,0.877,80,views,hand
+qbs,Philip Rivers,Philip Rivers,ok,957480,0.884,80,views,hand
+qbs,Alex Smith,Alex Smith,ok,911040,0.892,80,views,hand
+qbs,Roger Staubach,Roger Staubach,ok,844872,0.899,80,views,hand
+qbs,Matt Ryan,Matt Ryan (American football),ok,754512,0.905,80,views,hand
+qbs,Drew Bledsoe,Drew Bledsoe,ok,741240,0.911,80,views,hand
+qbs,Jim Kelly,Jim Kelly,ok,731376,0.917,80,views,hand
+qbs,Warren Moon,Warren Moon,ok,675360,0.922,80,views,hand
+qbs,Jim McMahon,Jim McMahon,ok,652824,0.927,80,views,hand
+qbs,Fran Tarkenton,Fran Tarkenton,ok,634368,0.932,80,views,hand
+qbs,Donovan McNabb,Donovan McNabb,ok,629616,0.937,80,views,hand
+qbs,Boomer Esiason,Boomer Esiason,ok,628704,0.942,80,views,hand
+qbs,Johnny Unitas,Johnny Unitas,ok,621408,0.947,80,views,hand
+qbs,Trent Dilfer,Trent Dilfer,ok,515256,0.952,80,views,hand
+qbs,Phil Simms,Phil Simms,ok,505320,0.956,80,views,hand
+qbs,Carson Palmer,Carson Palmer,ok,502872,0.960,80,views,hand
+qbs,Jim Plunkett,Jim Plunkett,ok,499248,0.963,80,views,hand
+qbs,Randall Cunningham,Randall Cunningham,ok,471264,0.967,80,views,hand
+qbs,Ken Stabler,Ken Stabler,ok,436584,0.971,80,views,hand
+qbs,Daunte Culpepper,Daunte Culpepper,ok,413016,0.974,80,views,hand
+qbs,Matt Hasselbeck,Matt Hasselbeck,ok,393360,0.977,80,views,hand
+qbs,Bart Starr,Bart Starr,ok,352392,0.980,80,views,hand
+qbs,Vinny Testaverde,Vinny Testaverde,ok,350688,0.983,80,views,hand
+qbs,Kerry Collins,Kerry Collins,ok,282096,0.986,80,views,hand
+qbs,Bob Griese,Bob Griese,ok,254760,0.988,80,views,hand
+qbs,Otto Graham,Otto Graham,ok,245784,0.990,80,views,hand
+qbs,Y. A. Tittle,Y. A. Tittle,ok,225816,0.992,100,views,hand
+qbs,Mark Rypien,Mark Rypien,ok,214680,0.993,100,views,hand
+qbs,Len Dawson,Len Dawson,ok,208824,0.995,100,views,hand
+qbs,Ken Anderson,Ken Anderson (quarterback),ok,179712,0.997,100,views,hand
+qbs,Sammy Baugh,Sammy Baugh,ok,155640,0.998,100,views,hand
+qbs,Sid Luckman,Sid Luckman,ok,97104,0.999,100,views,hand
 rivers,Mississippi,Mississippi River,ok,1582608,0.000,10,views,wikidata
 rivers,Colorado,Colorado River,ok,714840,0.123,10,views,wikidata
 rivers,Hudson,Hudson River,ok,677808,0.178,10,views,wikidata
@@ -2413,6 +3585,80 @@ rivers,Meade River,Meade River,ok,1224,1.000,100,views,wikidata
 rivers,Munuscong River,Munuscong River,ok,768,1.000,100,views,wikidata
 rivers,Altamaha,,disambiguation,0,,100,hand,hand
 rivers,Atchafalaya,,disambiguation,0,,100,hand,hand
+rockbands,Linkin Park,Linkin Park,ok,5271120,0.000,10,views,hand
+rockbands,Metallica,Metallica,ok,4385160,0.040,10,views,hand
+rockbands,Lynyrd Skynyrd,Lynyrd Skynyrd,ok,3580224,0.073,10,views,hand
+rockbands,Eagles,Eagles (band),ok,3460608,0.100,10,views,hand
+rockbands,Red Hot Chili Peppers,Red Hot Chili Peppers,ok,3182856,0.126,10,views,hand
+rockbands,Nirvana,Nirvana (band),ok,2995272,0.151,10,views,hand
+rockbands,The Beach Boys,The Beach Boys,ok,2939616,0.173,10,views,hand
+rockbands,Guns N' Roses,Guns N' Roses,ok,2873280,0.195,10,views,hand
+rockbands,Kiss,Kiss (band),ok,2836992,0.217,10,views,hand
+rockbands,Green Day,Green Day,ok,2664192,0.239,10,views,hand
+rockbands,Alice in Chains,Alice in Chains,ok,2625504,0.259,25,views,hand
+rockbands,Creedence Clearwater Revival,Creedence Clearwater Revival,ok,2583504,0.279,25,views,hand
+rockbands,Journey,Journey (band),ok,2542944,0.298,25,views,hand
+rockbands,System of a Down,System of a Down,ok,2460144,0.318,25,views,hand
+rockbands,My Chemical Romance,My Chemical Romance,ok,2330688,0.336,25,views,hand
+rockbands,Rage Against the Machine,Rage Against the Machine,ok,2325048,0.354,25,views,hand
+rockbands,Foo Fighters,Foo Fighters,ok,2322120,0.371,25,views,hand
+rockbands,ZZ Top,ZZ Top,ok,2315016,0.389,25,views,hand
+rockbands,Pearl Jam,Pearl Jam,ok,2312928,0.407,25,views,hand
+rockbands,The Smashing Pumpkins,The Smashing Pumpkins,ok,2305032,0.424,25,views,hand
+rockbands,Steely Dan,Steely Dan,ok,2252208,0.441,25,views,hand
+rockbands,Van Halen,Van Halen,ok,2244672,0.459,25,views,hand
+rockbands,Blink-182,Blink-182,ok,2146080,0.476,25,views,hand
+rockbands,Bon Jovi,Bon Jovi,ok,2138904,0.492,25,views,hand
+rockbands,Talking Heads,Talking Heads,ok,2085240,0.508,40,views,hand
+rockbands,R.E.M.,R.E.M.,ok,2051832,0.524,40,views,hand
+rockbands,Mötley Crüe,Mötley Crüe,ok,2045400,0.539,40,views,hand
+rockbands,Grateful Dead,Grateful Dead,ok,2033184,0.555,40,views,hand
+rockbands,Tool,Tool (band),ok,1993344,0.570,40,views,hand
+rockbands,Weezer,Weezer,ok,1976160,0.585,40,views,hand
+rockbands,Toto,Toto (band),ok,1974720,0.600,40,views,hand
+rockbands,Paramore,Paramore,ok,1934784,0.615,40,views,hand
+rockbands,Heart,Heart (band),ok,1833960,0.630,40,views,hand
+rockbands,Aerosmith,Aerosmith,ok,1820232,0.644,40,views,hand
+rockbands,The Monkees,The Monkees,ok,1759176,0.657,40,views,hand
+rockbands,Chicago,Chicago (band),ok,1758720,0.671,40,views,hand
+rockbands,Stone Temple Pilots,Stone Temple Pilots,ok,1757184,0.684,40,views,hand
+rockbands,The Doors,The Doors,ok,1725072,0.697,40,views,hand
+rockbands,Imagine Dragons,Imagine Dragons,ok,1706184,0.710,60,views,hand
+rockbands,Creed,Creed (band),ok,1703904,0.723,60,views,hand
+rockbands,Ramones,Ramones,ok,1691784,0.736,60,views,hand
+rockbands,Blondie,Blondie (band),ok,1566912,0.749,60,views,hand
+rockbands,Soundgarden,Soundgarden,ok,1541136,0.761,60,views,hand
+rockbands,The Killers,The Killers,ok,1491336,0.773,60,views,hand
+rockbands,The White Stripes,The White Stripes,ok,1482384,0.784,60,views,hand
+rockbands,Maroon 5,Maroon 5,ok,1441464,0.795,60,views,hand
+rockbands,Fall Out Boy,Fall Out Boy,ok,1431360,0.806,60,views,hand
+rockbands,The Velvet Underground,The Velvet Underground,ok,1423536,0.817,60,views,hand
+rockbands,Pixies,Pixies (band),ok,1378080,0.828,60,views,hand
+rockbands,The Allman Brothers Band,The Allman Brothers Band,ok,1327608,0.838,60,views,hand
+rockbands,The Strokes,The Strokes,ok,1322352,0.848,60,views,hand
+rockbands,Styx,Styx (band),ok,1254072,0.858,80,views,hand
+rockbands,Jefferson Airplane,Jefferson Airplane,ok,1233432,0.868,80,views,hand
+rockbands,Boston,Boston (band),ok,1106136,0.877,80,views,hand
+rockbands,The Byrds,The Byrds,ok,1072032,0.885,80,views,hand
+rockbands,REO Speedwagon,REO Speedwagon,ok,1008960,0.893,80,views,hand
+rockbands,Cheap Trick,Cheap Trick,ok,993792,0.901,80,views,hand
+rockbands,Sonic Youth,Sonic Youth,ok,966840,0.909,80,views,hand
+rockbands,Kings of Leon,Kings of Leon,ok,951864,0.916,80,views,hand
+rockbands,Kansas,Kansas (band),ok,871800,0.923,80,views,hand
+rockbands,Counting Crows,Counting Crows,ok,866472,0.930,80,views,hand
+rockbands,Train,Train (band),ok,820824,0.936,80,views,hand
+rockbands,The Black Keys,The Black Keys,ok,769728,0.943,80,views,hand
+rockbands,Hootie & the Blowfish,Hootie & the Blowfish,ok,743520,0.948,80,views,hand
+rockbands,Third Eye Blind,Third Eye Blind,ok,739752,0.954,80,views,hand
+rockbands,Bruce Springsteen and the E Street Band,E Street Band,ok,680520,0.960,80,views,hand
+rockbands,Twisted Sister,Twisted Sister,ok,676968,0.965,80,views,hand
+rockbands,Poison,Poison (band),ok,598608,0.970,80,views,hand
+rockbands,Matchbox Twenty,Matchbox Twenty,ok,594696,0.974,80,views,hand
+rockbands,Vampire Weekend,Vampire Weekend,ok,575064,0.979,80,views,hand
+rockbands,Tom Petty and the Heartbreakers,Tom Petty and the Heartbreakers,ok,564984,0.983,80,views,hand
+rockbands,Huey Lewis and the News,Huey Lewis and the News,ok,562272,0.988,80,views,hand
+rockbands,The Stooges,The Stooges,ok,555480,0.992,100,views,hand
+rockbands,Ratt,Ratt,ok,529944,0.996,100,views,hand
 sesame,The Muppets,The Muppets,ok,1076928,0.000,10,views,wikidata
 sesame,Elmo,Elmo,ok,568008,0.204,10,views,wikidata
 sesame,Kermit the Frog,Kermit the Frog,ok,558216,0.311,25,views,wikidata
@@ -2464,6 +3710,51 @@ sesame,Roxie Marie,Roxie Marie,ok,168,1.000,100,views,wikidata
 sesame,Granny Bird,Granny Bird,ok,120,1.000,100,views,wikidata
 sesame,Alice Snuffleupagus,List of Sesame Street Muppets,shares page with Herry Monster,0,,100,hand,hand
 sesame,Forgetful Jones,List of Sesame Street Muppets,shares page with Herry Monster,0,,100,hand,hand
+seuss,The Cat in the Hat,The Cat in the Hat,ok,728376,0.000,10,views,hand
+seuss,The Lorax,The Lorax,ok,483672,0.179,10,views,hand
+seuss,"Oh, the Places You'll Go!","Oh, the Places You'll Go!",ok,406008,0.298,25,views,hand
+seuss,Green Eggs and Ham,Green Eggs and Ham,ok,302592,0.398,25,views,hand
+seuss,Horton Hears a Who!,Horton Hears a Who!,ok,213456,0.472,25,views,hand
+seuss,How the Grinch Stole Christmas!,How the Grinch Stole Christmas!,ok,207984,0.525,40,views,hand
+seuss,Because a Little Bug Went Ka-Choo!,Dr. Seuss bibliography,ok,183408,0.576,40,views,hand
+seuss,And to Think That I Saw It on Mulberry Street,And to Think That I Saw It on Mulberry Street,ok,148704,0.621,40,views,hand
+seuss,The Sneetches,The Sneetches and Other Stories,ok,130128,0.658,40,views,hand
+seuss,The Butter Battle Book,The Butter Battle Book,ok,121536,0.690,40,views,hand
+seuss,One Fish Two Fish Red Fish Blue Fish,"One Fish, Two Fish, Red Fish, Blue Fish",ok,110232,0.719,60,views,hand
+seuss,If I Ran the Zoo,If I Ran the Zoo,ok,89520,0.747,60,views,hand
+seuss,Yertle the Turtle,Yertle the Turtle and Other Stories,ok,84264,0.769,60,views,hand
+seuss,Gerald McBoing Boing,Gerald McBoing-Boing,ok,82992,0.789,60,views,hand
+seuss,The Cat in the Hat Comes Back,The Cat in the Hat Comes Back,ok,77184,0.810,60,views,hand
+seuss,Horton Hatches the Egg,Horton Hatches the Egg,ok,73944,0.829,60,views,hand
+seuss,Bartholomew and the Oobleck,Bartholomew and the Oobleck,ok,51816,0.847,60,views,hand
+seuss,Ten Apples Up on Top!,,missing,0,,60,hand,hand
+seuss,McElligot's Pool,McElligot's Pool,ok,49176,0.860,80,views,hand
+seuss,The 500 Hats of Bartholomew Cubbins,The 500 Hats of Bartholomew Cubbins,ok,46032,0.872,80,views,hand
+seuss,Fox in Socks,Fox in Socks,ok,44088,0.883,80,views,hand
+seuss,Daisy-Head Mayzie,Daisy-Head Mayzie,ok,43512,0.894,80,views,hand
+seuss,Hop on Pop,Hop on Pop,ok,37080,0.905,80,views,hand
+seuss,Scrambled Eggs Super!,Scrambled Eggs Super!,ok,35496,0.914,80,views,hand
+seuss,Marvin K. Mooney Will You Please Go Now!,Marvin K. Mooney Will You Please Go Now!,ok,27264,0.922,80,views,hand
+seuss,You're Only Old Once!,You're Only Old Once!,ok,23160,0.929,80,views,hand
+seuss,I Had Trouble in Getting to Solla Sollew,I Had Trouble in Getting to Solla Sollew,ok,20976,0.935,80,views,hand
+seuss,Dr. Seuss's ABC,Dr. Seuss's ABC,ok,20664,0.940,80,views,hand
+seuss,If I Ran the Circus,If I Ran the Circus,ok,19800,0.945,80,views,hand
+seuss,Thidwick the Big-Hearted Moose,Thidwick the Big-Hearted Moose,ok,19608,0.950,80,views,hand
+seuss,Wacky Wednesday,Wacky Wednesday (book),ok,18840,0.955,80,views,hand
+seuss,Mr. Brown Can Moo! Can You?,Mr. Brown Can Moo! Can You?,ok,18816,0.959,80,views,hand
+seuss,Happy Birthday to You!,Happy Birthday to You!,ok,18528,0.964,80,views,hand
+seuss,"Oh, the Thinks You Can Think!","Oh, the Thinks You Can Think!",ok,16824,0.969,80,views,hand
+seuss,The King's Stilts,The King's Stilts,ok,14736,0.973,80,views,hand
+seuss,There's a Wocket in My Pocket!,There's a Wocket in My Pocket!,ok,14400,0.976,80,views,hand
+seuss,Dr. Seuss's Sleep Book,Dr. Seuss's Sleep Book,ok,13560,0.980,80,views,hand
+seuss,I Can Read with My Eyes Shut!,I Can Read with My Eyes Shut!,ok,11856,0.983,80,views,hand
+seuss,What Pet Should I Get?,What Pet Should I Get?,ok,11640,0.986,80,views,hand
+seuss,The Foot Book,The Foot Book,ok,11136,0.989,80,views,hand
+seuss,My Book About Me,,missing,0,,80,hand,hand
+seuss,Did I Ever Tell You How Lucky You Are?,Did I Ever Tell You How Lucky You Are?,ok,9648,0.992,100,views,hand
+seuss,Hunches in Bunches,Hunches in Bunches,ok,9144,0.994,100,views,hand
+seuss,Great Day for Up!,Great Day for Up!,ok,8592,0.996,100,views,hand
+seuss,The Shape of Me and Other Stuff,The Shape of Me and Other Stuff,ok,6552,0.998,100,views,hand
 signers,Thomas Jefferson,Thomas Jefferson,ok,4911192,0.000,10,views,wikidata
 signers,Benjamin Franklin,Benjamin Franklin,ok,4256760,0.264,25,views,wikidata
 signers,John Adams,John Adams,ok,3917112,0.493,25,views,hand
@@ -2724,6 +4015,101 @@ simpsons,The Winfields,The Winfields,ok,24,1.000,100,views,wikidata
 simpsons,Ray Magini,Ray Magini,ok,24,1.000,100,views,wikidata
 simpsons,Homer Glumplich,Homer Glumplich,ok,24,1.000,100,views,wikidata
 simpsons,Roy,Roy (The Simpsons),ok,24,1.000,100,views,wikidata
+sitcoms,Ted Lasso,Ted Lasso,ok,6617304,0.000,10,views,hand
+sitcoms,The Big Bang Theory,The Big Bang Theory,ok,4705920,0.044,10,views,hand
+sitcoms,The Simpsons,The Simpsons,ok,4670592,0.076,10,views,hand
+sitcoms,The Office,The Office (American TV series),ok,3928320,0.107,10,views,hand
+sitcoms,Young Sheldon,Young Sheldon,ok,3849192,0.134,10,views,hand
+sitcoms,It's Always Sunny in Philadelphia,It's Always Sunny in Philadelphia,ok,3834936,0.159,10,views,hand
+sitcoms,Friends,Friends,ok,3584256,0.185,10,views,hand
+sitcoms,South Park,South Park,ok,3530400,0.209,10,views,hand
+sitcoms,Modern Family,Modern Family,ok,3476520,0.233,10,views,hand
+sitcoms,Only Murders in the Building,Only Murders in the Building,ok,3188952,0.256,25,views,hand
+sitcoms,Abbott Elementary,Abbott Elementary,ok,3141456,0.277,25,views,hand
+sitcoms,Family Guy,Family Guy,ok,2964984,0.299,25,views,hand
+sitcoms,Ghosts,Ghosts (American TV series),ok,2925816,0.318,25,views,hand
+sitcoms,Malcolm in the Middle,Malcolm in the Middle,ok,2702256,0.338,25,views,hand
+sitcoms,The Middle,The Middle (TV series),ok,2632728,0.356,25,views,hand
+sitcoms,The Golden Girls,The Golden Girls,ok,2405064,0.374,25,views,hand
+sitcoms,Seinfeld,Seinfeld,ok,2404824,0.390,25,views,hand
+sitcoms,How I Met Your Mother,How I Met Your Mother,ok,2338368,0.406,25,views,hand
+sitcoms,Two and a Half Men,Two and a Half Men,ok,2312520,0.422,25,views,hand
+sitcoms,Curb Your Enthusiasm,Curb Your Enthusiasm,ok,2252304,0.437,25,views,hand
+sitcoms,What We Do in the Shadows,What We Do in the Shadows (TV series),ok,2247576,0.452,25,views,hand
+sitcoms,Parks and Recreation,Parks and Recreation,ok,2213160,0.467,25,views,hand
+sitcoms,Arrested Development,Arrested Development,ok,2040288,0.482,25,views,hand
+sitcoms,Brooklyn Nine-Nine,Brooklyn Nine-Nine,ok,1970184,0.496,25,views,hand
+sitcoms,M*A*S*H,M*A*S*H (TV series),ok,1933968,0.509,40,views,hand
+sitcoms,Scrubs,Scrubs (2001 TV series),ok,1909632,0.522,40,views,hand
+sitcoms,The Good Place,The Good Place,ok,1824360,0.535,40,views,hand
+sitcoms,Cheers,Cheers,ok,1778712,0.547,40,views,hand
+sitcoms,Mom,Mom (TV series),ok,1750056,0.559,40,views,hand
+sitcoms,King of the Hill,King of the Hill,ok,1737768,0.571,40,views,hand
+sitcoms,Community,Community (TV series),ok,1727448,0.582,40,views,hand
+sitcoms,Girls,Girls (TV series),ok,1712832,0.594,40,views,hand
+sitcoms,Frasier,Frasier,ok,1689288,0.606,40,views,hand
+sitcoms,Bob's Burgers,Bob's Burgers,ok,1648176,0.617,40,views,hand
+sitcoms,Everybody Loves Raymond,Everybody Loves Raymond,ok,1605528,0.628,40,views,hand
+sitcoms,Married... with Children,Married... with Children,ok,1523328,0.639,40,views,hand
+sitcoms,The Addams Family,The Addams Family,ok,1451088,0.649,40,views,hand
+sitcoms,That '70s Show,That '70s Show,ok,1446624,0.659,40,views,hand
+sitcoms,Silicon Valley,Silicon Valley (TV series),ok,1394232,0.668,40,views,hand
+sitcoms,Home Improvement,Home Improvement (TV series),ok,1317984,0.678,40,views,hand
+sitcoms,Superstore,Superstore (TV series),ok,1299288,0.686,40,views,hand
+sitcoms,New Girl,New Girl,ok,1284768,0.695,40,views,hand
+sitcoms,30 Rock,30 Rock,ok,1284576,0.704,60,views,hand
+sitcoms,Happy Days,Happy Days,ok,1265592,0.712,60,views,hand
+sitcoms,Full House,Full House,ok,1256424,0.721,60,views,hand
+sitcoms,The King of Queens,The King of Queens,ok,1231224,0.729,60,views,hand
+sitcoms,The Fresh Prince of Bel-Air,The Fresh Prince of Bel-Air,ok,1203192,0.738,60,views,hand
+sitcoms,Boy Meets World,Boy Meets World,ok,1202256,0.746,60,views,hand
+sitcoms,Saved by the Bell,Saved by the Bell,ok,1178016,0.754,60,views,hand
+sitcoms,Roseanne,Roseanne,ok,1159176,0.762,60,views,hand
+sitcoms,Veep,Veep,ok,1114968,0.769,60,views,hand
+sitcoms,Everybody Hates Chris,Everybody Hates Chris,ok,1107840,0.777,60,views,hand
+sitcoms,The Brady Bunch,The Brady Bunch,ok,1102512,0.784,60,views,hand
+sitcoms,Will & Grace,Will & Grace,ok,1081152,0.792,60,views,hand
+sitcoms,Gilligan's Island,Gilligan's Island,ok,1072848,0.799,60,views,hand
+sitcoms,All in the Family,All in the Family,ok,1029120,0.806,60,views,hand
+sitcoms,The Goldbergs,The Goldbergs (2013 TV series),ok,1027128,0.813,60,views,hand
+sitcoms,Bewitched,Bewitched,ok,1020048,0.820,60,views,hand
+sitcoms,Three's Company,Three's Company,ok,976296,0.827,60,views,hand
+sitcoms,Family Matters,Family Matters,ok,969816,0.833,60,views,hand
+sitcoms,The Cosby Show,The Cosby Show,ok,932352,0.840,60,views,hand
+sitcoms,Fresh Off the Boat,Fresh Off the Boat,ok,928128,0.846,60,views,hand
+sitcoms,The Wonder Years,The Wonder Years,ok,927408,0.852,80,views,hand
+sitcoms,The Andy Griffith Show,The Andy Griffith Show,ok,923088,0.858,80,views,hand
+sitcoms,Atlanta,Atlanta (TV series),ok,918504,0.865,80,views,hand
+sitcoms,Last Man Standing,Last Man Standing (American TV series),ok,908640,0.871,80,views,hand
+sitcoms,I Love Lucy,I Love Lucy,ok,898824,0.877,80,views,hand
+sitcoms,Leave It to Beaver,Leave It to Beaver,ok,846696,0.883,80,views,hand
+sitcoms,The Conners,The Conners,ok,839568,0.889,80,views,hand
+sitcoms,Family Ties,Family Ties,ok,809640,0.894,80,views,hand
+sitcoms,Hogan's Heroes,Hogan's Heroes,ok,798096,0.900,80,views,hand
+sitcoms,Taxi,Taxi (TV series),ok,776040,0.905,80,views,hand
+sitcoms,The Munsters,The Munsters,ok,762720,0.910,80,views,hand
+sitcoms,Diff'rent Strokes,Diff'rent Strokes,ok,750432,0.915,80,views,hand
+sitcoms,Growing Pains,Growing Pains,ok,727944,0.920,80,views,hand
+sitcoms,Laverne & Shirley,Laverne & Shirley,ok,719952,0.925,80,views,hand
+sitcoms,Night Court,Night Court,ok,680808,0.930,80,views,hand
+sitcoms,Designing Women,Designing Women,ok,657120,0.935,80,views,hand
+sitcoms,Sanford and Son,Sanford and Son,ok,646392,0.939,80,views,hand
+sitcoms,The Honeymooners,The Honeymooners,ok,642912,0.943,80,views,hand
+sitcoms,Black-ish,Black-ish,ok,635664,0.948,80,views,hand
+sitcoms,The Jeffersons,The Jeffersons,ok,633792,0.952,80,views,hand
+sitcoms,Unbreakable Kimmy Schmidt,Unbreakable Kimmy Schmidt,ok,631560,0.956,80,views,hand
+sitcoms,The Mary Tyler Moore Show,The Mary Tyler Moore Show,ok,613488,0.960,80,views,hand
+sitcoms,Get Smart,Get Smart,ok,600288,0.965,80,views,hand
+sitcoms,"Welcome Back, Kotter","Welcome Back, Kotter",ok,593568,0.969,80,views,hand
+sitcoms,Mork & Mindy,Mork & Mindy,ok,578544,0.973,80,views,hand
+sitcoms,Reba,Reba (TV series),ok,570744,0.976,80,views,hand
+sitcoms,Spin City,Spin City,ok,555072,0.980,80,views,hand
+sitcoms,Broad City,Broad City,ok,549816,0.984,80,views,hand
+sitcoms,According to Jim,According to Jim,ok,508440,0.988,80,views,hand
+sitcoms,Insecure,Insecure (TV series),ok,456480,0.991,100,views,hand
+sitcoms,Murphy Brown,Murphy Brown,ok,430128,0.994,100,views,hand
+sitcoms,Newhart,Newhart,ok,407280,0.997,100,views,hand
+sitcoms,Hacks,Hacks,ok,35496,1.000,100,views,hand
 soda,Coca-Cola,Coca-Cola,ok,2886624,0.000,10,views,hand
 soda,Dr Pepper,Dr Pepper,ok,1663512,0.149,10,views,wikidata
 soda,Pepsi,Pepsi,ok,1258320,0.236,10,views,hand
@@ -2828,6 +4214,80 @@ soda,Hydrox Corporation,Hydrox Corporation,ok,4008,1.000,100,views,wikidata
 soda,dnL,DnL,ok,2520,1.000,100,views,wikidata
 soda,Pure Leaf,Pure leaf,ok,1776,1.000,100,views,wikidata
 soda,Shasta,Shasta Beverages,ok,912,1.000,100,views,hand
+south,Texas,Texas,ok,4060704,0.000,10,views,hand
+south,Florida,Florida,ok,3048888,0.121,10,views,hand
+south,Georgia,Georgia (U.S. state),ok,2431608,0.213,10,views,hand
+south,North Carolina,North Carolina,ok,2358696,0.285,25,views,hand
+south,Virginia,Virginia,ok,2322504,0.356,25,views,hand
+south,Maryland,Maryland,ok,1997088,0.426,25,views,hand
+south,Tennessee,Tennessee,ok,1990176,0.485,25,views,hand
+south,Louisiana,Louisiana,ok,1948968,0.545,40,views,hand
+south,Oklahoma,Oklahoma,ok,1908264,0.603,40,views,hand
+south,Alabama,Alabama,ok,1888896,0.660,40,views,hand
+south,Mississippi,Mississippi,ok,1668336,0.717,60,views,hand
+south,Kentucky,Kentucky,ok,1664904,0.767,60,views,hand
+south,West Virginia,West Virginia,ok,1627824,0.816,60,views,hand
+south,Arkansas,Arkansas,ok,1555608,0.865,80,views,hand
+south,Delaware,Delaware,ok,1487952,0.912,80,views,hand
+south,South Carolina,South Carolina,ok,1462728,0.956,80,views,hand
+statenick,Sunshine State,Sunshine State,hand tiers,,,10,hand,hand
+statenick,Lone Star State,Lone Star State,hand tiers,,,10,hand,hand
+statenick,Golden State,Golden State,hand tiers,,,10,hand,hand
+statenick,Empire State,Empire State,hand tiers,,,10,hand,hand
+statenick,Garden State,Garden State,hand tiers,,,10,hand,hand
+statenick,Aloha State,Aloha State,hand tiers,,,10,hand,hand
+statenick,Show Me State,Show Me State,hand tiers,,,10,hand,hand
+statenick,Bluegrass State,Bluegrass State,hand tiers,,,25,hand,hand
+statenick,Peach State,Peach State,hand tiers,,,25,hand,hand
+statenick,Keystone State,Keystone State,hand tiers,,,25,hand,hand
+statenick,Grand Canyon State,Grand Canyon State,hand tiers,,,25,hand,hand
+statenick,Last Frontier,Last Frontier,hand tiers,,,25,hand,hand
+statenick,Badger State,Badger State,hand tiers,,,25,hand,hand
+statenick,Buckeye State,Buckeye State,hand tiers,,,25,hand,hand
+statenick,Hoosier State,Hoosier State,hand tiers,,,25,hand,hand
+statenick,Great Lakes State,Great Lakes State,hand tiers,,,25,hand,hand
+statenick,Land of Lincoln,Land of Lincoln,hand tiers,,,25,hand,hand
+statenick,Volunteer State,Volunteer State,hand tiers,,,40,hand,hand
+statenick,Evergreen State,Evergreen State,hand tiers,,,40,hand,hand
+statenick,Tar Heel State,Tar Heel State,hand tiers,,,40,hand,hand
+statenick,Bay State,Bay State,hand tiers,,,40,hand,hand
+statenick,Centennial State,Centennial State,hand tiers,,,40,hand,hand
+statenick,Old Dominion,Old Dominion,hand tiers,,,40,hand,hand
+statenick,Hawkeye State,Hawkeye State,hand tiers,,,40,hand,hand
+statenick,Sooner State,Sooner State,hand tiers,,,40,hand,hand
+statenick,Big Sky Country,Big Sky Country,hand tiers,,,40,hand,hand
+statenick,Silver State,Silver State,hand tiers,,,40,hand,hand
+statenick,Land of Enchantment,Land of Enchantment,hand tiers,,,40,hand,hand
+statenick,Magnolia State,Magnolia State,hand tiers,,,60,hand,hand
+statenick,Pelican State,Pelican State,hand tiers,,,60,hand,hand
+statenick,Granite State,Granite State,hand tiers,,,60,hand,hand
+statenick,Green Mountain State,Green Mountain State,hand tiers,,,60,hand,hand
+statenick,Ocean State,Ocean State,hand tiers,,,60,hand,hand
+statenick,Palmetto State,Palmetto State,hand tiers,,,60,hand,hand
+statenick,Mountain State,Mountain State,hand tiers,,,60,hand,hand
+statenick,Constitution State,Constitution State,hand tiers,,,60,hand,hand
+statenick,First State,First State,hand tiers,,,60,hand,hand
+statenick,Old Line State,Old Line State,hand tiers,,,60,hand,hand
+statenick,Pine Tree State,Pine Tree State,hand tiers,,,60,hand,hand
+statenick,Gopher State,Gopher State,hand tiers,,,60,hand,hand
+statenick,North Star State,North Star State,hand tiers,,,80,hand,hand
+statenick,Beehive State,Beehive State,hand tiers,,,80,hand,hand
+statenick,Treasure State,Treasure State,hand tiers,,,80,hand,hand
+statenick,Cornhusker State,Cornhusker State,hand tiers,,,80,hand,hand
+statenick,Sunflower State,Sunflower State,hand tiers,,,80,hand,hand
+statenick,Natural State,Natural State,hand tiers,,,80,hand,hand
+statenick,Beaver State,Beaver State,hand tiers,,,80,hand,hand
+statenick,Gem State,Gem State,hand tiers,,,80,hand,hand
+statenick,Equality State,Equality State,hand tiers,,,80,hand,hand
+statenick,Cowboy State,Cowboy State,hand tiers,,,80,hand,hand
+statenick,Mount Rushmore State,Mount Rushmore State,hand tiers,,,100,hand,hand
+statenick,Peace Garden State,Peace Garden State,hand tiers,,,100,hand,hand
+statenick,Yellowhammer State,Yellowhammer State,hand tiers,,,100,hand,hand
+statenick,Heart of Dixie,Heart of Dixie,hand tiers,,,100,hand,hand
+statenick,Prairie State,Prairie State,hand tiers,,,100,hand,hand
+statenick,Old North State,Old North State,hand tiers,,,100,hand,hand
+statenick,Diamond State,Diamond State,hand tiers,,,100,hand,hand
+statenick,Nutmeg State,Nutmeg State,hand tiers,,,100,hand,hand
 states,Hawaii,Hawaii,ok,6027648,0.000,10,views,wikidata
 states,California,California,ok,5653152,0.054,10,views,wikidata
 states,Texas,Texas,ok,4060704,0.106,10,views,wikidata
@@ -2850,7 +4310,7 @@ states,Missouri,Missouri,ok,2131488,0.497,25,views,wikidata
 states,New Mexico,New Mexico,ok,2077752,0.516,40,views,wikidata
 states,Illinois,Illinois,ok,2052336,0.535,40,views,wikidata
 states,Colorado,Colorado,ok,2033472,0.554,40,views,wikidata
-states,Arizona,Arizona,ok,2029176,0.572,40,views,hand
+states,Arizona,Arizona,ok,2029176,0.572,40,views,wikidata
 states,Connecticut,Connecticut,ok,2028600,0.590,40,views,wikidata
 states,Montana,Montana,ok,2015880,0.609,40,views,wikidata
 states,Maryland,Maryland,ok,1997088,0.627,40,views,wikidata
@@ -3187,8 +4647,8 @@ stores,Black Bear Diner,Black Bear Diner,ok,45024,0.889,80,views,wikidata
 stores,Lids,Lids (store),ok,44928,0.890,80,views,wikidata
 stores,P. C. Richard & Son,P. C. Richard & Son,ok,44592,0.890,80,views,wikidata
 stores,Half Price Books,Half Price Books,ok,44568,0.891,80,views,wikidata
-stores,Showcase Cinemas,Showcase Cinemas,ok,44400,0.892,80,views,wikidata
 stores,Graeter's,Graeter's,ok,44400,0.892,80,views,wikidata
+stores,Showcase Cinemas,Showcase Cinemas,ok,44400,0.892,80,views,wikidata
 stores,Big Chicken,Big Chicken (restaurant chain),ok,44328,0.893,80,views,wikidata
 stores,Lazarus,Lazarus (department store),ok,44280,0.893,80,views,wikidata
 stores,Amoeba Music,Amoeba Music,ok,44040,0.894,80,views,wikidata
@@ -3390,8 +4850,8 @@ stores,Garfinckel's,Garfinckel's,ok,17472,0.964,80,views,wikidata
 stores,Bush's Chicken,Bush's Chicken,ok,17352,0.964,80,views,wikidata
 stores,True Food Kitchen,True Food Kitchen,ok,17256,0.965,80,views,wikidata
 stores,Nedick's,Nedick's,ok,17232,0.965,80,views,wikidata
-stores,Bill Miller Bar-B-Q Enterprises,Bill Miller Bar-B-Q Enterprises,ok,17016,0.965,80,views,wikidata
 stores,Call Your Mother,Call Your Mother (restaurant),ok,17016,0.965,80,views,wikidata
+stores,Bill Miller Bar-B-Q Enterprises,Bill Miller Bar-B-Q Enterprises,ok,17016,0.965,80,views,wikidata
 stores,Cheer Athletics,Cheer Athletics,ok,16896,0.966,80,views,wikidata
 stores,Martinizing Dry Cleaning,Martinizing Dry Cleaning,ok,16872,0.966,80,views,wikidata
 stores,Atlanta Bread Company,Atlanta Bread Company,ok,16800,0.966,80,views,wikidata
@@ -3496,8 +4956,8 @@ stores,Sushisamba,Sushisamba,ok,9960,0.982,80,views,wikidata
 stores,Pergament Home Centers,Pergament Home Centers,ok,9960,0.982,80,views,wikidata
 stores,Goodrich Quality Theaters,Goodrich Quality Theaters,ok,9912,0.982,80,views,wikidata
 stores,Kerasotes Theatres,Kerasotes Theatres,ok,9648,0.982,80,views,wikidata
-stores,Mitchell's Fish Market,Mitchell's Fish Market,ok,9624,0.983,80,views,wikidata
 stores,Big Gay Ice Cream,Big Gay Ice Cream,ok,9624,0.983,80,views,wikidata
+stores,Mitchell's Fish Market,Mitchell's Fish Market,ok,9624,0.983,80,views,wikidata
 stores,"Drury Lane Theatres, Illinois",Drury Lane Theatre (Illinois),ok,9600,0.983,80,views,wikidata
 stores,Weinstock's,Weinstock's,ok,9528,0.983,80,views,wikidata
 stores,Fox's Pizza Den,Fox's Pizza Den,ok,9504,0.983,80,views,wikidata
@@ -3545,8 +5005,8 @@ stores,Cobb Theatres,Cobb Theatres,ok,7992,0.987,80,views,wikidata
 stores,Barberitos,Barberitos,ok,7944,0.988,80,views,wikidata
 stores,Cotton Patch Café,Cotton Patch Café,ok,7920,0.988,80,views,wikidata
 stores,Casper's,Casper's,ok,7896,0.988,80,views,wikidata
-stores,Gasho of Japan,Gasho of Japan,ok,7872,0.988,80,views,wikidata
 stores,Zum Zum,Zum Zum,ok,7872,0.988,80,views,wikidata
+stores,Gasho of Japan,Gasho of Japan,ok,7872,0.988,80,views,wikidata
 stores,McCoy Corporation,McCoy's Building Supply,ok,7848,0.988,80,views,wikidata
 stores,S&W Cafeteria,S&W Cafeteria,ok,7824,0.988,80,views,wikidata
 stores,Happy Harry's,Happy Harry's,ok,7824,0.988,80,views,wikidata
@@ -3707,8 +5167,8 @@ stores,Blue Ribbon Barbecue,Blue Ribbon Barbecue,ok,2736,0.998,100,views,wikidat
 stores,Henry C. Lytton & Co.,Henry C. Lytton & Co.,ok,2712,0.998,100,views,wikidata
 stores,SuperTarget,SuperTarget,ok,2712,0.998,100,views,wikidata
 stores,Comfort Dental,Comfort Dental,ok,2712,0.998,100,views,wikidata
-stores,Sushi Roku,Sushi Roku,ok,2688,0.998,100,views,wikidata
 stores,Shopper's City,Shoppers' City,ok,2688,0.998,100,views,wikidata
+stores,Sushi Roku,Sushi Roku,ok,2688,0.998,100,views,wikidata
 stores,Martin's BBQ,Martin's BBQ,ok,2640,0.998,100,views,wikidata
 stores,Native Foods Cafe,Native Foods Cafe,ok,2640,0.998,100,views,wikidata
 stores,Kline's Dairy Bar,Kline's Dairy Bar,ok,2616,0.998,100,views,wikidata
@@ -3809,6 +5269,144 @@ stores,Capriotti's,Capriotti's Sandwich Shop,ok,48,1.000,100,views,wikidata
 stores,Dollar General Market,Dollar General Market,ok,48,1.000,100,views,wikidata
 stores,Conoco,Conoco (brand),ok,48,1.000,100,views,wikidata
 stores,Santikos Entertainment,Santikos Entertainment,ok,24,1.000,100,views,wikidata
+swift,The Tortured Poets Department,The Tortured Poets Department,ok,1504224,0.000,10,views,hand
+swift,The Fate of Ophelia,The Fate of Ophelia,ok,825432,0.148,10,views,hand
+swift,Opalite,Opalite (song),ok,532728,0.229,10,views,hand
+swift,Love Story,Love Story (Taylor Swift song),ok,327312,0.282,25,views,hand
+swift,Bad Blood,Bad Blood (Taylor Swift song),ok,312888,0.314,25,views,hand
+swift,Elizabeth Taylor,Elizabeth Taylor (song),ok,286248,0.345,25,views,hand
+swift,Cruel Summer,Cruel Summer (Taylor Swift song),ok,270696,0.373,25,views,hand
+swift,Blank Space,Blank Space,ok,264840,0.399,25,views,hand
+swift,Shake It Off,Shake It Off,ok,255984,0.426,25,views,hand
+swift,Fortnight,Fortnight (song),ok,249768,0.451,25,views,hand
+swift,All Too Well,All Too Well,ok,206424,0.475,25,views,hand
+swift,Look What You Made Me Do,Look What You Made Me Do,ok,206232,0.496,25,views,hand
+swift,22,22 (Taylor Swift song),ok,201648,0.516,40,views,hand
+swift,You Belong with Me,You Belong with Me,ok,191832,0.536,40,views,hand
+swift,Anti-Hero,Anti-Hero (song),ok,191448,0.555,40,views,hand
+swift,Me!,Me!,ok,188304,0.573,40,views,hand
+swift,The 1,The 1,ok,163920,0.592,40,views,hand
+swift,We Are Never Ever Getting Back Together,We Are Never Ever Getting Back Together,ok,162096,0.608,40,views,hand
+swift,Style,Style (Taylor Swift song),ok,147600,0.624,40,views,hand
+swift,Tim McGraw,Tim McGraw (song),ok,143904,0.639,40,views,hand
+swift,I Knew You Were Trouble,I Knew You Were Trouble,ok,135792,0.653,40,views,hand
+swift,You Need to Calm Down,You Need to Calm Down,ok,131016,0.666,40,views,hand
+swift,I Can Do It with a Broken Heart,I Can Do It with a Broken Heart,ok,130968,0.679,40,views,hand
+swift,Wildest Dreams,Wildest Dreams,ok,110400,0.692,40,views,hand
+swift,Cardigan,Cardigan (song),ok,105864,0.703,60,views,hand
+swift,Teardrops on My Guitar,Teardrops on My Guitar,ok,105792,0.713,60,views,hand
+swift,Betty,Betty (Taylor Swift song),ok,101688,0.724,60,views,hand
+swift,Exile,Exile (song),ok,101136,0.734,60,views,hand
+swift,Karma,Karma (Taylor Swift song),ok,99864,0.744,60,views,hand
+swift,Lavender Haze,Lavender Haze,ok,93288,0.753,60,views,hand
+swift,...Ready for It?,...Ready for It?,ok,91368,0.763,60,views,hand
+swift,Delicate,Delicate (Taylor Swift song),ok,89592,0.772,60,views,hand
+swift,Lover,Lover (Taylor Swift song),ok,88656,0.780,60,views,hand
+swift,Back to December,Back to December,ok,85800,0.789,60,views,hand
+swift,Our Song,Our Song,ok,83736,0.798,60,views,hand
+swift,Is It Over Now?,Is It Over Now?,ok,82872,0.806,60,views,hand
+swift,Safe & Sound,Safe & Sound (Taylor Swift song),ok,81360,0.814,60,views,hand
+swift,Willow,Willow (song),ok,78864,0.822,60,views,hand
+swift,Mean,Mean (song),ok,78168,0.830,60,views,hand
+swift,The Man,The Man (Taylor Swift song),ok,78096,0.837,60,views,hand
+swift,Father Figure,Father Figure (Taylor Swift song),ok,78048,0.845,60,views,hand
+swift,Enchanted,Enchanted (Taylor Swift song),ok,77688,0.853,80,views,hand
+swift,Wood,Wood (song),ok,70968,0.860,80,views,hand
+swift,Mine,Mine (Taylor Swift song),ok,67776,0.867,80,views,hand
+swift,New Romantics,New Romantics (song),ok,66528,0.874,80,views,hand
+swift,Out of the Woods,Out of the Woods,ok,66000,0.881,80,views,hand
+swift,Champagne Problems,Champagne Problems (Taylor Swift song),ok,63576,0.887,80,views,hand
+swift,Everything Has Changed,Everything Has Changed,ok,61824,0.893,80,views,hand
+swift,End Game,End Game (song),ok,61776,0.899,80,views,hand
+swift,White Horse,White Horse (Taylor Swift song),ok,58632,0.905,80,views,hand
+swift,Red,Red (Taylor Swift song),ok,58368,0.911,80,views,hand
+swift,Welcome to New York,Welcome to New York (song),ok,57744,0.917,80,views,hand
+swift,August,August (song),ok,54912,0.923,80,views,hand
+swift,Getaway Car,Getaway Car (Taylor Swift song),ok,53472,0.928,80,views,hand
+swift,Florida!!!,Florida!!!,ok,50544,0.933,80,views,hand
+swift,Fearless,Fearless (Taylor Swift song),ok,50496,0.938,80,views,hand
+swift,Long Live,Long Live (Taylor Swift song),ok,50208,0.943,80,views,hand
+swift,Begin Again,Begin Again (Taylor Swift song),ok,49200,0.948,80,views,hand
+swift,Message in a Bottle,Message in a Bottle (Taylor Swift song),ok,48600,0.953,80,views,hand
+swift,Don't Blame Me,Don't Blame Me (Taylor Swift song),ok,45696,0.958,80,views,hand
+swift,Bejeweled,Bejeweled (song),ok,44520,0.962,80,views,hand
+swift,Sparks Fly,Sparks Fly (song),ok,43272,0.967,80,views,hand
+swift,"So Long, London","So Long, London",ok,38400,0.971,80,views,hand
+swift,Down Bad,Down Bad (Taylor Swift song),ok,37056,0.975,80,views,hand
+swift,Eyes Open,Eyes Open (song),ok,36696,0.978,80,views,hand
+swift,Clean,Clean (song),ok,35496,0.982,80,views,hand
+swift,Midnight Rain,Midnight Rain,ok,29424,0.986,80,views,hand
+swift,Dress,Dress (Taylor Swift song),ok,26688,0.988,80,views,hand
+swift,Gorgeous,Gorgeous (Taylor Swift song),ok,24432,0.991,100,views,hand
+swift,Paper Rings,Paper Rings,ok,23376,0.993,100,views,hand
+swift,Change,Change (Taylor Swift song),ok,23256,0.996,100,views,hand
+swift,Mr. Perfectly Fine,Mr. Perfectly Fine,ok,19872,0.998,100,views,hand
+techco,YouTube,YouTube,ok,34172280,0.000,10,views,hand
+techco,Instagram,Instagram,ok,25764408,0.215,10,views,hand
+techco,Google,Google,ok,15049176,0.377,25,views,hand
+techco,OpenAI,OpenAI,ok,5949672,0.471,25,views,hand
+techco,Amazon,Amazon (company),ok,5292768,0.509,40,views,hand
+techco,Apple,Apple Inc.,ok,5009304,0.542,40,views,hand
+techco,Nvidia,Nvidia,ok,4826976,0.574,40,views,hand
+techco,Microsoft,Microsoft,ok,4268568,0.604,40,views,hand
+techco,Reddit,Reddit,ok,3757152,0.631,40,views,hand
+techco,Anthropic,Anthropic,ok,3359592,0.654,40,views,hand
+techco,LinkedIn,LinkedIn,ok,3308544,0.675,40,views,hand
+techco,Tesla,"Tesla, Inc.",ok,3161568,0.696,40,views,hand
+techco,Meta,Meta Platforms,ok,3022944,0.716,60,views,hand
+techco,Oracle,Oracle Corporation,ok,2672952,0.735,60,views,hand
+techco,SpaceX,SpaceX,ok,2453952,0.752,60,views,hand
+techco,Pinterest,Pinterest,ok,2325504,0.767,60,views,hand
+techco,IBM,IBM,ok,2013384,0.782,60,views,hand
+techco,PayPal,PayPal,ok,1913160,0.795,60,views,hand
+techco,eBay,EBay,ok,1801200,0.807,60,views,hand
+techco,Uber,Uber,ok,1408824,0.818,60,views,hand
+techco,Airbnb,Airbnb,ok,1311888,0.827,60,views,hand
+techco,Intel,Intel,ok,1284048,0.835,60,views,hand
+techco,Salesforce,Salesforce,ok,1256016,0.843,60,views,hand
+techco,Motorola,Motorola,ok,1237560,0.851,80,views,hand
+techco,AMD,AMD,ok,1227504,0.859,80,views,hand
+techco,Myspace,Myspace,ok,974568,0.867,80,views,hand
+techco,AOL,AOL,ok,948288,0.873,80,views,hand
+techco,Broadcom,Broadcom,ok,893664,0.879,80,views,hand
+techco,Databricks,Databricks,ok,884952,0.884,80,views,hand
+techco,Cloudflare,Cloudflare,ok,853824,0.890,80,views,hand
+techco,Qualcomm,Qualcomm,ok,810456,0.895,80,views,hand
+techco,DoorDash,DoorDash,ok,802920,0.900,80,views,hand
+techco,Adobe,Adobe Inc.,ok,784848,0.905,80,views,hand
+techco,Cisco,Cisco,ok,775872,0.910,80,views,hand
+techco,ServiceNow,ServiceNow,ok,735384,0.915,80,views,hand
+techco,Micron,Micron Technology,ok,732888,0.920,80,views,hand
+techco,Dell,Dell,ok,711048,0.924,80,views,hand
+techco,Twitter,"Twitter, Inc.",ok,707016,0.929,80,views,hand
+techco,Texas Instruments,Texas Instruments,ok,686352,0.933,80,views,hand
+techco,Sun Microsystems,Sun Microsystems,ok,662016,0.938,80,views,hand
+techco,Square,"Block, Inc.",ok,633336,0.942,80,views,hand
+techco,HP,HP Inc.,ok,629856,0.946,80,views,hand
+techco,Napster,Napster,ok,629520,0.950,80,views,hand
+techco,Netflix,"Netflix, Inc.",ok,616200,0.954,80,views,hand
+techco,Snowflake,Snowflake Inc.,ok,601368,0.958,80,views,hand
+techco,Snap,Snap Inc.,ok,513264,0.961,80,views,hand
+techco,Netscape,Netscape,ok,501744,0.965,80,views,hand
+techco,Xerox,Xerox,ok,478776,0.968,80,views,hand
+techco,VMware,VMware,ok,468048,0.971,80,views,hand
+techco,Workday,"Workday, Inc.",ok,448080,0.974,80,views,hand
+techco,Hewlett Packard Enterprise,Hewlett Packard Enterprise,ok,425976,0.976,80,views,hand
+techco,Intuit,Intuit,ok,402408,0.979,80,views,hand
+techco,Compaq,Compaq,ok,362016,0.982,80,views,hand
+techco,Akamai,Akamai Technologies,ok,355152,0.984,80,views,hand
+techco,Dropbox,Dropbox,ok,328368,0.986,80,views,hand
+techco,Western Digital,Western Digital,ok,276816,0.988,80,views,hand
+techco,Lyft,Lyft,ok,270552,0.990,80,views,hand
+techco,Atari,"Atari, Inc.",ok,255912,0.992,100,views,hand
+techco,Twilio,Twilio,ok,240456,0.993,100,views,hand
+techco,Tableau,Tableau Software,ok,237648,0.995,100,views,hand
+techco,Seagate,Seagate Technology,ok,222504,0.996,100,views,hand
+techco,Slack,Slack Technologies,ok,143136,0.998,100,views,hand
+techco,Palantir,Palantir,ok,125928,0.999,100,views,hand
+techco,Yahoo,Yahoo Inc. (2017–present),ok,74112,0.999,100,views,hand
+techco,Zoom,Zoom Corporation,ok,23712,1.000,100,views,hand
+techco,Stripe,"Stripe, LLC",ok,48,1.000,100,views,hand
 thanks,Turkey,Turkey as food,hand tiers,,,10,hand,hand
 thanks,Mashed potatoes,Mashed potatoes,hand tiers,,,10,hand,hand
 thanks,Stuffing,Stuffing,hand tiers,,,10,hand,hand
@@ -3870,3 +5468,132 @@ twoword,New Hampshire,New Hampshire,ok,1525680,0.722,60,views,hand
 twoword,South Carolina,South Carolina,ok,1462728,0.804,60,views,hand
 twoword,South Dakota,South Dakota,ok,1134120,0.882,80,views,hand
 twoword,North Dakota,North Dakota,ok,1060608,0.943,80,views,hand
+universities,Harvard University,Harvard University,ok,3200400,0.000,10,views,hand
+universities,Stanford University,Stanford University,ok,1949064,0.052,10,views,hand
+universities,Columbia University,Columbia University,ok,1855176,0.084,10,views,hand
+universities,Yale University,Yale University,ok,1758816,0.114,10,views,hand
+universities,University of Pennsylvania,University of Pennsylvania,ok,1629552,0.143,10,views,hand
+universities,Massachusetts Institute of Technology,Massachusetts Institute of Technology,ok,1558776,0.169,10,views,hand
+universities,Princeton University,Princeton University,ok,1449456,0.195,10,views,hand
+universities,Cornell University,Cornell University,ok,1316928,0.218,10,views,hand
+universities,"University of California, Berkeley","University of California, Berkeley",ok,1298664,0.240,10,views,hand
+universities,Dartmouth College,Dartmouth College,ok,1251144,0.261,25,views,hand
+universities,Brown University,Brown University,ok,1219632,0.281,25,views,hand
+universities,Northwestern University,Northwestern University,ok,1206528,0.301,25,views,hand
+universities,Juilliard School,Juilliard School,ok,1132728,0.321,25,views,hand
+universities,New York University,New York University,ok,1128144,0.339,25,views,hand
+universities,United States Military Academy,United States Military Academy,ok,1099848,0.358,25,views,hand
+universities,University of Southern California,University of Southern California,ok,1096320,0.376,25,views,hand
+universities,Duke University,Duke University,ok,1086384,0.393,25,views,hand
+universities,Carnegie Mellon University,Carnegie Mellon University,ok,1051584,0.411,25,views,hand
+universities,University of Notre Dame,University of Notre Dame,ok,1033152,0.428,25,views,hand
+universities,University of Michigan,University of Michigan,ok,1019760,0.445,25,views,hand
+universities,"University of California, Los Angeles","University of California, Los Angeles",ok,987480,0.462,25,views,hand
+universities,Texas A&M University,Texas A&M University,ok,954384,0.478,25,views,hand
+universities,Rutgers University,Rutgers University,ok,878784,0.493,25,views,hand
+universities,Georgetown University,Georgetown University,ok,865584,0.508,40,views,hand
+universities,Brigham Young University,Brigham Young University,ok,864072,0.522,40,views,hand
+universities,Vanderbilt University,Vanderbilt University,ok,859752,0.536,40,views,hand
+universities,Liberty University,Liberty University,ok,856080,0.550,40,views,hand
+universities,University of Texas at Austin,University of Texas at Austin,ok,843072,0.564,40,views,hand
+universities,University of Chicago,University of Chicago,ok,828984,0.578,40,views,hand
+universities,Johns Hopkins University,Johns Hopkins University,ok,802992,0.591,40,views,hand
+universities,Purdue University,Purdue University,ok,799056,0.604,40,views,hand
+universities,Tufts University,Tufts University,ok,760272,0.617,40,views,hand
+universities,University of Washington,University of Washington,ok,748272,0.630,40,views,hand
+universities,Howard University,Howard University,ok,736176,0.642,40,views,hand
+universities,Vassar College,Vassar College,ok,720408,0.654,40,views,hand
+universities,California Institute of Technology,California Institute of Technology,ok,709560,0.666,40,views,hand
+universities,Boston University,Boston University,ok,702432,0.677,40,views,hand
+universities,Penn State University,Pennsylvania State University,ok,698400,0.689,40,views,hand
+universities,Arizona State University,Arizona State University,ok,672288,0.700,40,views,hand
+universities,Ohio State University,Ohio State University,ok,671256,0.711,60,views,hand
+universities,University of Florida,University of Florida,ok,658704,0.722,60,views,hand
+universities,University of Miami,University of Miami,ok,651624,0.733,60,views,hand
+universities,Temple University,Temple University,ok,628560,0.743,60,views,hand
+universities,University of Virginia,University of Virginia,ok,627672,0.753,60,views,hand
+universities,Fordham University,Fordham University,ok,605760,0.764,60,views,hand
+universities,Auburn University,Auburn University,ok,592824,0.773,60,views,hand
+universities,Syracuse University,Syracuse University,ok,585768,0.783,60,views,hand
+universities,Berklee College of Music,Berklee College of Music,ok,570120,0.793,60,views,hand
+universities,Rice University,Rice University,ok,565056,0.802,60,views,hand
+universities,United States Naval Academy,United States Naval Academy,ok,542904,0.811,60,views,hand
+universities,Villanova University,Villanova University,ok,519552,0.820,60,views,hand
+universities,Oberlin College,Oberlin College,ok,518544,0.828,60,views,hand
+universities,Emory University,Emory University,ok,517704,0.837,60,views,hand
+universities,Williams College,Williams College,ok,496584,0.845,60,views,hand
+universities,Tulane University,Tulane University,ok,479520,0.853,80,views,hand
+universities,University of Georgia,University of Georgia,ok,471744,0.861,80,views,hand
+universities,University of Alabama,University of Alabama,ok,463008,0.869,80,views,hand
+universities,Amherst College,Amherst College,ok,462840,0.876,80,views,hand
+universities,University of Wisconsin,University of Wisconsin–Madison,ok,453960,0.884,80,views,hand
+universities,University of Minnesota,University of Minnesota,ok,449352,0.891,80,views,hand
+universities,Louisiana State University,Louisiana State University,ok,441168,0.899,80,views,hand
+universities,Clemson University,Clemson University,ok,438768,0.906,80,views,hand
+universities,Wellesley College,Wellesley College,ok,438120,0.913,80,views,hand
+universities,Baylor University,Baylor University,ok,432696,0.920,80,views,hand
+universities,Boston College,Boston College,ok,431760,0.927,80,views,hand
+universities,Smith College,Smith College,ok,399936,0.934,80,views,hand
+universities,Georgia Tech,Georgia Tech,ok,373104,0.941,80,views,hand
+universities,University of Iowa,University of Iowa,ok,334968,0.947,80,views,hand
+universities,University of Colorado Boulder,University of Colorado Boulder,ok,333504,0.952,80,views,hand
+universities,Swarthmore College,Swarthmore College,ok,323280,0.958,80,views,hand
+universities,University of Tennessee,University of Tennessee,ok,317952,0.963,80,views,hand
+universities,University of Oregon,University of Oregon,ok,303744,0.968,80,views,hand
+universities,Gonzaga University,Gonzaga University,ok,284448,0.973,80,views,hand
+universities,University of Kansas,University of Kansas,ok,263760,0.978,80,views,hand
+universities,University of Kentucky,University of Kentucky,ok,258048,0.982,80,views,hand
+universities,Spelman College,Spelman College,ok,257280,0.986,80,views,hand
+universities,Indiana University,Indiana University,ok,242688,0.991,100,views,hand
+universities,Hampton University,Hampton University,ok,196872,0.994,100,views,hand
+universities,University of North Carolina,University of North Carolina,ok,142032,0.998,100,views,hand
+vps,JD Vance,JD Vance,ok,13140624,0.000,10,views,hand
+vps,Joe Biden,Joe Biden,ok,9712968,0.121,10,views,hand
+vps,Theodore Roosevelt,Theodore Roosevelt,ok,7731672,0.211,10,views,hand
+vps,George H W Bush,George H. W. Bush,ok,6749760,0.282,25,views,hand
+vps,Richard Nixon,Richard Nixon,ok,6675000,0.345,25,views,hand
+vps,Lyndon B Johnson,Lyndon B. Johnson,ok,5523912,0.406,25,views,hand
+vps,Kamala Harris,Kamala Harris,ok,4991976,0.457,25,views,hand
+vps,Thomas Jefferson,Thomas Jefferson,ok,4911192,0.503,40,views,hand
+vps,Harry Truman,Harry S. Truman,ok,4754376,0.548,40,views,hand
+vps,Gerald Ford,Gerald Ford,ok,4577856,0.592,40,views,hand
+vps,John Adams,John Adams,ok,3917112,0.635,40,views,hand
+vps,Dick Cheney,Dick Cheney,ok,3072408,0.671,40,views,hand
+vps,Calvin Coolidge,Calvin Coolidge,ok,2553120,0.699,40,views,hand
+vps,Al Gore,Al Gore,ok,2534040,0.723,60,views,hand
+vps,Aaron Burr,Aaron Burr,ok,2395656,0.746,60,views,hand
+vps,Chester A Arthur,Chester A. Arthur,ok,2353344,0.768,60,views,hand
+vps,Andrew Johnson,Andrew Johnson,ok,2238312,0.790,60,views,hand
+vps,Mike Pence,Mike Pence,ok,2130888,0.810,60,views,hand
+vps,Martin Van Buren,Martin Van Buren,ok,1908528,0.830,60,views,hand
+vps,John Tyler,John Tyler,ok,1794816,0.848,60,views,hand
+vps,Nelson Rockefeller,Nelson Rockefeller,ok,1766976,0.864,80,views,hand
+vps,Millard Fillmore,Millard Fillmore,ok,1482120,0.881,80,views,hand
+vps,Spiro Agnew,Spiro Agnew,ok,1404072,0.894,80,views,hand
+vps,Dan Quayle,Dan Quayle,ok,1165704,0.907,80,views,hand
+vps,Walter Mondale,Walter Mondale,ok,1034640,0.918,80,views,hand
+vps,Hubert Humphrey,Hubert Humphrey,ok,982944,0.928,80,views,hand
+vps,John C Calhoun,John C. Calhoun,ok,845808,0.937,80,views,hand
+vps,Henry Wallace,Henry A. Wallace,ok,684216,0.944,80,views,hand
+vps,George Clinton,George Clinton (vice president),ok,608856,0.951,80,views,hand
+vps,John C Breckinridge,John C. Breckinridge,ok,434496,0.956,80,views,hand
+vps,Hannibal Hamlin,Hannibal Hamlin,ok,429216,0.960,80,views,hand
+vps,John Nance Garner,John Nance Garner,ok,388800,0.964,80,views,hand
+vps,Charles Curtis,Charles Curtis,ok,333000,0.968,80,views,hand
+vps,Alben Barkley,Alben W. Barkley,ok,299640,0.971,80,views,hand
+vps,Elbridge Gerry,Elbridge Gerry,ok,297024,0.974,80,views,hand
+vps,William R King,William R. King,ok,269976,0.976,80,views,hand
+vps,Schuyler Colfax,Schuyler Colfax,ok,256032,0.979,80,views,hand
+vps,Adlai Stevenson I,Adlai Stevenson I,ok,253056,0.981,80,views,hand
+vps,Charles Dawes,Charles G. Dawes,ok,190896,0.984,80,views,hand
+vps,Thomas R Marshall,Thomas R. Marshall,ok,173160,0.985,80,views,hand
+vps,Garret Hobart,Garret Hobart,ok,171384,0.987,80,views,hand
+vps,Richard Mentor Johnson,Richard Mentor Johnson,ok,160008,0.989,80,views,hand
+vps,Henry Wilson,Henry Wilson,ok,153048,0.990,100,views,hand
+vps,George M Dallas,George M. Dallas,ok,151656,0.992,100,views,hand
+vps,Charles W Fairbanks,Charles W. Fairbanks,ok,150144,0.993,100,views,hand
+vps,Levi P Morton,Levi P. Morton,ok,142128,0.994,100,views,hand
+vps,Daniel D Tompkins,Daniel D. Tompkins,ok,132120,0.996,100,views,hand
+vps,Thomas A Hendricks,Thomas A. Hendricks,ok,130080,0.997,100,views,hand
+vps,James S Sherman,James S. Sherman,ok,122208,0.998,100,views,hand
+vps,William A Wheeler,William A. Wheeler,ok,90936,0.999,100,views,hand
