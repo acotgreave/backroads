@@ -63,11 +63,8 @@ WD = {
  'stores':   dict(body='?item wdt:P31/wdt:P279? wd:Q507619; wdt:P17 wd:Q30.', min=40),
  'soda':     dict(body='?item wdt:P279/wdt:P279? wd:Q147538. {?item wdt:P17|wdt:P495 wd:Q30} UNION {?item wdt:P176/wdt:P17 wd:Q30} UNION {?item wdt:P127/wdt:P17 wd:Q30}', min=20),
  'cereal':   dict(body='?item wdt:P31 wd:Q768267. {?item wdt:P17|wdt:P495 wd:Q30} UNION {?item wdt:P176/wdt:P17 wd:Q30} UNION {?item wdt:P127/wdt:P17 wd:Q30}', min=20),
- # added 29 Nov 2026 (phase 2): closed lists, so no live lookup. Wikidata also gives each film's exact Wikipedia page.
- 'bestpicture': dict(body='?item wdt:P166 wd:Q102427; wdt:P31/wdt:P279* wd:Q11424.', min=90, live=False),
- 'pixar':    dict(body='?item wdt:P272 wd:Q127552; wdt:P31/wdt:P279* wd:Q11424. FILTER NOT EXISTS{?item wdt:P31 wd:Q24862}', min=20, live=False),
- 'disneyfilms': dict(body='?item wdt:P272 wd:Q1047410; wdt:P31/wdt:P279* wd:Q11424. FILTER NOT EXISTS{?item wdt:P31 wd:Q24862}', min=40, live=False),
- 'nhl':      dict(body='?item wdt:P118 wd:Q1215892; wdt:P31/wdt:P279* wd:Q12973014. FILTER NOT EXISTS{?item wdt:P576 []}', min=28, live=False),
+ # 29 Nov 2026: Best Picture, Pixar, Disney and NHL use their hand lists. Wikidata pulled in producers, shorts,
+ # unreleased sequels and the defunct Arizona Coyotes; the hand lists are complete and exact.
 }
 # answer sets that are a subset of another prompt reuse its page views
 SUBSET_OF = {'mstates': 'states', 'twoword': 'states', 'atlantic': 'states', 'canada': 'states',
@@ -146,6 +143,17 @@ TITLES = {
  'rockbands:Kansas':'Kansas (band)','rockbands:Heart':'Heart (band)','rockbands:Eagles':'Eagles (band)','rockbands:Nirvana':'Nirvana (band)',
  'mjsongs:Thriller':'Thriller (song)','mjsongs:Bad':'Bad (Michael Jackson song)','mjsongs:Beat It':'Beat It','mjsongs:Billie Jean':'Billie Jean',
  'looney:Tweety':'Tweety','looney:Sylvester':'Sylvester the Cat','looney:Road Runner':'Wile E. Coyote and the Road Runner','looney:Tasmanian Devil':'Tasmanian Devil (Looney Tunes)',
+ 'disneyfilms:Fantasia':'Fantasia (1940 film)','bestpicture:Ben-Hur':'Ben-Hur (1959 film)','bestpicture:American Beauty':'American Beauty (1999 film)',
+ 'bestpicture:CODA':'CODA (2021 film)','sitcoms:Scrubs':'Scrubs (2001 TV series)','sitcoms:The Goldbergs':'The Goldbergs (2013 TV series)',
+ 'mjsongs:Scream':'Scream (Michael Jackson and Janet Jackson song)','elvis:Teddy Bear':'(Let Me Be Your) Teddy Bear',
+ 'elvis:Promised Land':'Promised Land (Chuck Berry song)',
+ 'civilwar:New Orleans':'Capture of New Orleans','civilwar:The Wilderness':'Battle of the Wilderness','civilwar:Seven Days':'Seven Days Battles',
+ 'chips:Hawaiian':None,'chips:Utz':'Utz Brands','icecream:Blue Bell':'Blue Bell Creameries','icecream:Tillamook':'Tillamook County Creamery Association',
+ 'icecream:Turkey Hill':'Turkey Hill Dairy','techco:Workday':'Workday, Inc.','techco:Tableau':'Tableau Software','techco:Seagate':'Seagate Technology',
+ 'vps:Henry Wallace':'Henry A. Wallace','vps:Charles Dawes':'Charles G. Dawes','vps:George Clinton':'George Clinton (vice president)',
+ 'justices:Lewis Powell':'Lewis F. Powell Jr.','justices:William Brennan':'William J. Brennan Jr.',
+ 'nbaplayers:Larry Johnson':'Larry Johnson (basketball, born 1969)','astronauts:Jerry Ross':'Jerry L. Ross',
+ 'astronauts:Tom Stafford':'Thomas P. Stafford','astronauts:Michael Anderson':'Michael P. Anderson','astronauts:David Brown':'David M. Brown',
  # bare first names that land on someone else's page: no page of their own, so hand rank decides
  'David':None,'Joshua':None,'Baby Bear':None,'Marcel':None,'Julie':None,'Mona':None,'Erica':None,'Gordon':None,'Maria':None,'Bob':None,
 }
@@ -286,7 +294,11 @@ def main():
             for h in hand: h['title'] = 'Interstate ' + h['name'][2:]
         tries = {}   # answer name -> page titles to try before the bare one
         for h in hand:
-            if pid in TRY and h['title'] == h['name']: tries[h['name']] = [t.format(h['name']) for t in TRY[pid]]
+            if h['title'] != h['name']: continue
+            t = [x.format(h['name']) for x in TRY.get(pid, [])]
+            dotted = re.sub(r'\b([A-Z])\b(?!\.)', r'\1.', h['name'])   # "Thomas R Marshall" -> "Thomas R. Marshall"
+            if dotted != h['name']: t.append(dotted)
+            if t: tries[h['name']] = t
         n_hand, items, note = len(hand), hand, 'hand list'
 
         if pid in WD and not MOCK:
