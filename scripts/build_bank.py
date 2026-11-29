@@ -63,11 +63,37 @@ WD = {
  'stores':   dict(body='?item wdt:P31/wdt:P279? wd:Q507619; wdt:P17 wd:Q30.', min=40),
  'soda':     dict(body='?item wdt:P279/wdt:P279? wd:Q147538. {?item wdt:P17|wdt:P495 wd:Q30} UNION {?item wdt:P176/wdt:P17 wd:Q30} UNION {?item wdt:P127/wdt:P17 wd:Q30}', min=20),
  'cereal':   dict(body='?item wdt:P31 wd:Q768267. {?item wdt:P17|wdt:P495 wd:Q30} UNION {?item wdt:P176/wdt:P17 wd:Q30} UNION {?item wdt:P127/wdt:P17 wd:Q30}', min=20),
+ # added 29 Nov 2026 (phase 2): closed lists, so no live lookup. Wikidata also gives each film's exact Wikipedia page.
+ 'bestpicture': dict(body='?item wdt:P166 wd:Q102427.', min=90, live=False),
+ 'pixar':    dict(body='?item wdt:P272 wd:Q127552; wdt:P31/wdt:P279* wd:Q11424. FILTER NOT EXISTS{?item wdt:P31 wd:Q24862}', min=20, live=False),
+ 'disneyfilms': dict(body='?item wdt:P272 wd:Q1047410; wdt:P31/wdt:P279* wd:Q11424. FILTER NOT EXISTS{?item wdt:P31 wd:Q24862}', min=40, live=False),
+ 'nhl':      dict(body='?item wdt:P118 wd:Q1215892; wdt:P31/wdt:P279* wd:Q12973014. FILTER NOT EXISTS{?item wdt:P576 []}', min=28, live=False),
 }
 # answer sets that are a subset of another prompt reuse its page views
-SUBSET_OF = {'mstates': 'states', 'twoword': 'states', 'atlantic': 'states', 'canada': 'states'}
+SUBSET_OF = {'mstates': 'states', 'twoword': 'states', 'atlantic': 'states', 'canada': 'states',
+             'south': 'states', 'midwest': 'states', 'newengland': 'states', 'greatlakes': 'states', 'colonies': 'states',
+             'nstates': 'states', 'mississippistates': 'states', 'landlocked': 'states',
+             'presidents20': 'presidents', 'dempresidents': 'presidents'}
 # page views say nothing about how often people SAY these: keep hand tiers
-HAND_TIERS = {'amwords', 'thanks'}   # thanks: 'Turkey', 'Corn' pages get views for other reasons (Nov 2026)
+HAND_TIERS = {'amwords', 'thanks',   # thanks: 'Turkey', 'Corn' pages get views for other reasons (Nov 2026)
+              'statenick'}          # most nicknames redirect to the state's own page
+# hand answers whose bare name is ambiguous: try these page titles first, in order, then the bare name
+# ({} is the answer). The first that exists and isn't a disambiguation page wins.
+TRY = {
+ 'rockbands': ['{} (band)'], 'country': ['{} (band)', '{} (singer)', '{} (musician)'],
+ 'elvis': ['{} (Elvis Presley song)', '{} (song)'], 'mjsongs': ['{} (Michael Jackson song)', '{} (song)'],
+ 'swift': ['{} (Taylor Swift song)', '{} (song)'],
+ 'sitcoms': ['{} (American TV series)', '{} (TV series)'],
+ 'disneyfilms': ['{} (film)'], 'pixar': ['{} (film)'], 'bestpicture': ['{} (film)'],
+ 'seuss': ['{} (book)'], 'looney': ['{} (Looney Tunes)', '{} (character)'],
+ 'civilwar': ['Battle of {}', 'Siege of {}', 'First Battle of {}', 'Battle of the {}'],
+ 'techco': ['{} Inc.', '{} (company)', '{} Corporation'],
+ 'chips': ['{} (snack food)', '{} (brand)', '{} (company)'], 'cookies': ['{} (cookie)', '{} (biscuit)', '{} (brand)'],
+ 'icecream': ['{} (ice cream)', '{} (company)'],
+ 'astronauts': ['{} (astronaut)'], 'authors': ['{} (author)', '{} (writer)', '{} (novelist)'],
+ 'nbaplayers': ['{} (basketball)'], 'qbs': ['{} (American football)', '{} (quarterback)'],
+ 'vps': [], 'justices': [], 'interstates': [],
+}
 # hand answers whose bare name lands on the wrong Wikipedia page
 TITLES = {
  'Life':'Life (cereal)','Total':'Total (cereal)','Trix':'Trix (cereal)','Kix':'Kix (cereal)','Honeycomb':'Honeycomb (cereal)',
@@ -93,6 +119,33 @@ TITLES = {
  'DeSoto':'DeSoto (automobile)','Cord':'Cord Automobile','Auburn':'Auburn Automobile','Geo':'Geo (automobile)','Saturn':'Saturn Corporation',
  'White Castle':'White Castle (restaurant)','Bojangles':'Bojangles (restaurant)','Black Friday':'Black Friday (shopping)',
  'Sprite':'Sprite (drink)','Sunkist':'Sunkist (soft drink)','Burlington':'Burlington Stores','Janice':'Janice Litman Goralnik',
+ # phase 2 (29 Nov 2026): 'prompt:Answer' keys apply to one prompt only
+ 'bigcities:New York':'New York City','bigcities:Columbus':'Columbus, Ohio','bigcities:Portland':'Portland, Oregon',
+ 'bigcities:Washington':'Washington, D.C.','bigcities:Kansas City':'Kansas City, Missouri','bigcities:Charlotte':'Charlotte, North Carolina',
+ 'bigcities:Phoenix':'Phoenix, Arizona','bigcities:Austin':'Austin, Texas','bigcities:Jacksonville':'Jacksonville, Florida',
+ 'bigcities:Fort Worth':'Fort Worth, Texas','bigcities:Nashville':'Nashville, Tennessee','bigcities:Louisville':'Louisville, Kentucky',
+ 'bigcities:Memphis':'Memphis, Tennessee','bigcities:Albuquerque':'Albuquerque, New Mexico','bigcities:Tucson':'Tucson, Arizona',
+ 'bigcities:Fresno':'Fresno, California','bigcities:Sacramento':'Sacramento, California','bigcities:Mesa':'Mesa, Arizona',
+ 'bigcities:Denver':'Denver','bigcities:El Paso':'El Paso, Texas','bigcities:Boston':'Boston','bigcities:Dallas':'Dallas',
+ 'bigcities:San Jose':'San Jose, California','bigcities:Indianapolis':'Indianapolis','bigcities:Milwaukee':'Milwaukee',
+ 'bigcities:Oklahoma City':'Oklahoma City','bigcities:Las Vegas':'Las Vegas','bigcities:Detroit':'Detroit','bigcities:Baltimore':'Baltimore',
+ 'disneyfilms:Frozen':'Frozen (2013 film)','disneyfilms:Aladdin':'Aladdin (1992 Disney film)','disneyfilms:Beauty and the Beast':'Beauty and the Beast (1991 film)',
+ 'disneyfilms:The Little Mermaid':'The Little Mermaid (1989 film)','disneyfilms:Cinderella':'Cinderella (1950 film)','disneyfilms:Mulan':'Mulan (1998 film)',
+ 'disneyfilms:Pinocchio':'Pinocchio (1940 film)','disneyfilms:Peter Pan':'Peter Pan (1953 film)','disneyfilms:Sleeping Beauty':'Sleeping Beauty (1959 film)',
+ 'disneyfilms:The Lion King':'The Lion King','disneyfilms:Moana':'Moana (2016 film)','disneyfilms:The Jungle Book':'The Jungle Book (1967 film)',
+ 'disneyfilms:Alice in Wonderland':'Alice in Wonderland (1951 film)','disneyfilms:Robin Hood':'Robin Hood (1973 film)','disneyfilms:Hercules':'Hercules (1997 film)',
+ 'disneyfilms:Tarzan':'Tarzan (1999 film)','disneyfilms:Pocahontas':'Pocahontas (1995 film)','disneyfilms:Dumbo':'Dumbo','disneyfilms:Wish':'Wish (2023 film)',
+ 'disneyfilms:Bolt':'Bolt (2008 film)','pixar:Up':'Up (2009 film)','pixar:Coco':'Coco (2017 film)','pixar:Soul':'Soul (2020 film)','pixar:Brave':'Brave (2012 film)',
+ 'pixar:Cars':'Cars (film)','pixar:Luca':'Luca (2021 film)','pixar:Elemental':'Elemental (2023 film)','pixar:Inside Out':'Inside Out (2015 film)',
+ 'bestpicture:Titanic':'Titanic (1997 film)','bestpicture:Gladiator':'Gladiator (2000 film)','bestpicture:Chicago':'Chicago (2002 film)',
+ 'bestpicture:Crash':'Crash (2004 film)','bestpicture:Moonlight':'Moonlight (2016 film)','bestpicture:Parasite':'Parasite (2019 film)',
+ 'sitcoms:Friends':'Friends','sitcoms:The Office':'The Office (American TV series)','sitcoms:Cheers':'Cheers','sitcoms:The Simpsons':'The Simpsons',
+ 'techco:Apple':'Apple Inc.','techco:Amazon':'Amazon (company)','techco:Meta':'Meta Platforms','techco:Oracle':'Oracle Corporation',
+ 'techco:Tesla':'Tesla, Inc.','techco:Google':'Google','techco:Microsoft':'Microsoft','techco:Netflix':'Netflix','techco:Intel':'Intel','techco:IBM':'IBM',
+ 'rockbands:Kiss':'Kiss (band)','rockbands:Journey':'Journey (band)','rockbands:Boston':'Boston (band)','rockbands:Chicago':'Chicago (band)',
+ 'rockbands:Kansas':'Kansas (band)','rockbands:Heart':'Heart (band)','rockbands:Eagles':'Eagles (band)','rockbands:Nirvana':'Nirvana (band)',
+ 'mjsongs:Thriller':'Thriller (song)','mjsongs:Bad':'Bad (Michael Jackson song)','mjsongs:Beat It':'Beat It','mjsongs:Billie Jean':'Billie Jean',
+ 'looney:Tweety':'Tweety','looney:Sylvester':'Sylvester the Cat','looney:Road Runner':'Wile E. Coyote and the Road Runner','looney:Tasmanian Devil':'Tasmanian Devil (Looney Tunes)',
  # bare first names that land on someone else's page: no page of their own, so hand rank decides
  'David':None,'Joshua':None,'Baby Bear':None,'Marcel':None,'Julie':None,'Mona':None,'Erica':None,'Gordon':None,'Maria':None,'Bob':None,
 }
@@ -223,8 +276,17 @@ def main():
     for p in curated:
         pid = p['id']
         if ONLY and pid not in ONLY and pid not in {SUBSET_OF.get(o) for o in ONLY}: continue
-        hand = [dict(name=i['name'], aliases=list(i['aliases']), hand=k, title=TITLES.get(i['name'], i['name']), src='hand')
+        def first_title(name):   # 'pid:Name' beats 'Name' in TITLES; None = no page of its own
+            for k in (pid + ':' + name, name):
+                if k in TITLES: return TITLES[k]
+            return name
+        hand = [dict(name=i['name'], aliases=list(i['aliases']), hand=k, title=first_title(i['name']), src='hand')
                 for k, i in enumerate(p['items'])]
+        if pid == 'interstates':
+            for h in hand: h['title'] = 'Interstate ' + h['name'][2:]
+        tries = {}   # answer name -> page titles to try before the bare one
+        for h in hand:
+            if pid in TRY and h['title'] == h['name']: tries[h['name']] = [t.format(h['name']) for t in TRY[pid]]
         n_hand, items, note = len(hand), hand, 'hand list'
 
         if pid in WD and not MOCK:
@@ -287,8 +349,12 @@ def main():
         elif pid in HAND_TIERS:
             for it in items: it['views'], it['why'] = None, 'hand tiers'
         else:
-            need = [it['title'] for it in items if it['src'] == 'hand' and it['title'] and it['title'] not in title_cache]
+            need = [t for it in items if it['src'] == 'hand' and it['title'] for t in tries.get(it['name'], []) + [it['title']] if t not in title_cache]
             if need and not MOCK: title_cache.update(resolve_titles(need))
+            if not MOCK:   # first candidate title that resolves to a real page
+                for it in items:
+                    if it['src'] == 'hand' and it['name'] in tries:
+                        it['title'] = next((t for t in tries[it['name']] if title_cache.get(t, (None,))[0]), it['title'])
             for it in items:
                 if it['src'] == 'hand' and not it['title']:
                     it['why'] = 'no page (TITLES)'

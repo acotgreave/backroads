@@ -1,5 +1,6 @@
-// Plans the daily prompts ahead and freezes them in data/schedule.json, using the game's own dayPrompts().
-// Days already in the file never change, so adding or retiring prompts only affects days not yet planned.
+// Plans the daily prompts ahead in data/schedule.json, using the game's own dayPrompts().
+// Past days and the next LOCK days are frozen: they never change. Days beyond that are re-planned on every run,
+// so new prompts start appearing about a week after they're added, and a day is fixed a week before it's played.
 //   node scripts/build_schedule.js          # plan up to 90 days ahead of today
 //   node scripts/build_schedule.js --days 120
 const fs = require('fs'), path = require('path');
@@ -13,6 +14,8 @@ const sched = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : 
 sched.days = sched.days || {};
 const ahead = +(process.argv[process.argv.indexOf('--days') + 1] || 0) || 90;
 const day1 = Date.parse('2026-11-27T00:00:00Z'), todayNo = Math.floor((Date.now() - day1) / 864e5) + 1;
+const LOCK = 7;
+for (const d of Object.keys(sched.days)) if (+d > todayNo + LOCK) delete sched.days[d];
 let added = 0;
 for (let d = 1; d <= todayNo + ahead; d++) {
   if (sched.days[d]) continue;
@@ -22,5 +25,5 @@ const date = d => new Date(day1 + (d - 1) * 864e5).toISOString().slice(0, 10);
 sched.updated = new Date().toISOString().slice(0, 10);
 // one line per day, so a diff shows exactly which days changed
 const lines = Object.keys(sched.days).sort((a, b) => a - b).map(d => `  ${JSON.stringify(d)}: ${JSON.stringify(sched.days[d])}`);
-fs.writeFileSync(file, `{"updated": ${JSON.stringify(sched.updated)},\n "note": "Day number (day 1 = 2026-11-27) -> the seven prompt ids. Planned days are frozen; edit a day by hand only before it is played.",\n "days": {\n${lines.join(',\n')}\n }}\n`);
-console.log(`data/schedule.json: ${Object.keys(sched.days).length} days planned (${added} new), through day ${todayNo + ahead} (${date(todayNo + ahead)})`);
+fs.writeFileSync(file, `{"updated": ${JSON.stringify(sched.updated)},\n "note": "Day number (day 1 = 2026-11-27) -> the seven prompt ids. Past days and the next 7 are frozen; later days are re-planned on each build.",\n "days": {\n${lines.join(',\n')}\n }}\n`);
+console.log(`data/schedule.json: ${Object.keys(sched.days).length} days planned (${added} (re)planned beyond the ${LOCK}-day lock), through day ${todayNo + ahead} (${date(todayNo + ahead)})`);
