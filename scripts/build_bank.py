@@ -116,7 +116,8 @@ TITLES = {
  'DeSoto':'DeSoto (automobile)','Cord':'Cord Automobile','Auburn':'Auburn Automobile','Geo':'Geo (automobile)','Saturn':'Saturn Corporation',
  'White Castle':'White Castle (restaurant)','Bojangles':'Bojangles (restaurant)','Black Friday':'Black Friday (shopping)',
  'Sprite':'Sprite (drink)','Sunkist':'Sunkist (soft drink)','Burlington':'Burlington Stores','Janice':'Janice Litman Goralnik',
- # phase 2 (29 Nov 2026): 'prompt:Answer' keys apply to one prompt only
+ # phase 2 (29 Nov 2026): 'prompt:Answer' keys apply to one prompt only. pixar:Inside Out = None: its page was
+ # renamed recently, so its view history is short and it scored 100 mi; hand rank is right
  'bigcities:New York':'New York City','bigcities:Columbus':'Columbus, Ohio','bigcities:Portland':'Portland, Oregon',
  'bigcities:Washington':'Washington, D.C.','bigcities:Kansas City':'Kansas City, Missouri','bigcities:Charlotte':'Charlotte, North Carolina',
  'bigcities:Phoenix':'Phoenix, Arizona','bigcities:Austin':'Austin, Texas','bigcities:Jacksonville':'Jacksonville, Florida',
@@ -133,7 +134,7 @@ TITLES = {
  'disneyfilms:Alice in Wonderland':'Alice in Wonderland (1951 film)','disneyfilms:Robin Hood':'Robin Hood (1973 film)','disneyfilms:Hercules':'Hercules (1997 film)',
  'disneyfilms:Tarzan':'Tarzan (1999 film)','disneyfilms:Pocahontas':'Pocahontas (1995 film)','disneyfilms:Dumbo':'Dumbo','disneyfilms:Wish':'Wish (2023 film)',
  'disneyfilms:Bolt':'Bolt (2008 film)','pixar:Up':'Up (2009 film)','pixar:Coco':'Coco (2017 film)','pixar:Soul':'Soul (2020 film)','pixar:Brave':'Brave (2012 film)',
- 'pixar:Cars':'Cars (film)','pixar:Luca':'Luca (2021 film)','pixar:Elemental':'Elemental (2023 film)','pixar:Inside Out':'Inside Out (2015 film)',
+ 'pixar:Cars':'Cars (film)','pixar:Luca':'Luca (2021 film)','pixar:Elemental':'Elemental (2023 film)','pixar:Inside Out':None,
  'bestpicture:Titanic':'Titanic (1997 film)','bestpicture:Gladiator':'Gladiator (2000 film)','bestpicture:Chicago':'Chicago (2002 film)',
  'bestpicture:Crash':'Crash (2004 film)','bestpicture:Moonlight':'Moonlight (2016 film)','bestpicture:Parasite':'Parasite (2019 film)',
  'sitcoms:Friends':'Friends','sitcoms:The Office':'The Office (American TV series)','sitcoms:Cheers':'Cheers','sitcoms:The Simpsons':'The Simpsons',
