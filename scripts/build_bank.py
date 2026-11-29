@@ -64,7 +64,7 @@ WD = {
  'soda':     dict(body='?item wdt:P279/wdt:P279? wd:Q147538. {?item wdt:P17|wdt:P495 wd:Q30} UNION {?item wdt:P176/wdt:P17 wd:Q30} UNION {?item wdt:P127/wdt:P17 wd:Q30}', min=20),
  'cereal':   dict(body='?item wdt:P31 wd:Q768267. {?item wdt:P17|wdt:P495 wd:Q30} UNION {?item wdt:P176/wdt:P17 wd:Q30} UNION {?item wdt:P127/wdt:P17 wd:Q30}', min=20),
  # added 29 Nov 2026 (phase 2): closed lists, so no live lookup. Wikidata also gives each film's exact Wikipedia page.
- 'bestpicture': dict(body='?item wdt:P166 wd:Q102427.', min=90, live=False),
+ 'bestpicture': dict(body='?item wdt:P166 wd:Q102427; wdt:P31/wdt:P279* wd:Q11424.', min=90, live=False),
  'pixar':    dict(body='?item wdt:P272 wd:Q127552; wdt:P31/wdt:P279* wd:Q11424. FILTER NOT EXISTS{?item wdt:P31 wd:Q24862}', min=20, live=False),
  'disneyfilms': dict(body='?item wdt:P272 wd:Q1047410; wdt:P31/wdt:P279* wd:Q11424. FILTER NOT EXISTS{?item wdt:P31 wd:Q24862}', min=40, live=False),
  'nhl':      dict(body='?item wdt:P118 wd:Q1215892; wdt:P31/wdt:P279* wd:Q12973014. FILTER NOT EXISTS{?item wdt:P576 []}', min=28, live=False),
