@@ -26,6 +26,17 @@ jobs:
           path: .cache
           key: wikidata-${{ steps.wk.outputs.week }}
       - run: python3 scripts/build_bank.py
+      - name: Print report rows (artifact downloads aren't always reachable)
+        env:
+          PROMPTS: ${{ vars.REPORT_PROMPTS || 'all' }}
+        run: |
+          python3 - <<'PY'
+          import csv, os
+          want = os.environ['PROMPTS'].split(',')
+          for r in csv.DictReader(open('data/report.csv')):
+              if want == ['all'] or r['prompt'] in want:
+                  print('|'.join([r['prompt'], r['answer'], r['wikipedia_title'], r['title_status'], r['views_24m'], r['miles'], r['tier_source'], r['source']]))
+          PY
       - run: node scripts/build_schedule.js
       - run: node scripts/check_answers.js --warn-only --json
       - run: ls -la data/ && python3 scripts/build_site.py && python3 scripts/build_dashboard.py && ls -la dist/

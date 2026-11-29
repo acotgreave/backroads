@@ -6136,5 +6136,8413 @@
     "aliases": []
    }
   ]
+ },
+ {
+  "id": "south",
+  "q": "Name a Southern state",
+  "rule": "The Census Bureau’s South, Texas to Delaware",
+  "strip": [],
+  "people": false,
+  "traps": {
+   "missouri": "The Census Bureau puts Missouri in the Midwest.",
+   "new mexico": "New Mexico counts as the West.",
+   "arizona": "Arizona counts as the West."
+  },
+  "items": [
+   {
+    "name": "Texas",
+    "aliases": []
+   },
+   {
+    "name": "Florida",
+    "aliases": []
+   },
+   {
+    "name": "Georgia",
+    "aliases": []
+   },
+   {
+    "name": "Tennessee",
+    "aliases": []
+   },
+   {
+    "name": "Alabama",
+    "aliases": []
+   },
+   {
+    "name": "Louisiana",
+    "aliases": []
+   },
+   {
+    "name": "North Carolina",
+    "aliases": []
+   },
+   {
+    "name": "South Carolina",
+    "aliases": []
+   },
+   {
+    "name": "Virginia",
+    "aliases": []
+   },
+   {
+    "name": "Kentucky",
+    "aliases": []
+   },
+   {
+    "name": "Mississippi",
+    "aliases": []
+   },
+   {
+    "name": "Arkansas",
+    "aliases": []
+   },
+   {
+    "name": "Oklahoma",
+    "aliases": []
+   },
+   {
+    "name": "West Virginia",
+    "aliases": []
+   },
+   {
+    "name": "Maryland",
+    "aliases": []
+   },
+   {
+    "name": "Delaware",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "id": "midwest",
+  "q": "Name a Midwestern state",
+  "rule": null,
+  "strip": [],
+  "people": false,
+  "traps": {
+   "pennsylvania": "Pennsylvania counts as the Northeast.",
+   "kentucky": "Kentucky counts as the South.",
+   "oklahoma": "Oklahoma counts as the South."
+  },
+  "items": [
+   {
+    "name": "Ohio",
+    "aliases": []
+   },
+   {
+    "name": "Illinois",
+    "aliases": []
+   },
+   {
+    "name": "Michigan",
+    "aliases": []
+   },
+   {
+    "name": "Indiana",
+    "aliases": []
+   },
+   {
+    "name": "Wisconsin",
+    "aliases": []
+   },
+   {
+    "name": "Minnesota",
+    "aliases": []
+   },
+   {
+    "name": "Iowa",
+    "aliases": []
+   },
+   {
+    "name": "Missouri",
+    "aliases": []
+   },
+   {
+    "name": "Kansas",
+    "aliases": []
+   },
+   {
+    "name": "Nebraska",
+    "aliases": []
+   },
+   {
+    "name": "North Dakota",
+    "aliases": []
+   },
+   {
+    "name": "South Dakota",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "id": "newengland",
+  "q": "Name a New England state",
+  "rule": null,
+  "strip": [],
+  "people": false,
+  "traps": {
+   "new york": "New York is Mid-Atlantic, not New England.",
+   "new jersey": "New Jersey is Mid-Atlantic, not New England."
+  },
+  "items": [
+   {
+    "name": "Massachusetts",
+    "aliases": []
+   },
+   {
+    "name": "Maine",
+    "aliases": []
+   },
+   {
+    "name": "Vermont",
+    "aliases": []
+   },
+   {
+    "name": "New Hampshire",
+    "aliases": []
+   },
+   {
+    "name": "Connecticut",
+    "aliases": []
+   },
+   {
+    "name": "Rhode Island",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "id": "greatlakes",
+  "q": "Name a state on the Great Lakes",
+  "rule": null,
+  "strip": [],
+  "people": false,
+  "traps": {
+   "iowa": "Iowa stops at the Mississippi.",
+   "vermont": "Lake Champlain isn’t a Great Lake."
+  },
+  "items": [
+   {
+    "name": "Michigan",
+    "aliases": []
+   },
+   {
+    "name": "Ohio",
+    "aliases": []
+   },
+   {
+    "name": "New York",
+    "aliases": []
+   },
+   {
+    "name": "Illinois",
+    "aliases": []
+   },
+   {
+    "name": "Wisconsin",
+    "aliases": []
+   },
+   {
+    "name": "Minnesota",
+    "aliases": []
+   },
+   {
+    "name": "Pennsylvania",
+    "aliases": []
+   },
+   {
+    "name": "Indiana",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "id": "colonies",
+  "q": "Name one of the 13 original colonies",
+  "rule": "By its state name today",
+  "strip": [],
+  "people": false,
+  "traps": {
+   "maine": "Maine was part of Massachusetts then, a state only in 1820.",
+   "vermont": "Vermont joined in 1791, as the 14th state.",
+   "florida": "Florida was Spanish then."
+  },
+  "items": [
+   {
+    "name": "Virginia",
+    "aliases": []
+   },
+   {
+    "name": "Massachusetts",
+    "aliases": []
+   },
+   {
+    "name": "New York",
+    "aliases": []
+   },
+   {
+    "name": "Pennsylvania",
+    "aliases": []
+   },
+   {
+    "name": "Georgia",
+    "aliases": []
+   },
+   {
+    "name": "Maryland",
+    "aliases": []
+   },
+   {
+    "name": "North Carolina",
+    "aliases": []
+   },
+   {
+    "name": "South Carolina",
+    "aliases": []
+   },
+   {
+    "name": "New Jersey",
+    "aliases": []
+   },
+   {
+    "name": "Connecticut",
+    "aliases": []
+   },
+   {
+    "name": "New Hampshire",
+    "aliases": []
+   },
+   {
+    "name": "Delaware",
+    "aliases": []
+   },
+   {
+    "name": "Rhode Island",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "id": "nstates",
+  "q": "Name a state beginning with N",
+  "rule": null,
+  "strip": [],
+  "people": false,
+  "traps": {},
+  "items": [
+   {
+    "name": "New York",
+    "aliases": []
+   },
+   {
+    "name": "New Jersey",
+    "aliases": []
+   },
+   {
+    "name": "North Carolina",
+    "aliases": []
+   },
+   {
+    "name": "Nevada",
+    "aliases": []
+   },
+   {
+    "name": "New Mexico",
+    "aliases": []
+   },
+   {
+    "name": "Nebraska",
+    "aliases": []
+   },
+   {
+    "name": "North Dakota",
+    "aliases": []
+   },
+   {
+    "name": "New Hampshire",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "id": "mississippistates",
+  "q": "Name a state on the Mississippi River",
+  "rule": "Either bank, source to sea",
+  "strip": [],
+  "people": false,
+  "traps": {
+   "ohio": "The Ohio River meets it, but Ohio doesn’t.",
+   "texas": "Texas is well west of it."
+  },
+  "items": [
+   {
+    "name": "Louisiana",
+    "aliases": []
+   },
+   {
+    "name": "Mississippi",
+    "aliases": []
+   },
+   {
+    "name": "Missouri",
+    "aliases": []
+   },
+   {
+    "name": "Tennessee",
+    "aliases": []
+   },
+   {
+    "name": "Illinois",
+    "aliases": []
+   },
+   {
+    "name": "Minnesota",
+    "aliases": []
+   },
+   {
+    "name": "Iowa",
+    "aliases": []
+   },
+   {
+    "name": "Arkansas",
+    "aliases": []
+   },
+   {
+    "name": "Wisconsin",
+    "aliases": []
+   },
+   {
+    "name": "Kentucky",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "id": "landlocked",
+  "q": "Name a landlocked state",
+  "rule": "No ocean or Gulf coast. Great Lakes states count",
+  "strip": [],
+  "people": false,
+  "traps": {
+   "texas": "Texas has the Gulf coast.",
+   "alabama": "Alabama has a little Gulf coast at Mobile.",
+   "georgia": "Georgia has an Atlantic coast."
+  },
+  "items": [
+   {
+    "name": "Colorado",
+    "aliases": []
+   },
+   {
+    "name": "Nevada",
+    "aliases": []
+   },
+   {
+    "name": "Arizona",
+    "aliases": []
+   },
+   {
+    "name": "Utah",
+    "aliases": []
+   },
+   {
+    "name": "Kansas",
+    "aliases": []
+   },
+   {
+    "name": "Nebraska",
+    "aliases": []
+   },
+   {
+    "name": "Oklahoma",
+    "aliases": []
+   },
+   {
+    "name": "Kentucky",
+    "aliases": []
+   },
+   {
+    "name": "Tennessee",
+    "aliases": []
+   },
+   {
+    "name": "Missouri",
+    "aliases": []
+   },
+   {
+    "name": "Iowa",
+    "aliases": []
+   },
+   {
+    "name": "Arkansas",
+    "aliases": []
+   },
+   {
+    "name": "Idaho",
+    "aliases": []
+   },
+   {
+    "name": "Montana",
+    "aliases": []
+   },
+   {
+    "name": "Wyoming",
+    "aliases": []
+   },
+   {
+    "name": "North Dakota",
+    "aliases": []
+   },
+   {
+    "name": "South Dakota",
+    "aliases": []
+   },
+   {
+    "name": "New Mexico",
+    "aliases": []
+   },
+   {
+    "name": "Vermont",
+    "aliases": []
+   },
+   {
+    "name": "West Virginia",
+    "aliases": []
+   },
+   {
+    "name": "Ohio",
+    "aliases": []
+   },
+   {
+    "name": "Indiana",
+    "aliases": []
+   },
+   {
+    "name": "Illinois",
+    "aliases": []
+   },
+   {
+    "name": "Michigan",
+    "aliases": []
+   },
+   {
+    "name": "Wisconsin",
+    "aliases": []
+   },
+   {
+    "name": "Minnesota",
+    "aliases": []
+   },
+   {
+    "name": "Pennsylvania",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "id": "statenick",
+  "q": "Name a state’s nickname",
+  "rule": "The Sunshine State, the Lone Star State…",
+  "strip": [],
+  "people": false,
+  "traps": {
+   "big apple": "That’s New York City, not the state.",
+   "windy city": "That’s Chicago’s nickname."
+  },
+  "items": [
+   {
+    "name": "Sunshine State",
+    "aliases": []
+   },
+   {
+    "name": "Lone Star State",
+    "aliases": []
+   },
+   {
+    "name": "Golden State",
+    "aliases": []
+   },
+   {
+    "name": "Empire State",
+    "aliases": []
+   },
+   {
+    "name": "Garden State",
+    "aliases": []
+   },
+   {
+    "name": "Aloha State",
+    "aliases": []
+   },
+   {
+    "name": "Show Me State",
+    "aliases": [
+     "show-me state"
+    ]
+   },
+   {
+    "name": "Bluegrass State",
+    "aliases": []
+   },
+   {
+    "name": "Peach State",
+    "aliases": []
+   },
+   {
+    "name": "Keystone State",
+    "aliases": []
+   },
+   {
+    "name": "Grand Canyon State",
+    "aliases": []
+   },
+   {
+    "name": "Last Frontier",
+    "aliases": []
+   },
+   {
+    "name": "Badger State",
+    "aliases": []
+   },
+   {
+    "name": "Buckeye State",
+    "aliases": []
+   },
+   {
+    "name": "Hoosier State",
+    "aliases": []
+   },
+   {
+    "name": "Great Lakes State",
+    "aliases": []
+   },
+   {
+    "name": "Land of Lincoln",
+    "aliases": []
+   },
+   {
+    "name": "Volunteer State",
+    "aliases": []
+   },
+   {
+    "name": "Evergreen State",
+    "aliases": []
+   },
+   {
+    "name": "Tar Heel State",
+    "aliases": []
+   },
+   {
+    "name": "Bay State",
+    "aliases": []
+   },
+   {
+    "name": "Centennial State",
+    "aliases": []
+   },
+   {
+    "name": "Old Dominion",
+    "aliases": []
+   },
+   {
+    "name": "Hawkeye State",
+    "aliases": []
+   },
+   {
+    "name": "Sooner State",
+    "aliases": []
+   },
+   {
+    "name": "Big Sky Country",
+    "aliases": [
+     "big sky"
+    ]
+   },
+   {
+    "name": "Silver State",
+    "aliases": []
+   },
+   {
+    "name": "Land of Enchantment",
+    "aliases": []
+   },
+   {
+    "name": "Magnolia State",
+    "aliases": []
+   },
+   {
+    "name": "Pelican State",
+    "aliases": []
+   },
+   {
+    "name": "Granite State",
+    "aliases": []
+   },
+   {
+    "name": "Green Mountain State",
+    "aliases": []
+   },
+   {
+    "name": "Ocean State",
+    "aliases": []
+   },
+   {
+    "name": "Palmetto State",
+    "aliases": []
+   },
+   {
+    "name": "Mountain State",
+    "aliases": []
+   },
+   {
+    "name": "Constitution State",
+    "aliases": []
+   },
+   {
+    "name": "First State",
+    "aliases": []
+   },
+   {
+    "name": "Old Line State",
+    "aliases": []
+   },
+   {
+    "name": "Pine Tree State",
+    "aliases": []
+   },
+   {
+    "name": "Gopher State",
+    "aliases": []
+   },
+   {
+    "name": "North Star State",
+    "aliases": []
+   },
+   {
+    "name": "Beehive State",
+    "aliases": []
+   },
+   {
+    "name": "Treasure State",
+    "aliases": []
+   },
+   {
+    "name": "Cornhusker State",
+    "aliases": []
+   },
+   {
+    "name": "Sunflower State",
+    "aliases": []
+   },
+   {
+    "name": "Natural State",
+    "aliases": []
+   },
+   {
+    "name": "Beaver State",
+    "aliases": []
+   },
+   {
+    "name": "Gem State",
+    "aliases": []
+   },
+   {
+    "name": "Equality State",
+    "aliases": []
+   },
+   {
+    "name": "Cowboy State",
+    "aliases": []
+   },
+   {
+    "name": "Mount Rushmore State",
+    "aliases": []
+   },
+   {
+    "name": "Peace Garden State",
+    "aliases": []
+   },
+   {
+    "name": "Yellowhammer State",
+    "aliases": []
+   },
+   {
+    "name": "Heart of Dixie",
+    "aliases": []
+   },
+   {
+    "name": "Prairie State",
+    "aliases": []
+   },
+   {
+    "name": "Old North State",
+    "aliases": []
+   },
+   {
+    "name": "Diamond State",
+    "aliases": []
+   },
+   {
+    "name": "Nutmeg State",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "id": "presidents20",
+  "q": "Name a 20th-century president",
+  "rule": "In office at some point from 1900 to 1999",
+  "strip": [],
+  "people": true,
+  "traps": {
+   "george w bush": "George W. Bush took office in 2001.",
+   "dubya": "George W. Bush took office in 2001.",
+   "barack obama": "Obama took office in 2009.",
+   "obama": "Obama took office in 2009.",
+   "abraham lincoln": "Lincoln was the 1860s.",
+   "donald trump": "Trump took office in 2017.",
+   "joe biden": "Biden took office in 2021."
+  },
+  "items": [
+   {
+    "name": "Franklin D Roosevelt",
+    "aliases": [
+     "fdr",
+     "franklin roosevelt"
+    ]
+   },
+   {
+    "name": "John F Kennedy",
+    "aliases": [
+     "jfk",
+     "john kennedy"
+    ]
+   },
+   {
+    "name": "Ronald Reagan",
+    "aliases": []
+   },
+   {
+    "name": "Richard Nixon",
+    "aliases": []
+   },
+   {
+    "name": "Bill Clinton",
+    "aliases": []
+   },
+   {
+    "name": "Theodore Roosevelt",
+    "aliases": [
+     "teddy roosevelt",
+     "teddy"
+    ]
+   },
+   {
+    "name": "Dwight Eisenhower",
+    "aliases": [
+     "ike",
+     "dwight d eisenhower"
+    ]
+   },
+   {
+    "name": "Harry Truman",
+    "aliases": [
+     "harry s truman"
+    ]
+   },
+   {
+    "name": "Jimmy Carter",
+    "aliases": []
+   },
+   {
+    "name": "Lyndon B Johnson",
+    "aliases": [
+     "lbj",
+     "lyndon johnson"
+    ]
+   },
+   {
+    "name": "Gerald Ford",
+    "aliases": []
+   },
+   {
+    "name": "George H W Bush",
+    "aliases": [
+     "george bush",
+     "bush senior",
+     "bush 41",
+     "george hw bush",
+     "hw bush"
+    ]
+   },
+   {
+    "name": "Woodrow Wilson",
+    "aliases": []
+   },
+   {
+    "name": "Herbert Hoover",
+    "aliases": []
+   },
+   {
+    "name": "Calvin Coolidge",
+    "aliases": []
+   },
+   {
+    "name": "Warren G Harding",
+    "aliases": [
+     "warren harding"
+    ]
+   },
+   {
+    "name": "William Howard Taft",
+    "aliases": []
+   },
+   {
+    "name": "William McKinley",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "id": "dempresidents",
+  "q": "Name a Democratic president",
+  "rule": null,
+  "strip": [],
+  "people": true,
+  "traps": {
+   "abraham lincoln": "Lincoln was a Republican.",
+   "lincoln": "Lincoln was a Republican.",
+   "ronald reagan": "Reagan was a Republican.",
+   "donald trump": "Trump is a Republican.",
+   "theodore roosevelt": "Teddy Roosevelt was a Republican.",
+   "teddy roosevelt": "Teddy Roosevelt was a Republican.",
+   "richard nixon": "Nixon was a Republican.",
+   "george washington": "Washington belonged to no party."
+  },
+  "items": [
+   {
+    "name": "Barack Obama",
+    "aliases": []
+   },
+   {
+    "name": "Joe Biden",
+    "aliases": []
+   },
+   {
+    "name": "Bill Clinton",
+    "aliases": []
+   },
+   {
+    "name": "John F Kennedy",
+    "aliases": [
+     "jfk",
+     "john kennedy"
+    ]
+   },
+   {
+    "name": "Franklin D Roosevelt",
+    "aliases": [
+     "fdr",
+     "franklin roosevelt"
+    ]
+   },
+   {
+    "name": "Jimmy Carter",
+    "aliases": []
+   },
+   {
+    "name": "Lyndon B Johnson",
+    "aliases": [
+     "lbj",
+     "lyndon johnson"
+    ]
+   },
+   {
+    "name": "Harry Truman",
+    "aliases": [
+     "harry s truman"
+    ]
+   },
+   {
+    "name": "Woodrow Wilson",
+    "aliases": []
+   },
+   {
+    "name": "Andrew Jackson",
+    "aliases": []
+   },
+   {
+    "name": "Grover Cleveland",
+    "aliases": []
+   },
+   {
+    "name": "James K Polk",
+    "aliases": [
+     "james polk"
+    ]
+   },
+   {
+    "name": "Martin Van Buren",
+    "aliases": [
+     "van buren"
+    ]
+   },
+   {
+    "name": "Franklin Pierce",
+    "aliases": []
+   },
+   {
+    "name": "James Buchanan",
+    "aliases": []
+   },
+   {
+    "name": "Andrew Johnson",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "id": "vps",
+  "q": "Name a US vice president",
+  "rule": "Past or present",
+  "strip": [],
+  "people": true,
+  "traps": {
+   "bill clinton": "Bill Clinton was president but never vice president.",
+   "hillary clinton": "Hillary Clinton was Secretary of State, not VP.",
+   "john quincy adams": "JQA was Secretary of State, never VP.",
+   "george w bush": "George W. Bush was never VP.",
+   "barack obama": "Obama was never VP.",
+   "donald trump": "Trump was never VP.",
+   "tim walz": "Walz ran in 2024 but didn’t win.",
+   "tim kaine": "Kaine ran in 2016 but didn’t win.",
+   "sarah palin": "Palin ran in 2008 but didn’t win.",
+   "paul ryan": "Ryan ran in 2012 but didn’t win."
+  },
+  "items": [
+   {
+    "name": "Joe Biden",
+    "aliases": []
+   },
+   {
+    "name": "Kamala Harris",
+    "aliases": []
+   },
+   {
+    "name": "Mike Pence",
+    "aliases": []
+   },
+   {
+    "name": "Dick Cheney",
+    "aliases": []
+   },
+   {
+    "name": "Al Gore",
+    "aliases": []
+   },
+   {
+    "name": "JD Vance",
+    "aliases": [
+     "j d vance"
+    ]
+   },
+   {
+    "name": "Richard Nixon",
+    "aliases": []
+   },
+   {
+    "name": "Thomas Jefferson",
+    "aliases": []
+   },
+   {
+    "name": "John Adams",
+    "aliases": []
+   },
+   {
+    "name": "Lyndon B Johnson",
+    "aliases": [
+     "lbj",
+     "lyndon johnson"
+    ]
+   },
+   {
+    "name": "George H W Bush",
+    "aliases": [
+     "george bush",
+     "bush senior",
+     "george hw bush"
+    ]
+   },
+   {
+    "name": "Dan Quayle",
+    "aliases": []
+   },
+   {
+    "name": "Aaron Burr",
+    "aliases": []
+   },
+   {
+    "name": "Walter Mondale",
+    "aliases": []
+   },
+   {
+    "name": "Spiro Agnew",
+    "aliases": []
+   },
+   {
+    "name": "Gerald Ford",
+    "aliases": []
+   },
+   {
+    "name": "Nelson Rockefeller",
+    "aliases": []
+   },
+   {
+    "name": "Hubert Humphrey",
+    "aliases": []
+   },
+   {
+    "name": "Theodore Roosevelt",
+    "aliases": [
+     "teddy roosevelt"
+    ]
+   },
+   {
+    "name": "Calvin Coolidge",
+    "aliases": []
+   },
+   {
+    "name": "Harry Truman",
+    "aliases": [
+     "harry s truman"
+    ]
+   },
+   {
+    "name": "John C Calhoun",
+    "aliases": [
+     "john calhoun"
+    ]
+   },
+   {
+    "name": "Martin Van Buren",
+    "aliases": [
+     "van buren"
+    ]
+   },
+   {
+    "name": "Andrew Johnson",
+    "aliases": []
+   },
+   {
+    "name": "Chester A Arthur",
+    "aliases": [
+     "chester arthur"
+    ]
+   },
+   {
+    "name": "Millard Fillmore",
+    "aliases": []
+   },
+   {
+    "name": "John Tyler",
+    "aliases": []
+   },
+   {
+    "name": "Hannibal Hamlin",
+    "aliases": []
+   },
+   {
+    "name": "Henry Wallace",
+    "aliases": []
+   },
+   {
+    "name": "John Nance Garner",
+    "aliases": []
+   },
+   {
+    "name": "Alben Barkley",
+    "aliases": []
+   },
+   {
+    "name": "Charles Dawes",
+    "aliases": []
+   },
+   {
+    "name": "Charles Curtis",
+    "aliases": []
+   },
+   {
+    "name": "Thomas R Marshall",
+    "aliases": [
+     "thomas marshall"
+    ]
+   },
+   {
+    "name": "James S Sherman",
+    "aliases": [
+     "james sherman"
+    ]
+   },
+   {
+    "name": "Charles W Fairbanks",
+    "aliases": [
+     "charles fairbanks"
+    ]
+   },
+   {
+    "name": "Garret Hobart",
+    "aliases": []
+   },
+   {
+    "name": "Adlai Stevenson I",
+    "aliases": [
+     "adlai stevenson"
+    ]
+   },
+   {
+    "name": "Levi P Morton",
+    "aliases": [
+     "levi morton"
+    ]
+   },
+   {
+    "name": "Thomas A Hendricks",
+    "aliases": [
+     "thomas hendricks"
+    ]
+   },
+   {
+    "name": "William A Wheeler",
+    "aliases": [
+     "william wheeler"
+    ]
+   },
+   {
+    "name": "Henry Wilson",
+    "aliases": []
+   },
+   {
+    "name": "Schuyler Colfax",
+    "aliases": []
+   },
+   {
+    "name": "John C Breckinridge",
+    "aliases": [
+     "john breckinridge"
+    ]
+   },
+   {
+    "name": "William R King",
+    "aliases": [
+     "william king"
+    ]
+   },
+   {
+    "name": "George M Dallas",
+    "aliases": [
+     "george dallas"
+    ]
+   },
+   {
+    "name": "Richard Mentor Johnson",
+    "aliases": [
+     "richard m johnson"
+    ]
+   },
+   {
+    "name": "Daniel D Tompkins",
+    "aliases": [
+     "daniel tompkins"
+    ]
+   },
+   {
+    "name": "Elbridge Gerry",
+    "aliases": []
+   },
+   {
+    "name": "George Clinton",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "id": "bestpicture",
+  "q": "Name a Best Picture Oscar winner",
+  "rule": "Any year",
+  "strip": [],
+  "people": false,
+  "traps": {
+   "star wars": "Nominated, but it lost to Annie Hall.",
+   "jaws": "Nominated, but it lost.",
+   "avatar": "Nominated, but The Hurt Locker won.",
+   "pulp fiction": "Nominated, but Forrest Gump won.",
+   "citizen kane": "Nominated, but it lost.",
+   "la la land": "Announced by mistake; Moonlight won."
+  },
+  "items": [
+   {
+    "name": "The Godfather",
+    "aliases": []
+   },
+   {
+    "name": "Titanic",
+    "aliases": []
+   },
+   {
+    "name": "Casablanca",
+    "aliases": []
+   },
+   {
+    "name": "Gone with the Wind",
+    "aliases": []
+   },
+   {
+    "name": "Forrest Gump",
+    "aliases": []
+   },
+   {
+    "name": "The Godfather Part II",
+    "aliases": [
+     "godfather part 2",
+     "godfather 2",
+     "godfather ii"
+    ]
+   },
+   {
+    "name": "Schindler's List",
+    "aliases": [
+     "schindlers list"
+    ]
+   },
+   {
+    "name": "The Silence of the Lambs",
+    "aliases": []
+   },
+   {
+    "name": "Gladiator",
+    "aliases": []
+   },
+   {
+    "name": "Braveheart",
+    "aliases": []
+   },
+   {
+    "name": "The Sound of Music",
+    "aliases": []
+   },
+   {
+    "name": "Rocky",
+    "aliases": []
+   },
+   {
+    "name": "Ben-Hur",
+    "aliases": [
+     "ben hur"
+    ]
+   },
+   {
+    "name": "Lawrence of Arabia",
+    "aliases": []
+   },
+   {
+    "name": "The Lord of the Rings: The Return of the King",
+    "aliases": [
+     "return of the king",
+     "lord of the rings"
+    ]
+   },
+   {
+    "name": "Oppenheimer",
+    "aliases": []
+   },
+   {
+    "name": "Parasite",
+    "aliases": []
+   },
+   {
+    "name": "One Flew Over the Cuckoo's Nest",
+    "aliases": [
+     "one flew over the cuckoos nest",
+     "cuckoos nest"
+    ]
+   },
+   {
+    "name": "The Departed",
+    "aliases": []
+   },
+   {
+    "name": "Everything Everywhere All at Once",
+    "aliases": []
+   },
+   {
+    "name": "Slumdog Millionaire",
+    "aliases": []
+   },
+   {
+    "name": "Chicago",
+    "aliases": []
+   },
+   {
+    "name": "American Beauty",
+    "aliases": []
+   },
+   {
+    "name": "No Country for Old Men",
+    "aliases": []
+   },
+   {
+    "name": "Argo",
+    "aliases": []
+   },
+   {
+    "name": "A Beautiful Mind",
+    "aliases": []
+   },
+   {
+    "name": "Shakespeare in Love",
+    "aliases": []
+   },
+   {
+    "name": "Rain Man",
+    "aliases": []
+   },
+   {
+    "name": "Dances with Wolves",
+    "aliases": []
+   },
+   {
+    "name": "Unforgiven",
+    "aliases": []
+   },
+   {
+    "name": "Million Dollar Baby",
+    "aliases": []
+   },
+   {
+    "name": "The King's Speech",
+    "aliases": [
+     "kings speech"
+    ]
+   },
+   {
+    "name": "12 Years a Slave",
+    "aliases": [
+     "twelve years a slave"
+    ]
+   },
+   {
+    "name": "Moonlight",
+    "aliases": []
+   },
+   {
+    "name": "Spotlight",
+    "aliases": []
+   },
+   {
+    "name": "Birdman",
+    "aliases": []
+   },
+   {
+    "name": "The Shape of Water",
+    "aliases": []
+   },
+   {
+    "name": "Green Book",
+    "aliases": []
+   },
+   {
+    "name": "Nomadland",
+    "aliases": []
+   },
+   {
+    "name": "CODA",
+    "aliases": []
+   },
+   {
+    "name": "Anora",
+    "aliases": []
+   },
+   {
+    "name": "The Artist",
+    "aliases": []
+   },
+   {
+    "name": "Crash",
+    "aliases": []
+   },
+   {
+    "name": "Platoon",
+    "aliases": []
+   },
+   {
+    "name": "Amadeus",
+    "aliases": []
+   },
+   {
+    "name": "Gandhi",
+    "aliases": []
+   },
+   {
+    "name": "Out of Africa",
+    "aliases": []
+   },
+   {
+    "name": "Annie Hall",
+    "aliases": []
+   },
+   {
+    "name": "The Deer Hunter",
+    "aliases": []
+   },
+   {
+    "name": "Kramer vs. Kramer",
+    "aliases": [
+     "kramer vs kramer",
+     "kramer versus kramer"
+    ]
+   },
+   {
+    "name": "The Sting",
+    "aliases": []
+   },
+   {
+    "name": "The French Connection",
+    "aliases": []
+   },
+   {
+    "name": "Patton",
+    "aliases": []
+   },
+   {
+    "name": "Midnight Cowboy",
+    "aliases": []
+   },
+   {
+    "name": "West Side Story",
+    "aliases": []
+   },
+   {
+    "name": "My Fair Lady",
+    "aliases": []
+   },
+   {
+    "name": "The Apartment",
+    "aliases": []
+   },
+   {
+    "name": "On the Waterfront",
+    "aliases": []
+   },
+   {
+    "name": "All About Eve",
+    "aliases": []
+   },
+   {
+    "name": "From Here to Eternity",
+    "aliases": []
+   },
+   {
+    "name": "Chariots of Fire",
+    "aliases": []
+   },
+   {
+    "name": "Ordinary People",
+    "aliases": []
+   },
+   {
+    "name": "Terms of Endearment",
+    "aliases": []
+   },
+   {
+    "name": "Driving Miss Daisy",
+    "aliases": []
+   },
+   {
+    "name": "The Last Emperor",
+    "aliases": []
+   },
+   {
+    "name": "It Happened One Night",
+    "aliases": []
+   },
+   {
+    "name": "Wings",
+    "aliases": []
+   },
+   {
+    "name": "The Best Years of Our Lives",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "id": "pixar",
+  "q": "Name a Pixar movie",
+  "rule": null,
+  "strip": [],
+  "people": false,
+  "traps": {
+   "shrek": "That’s DreamWorks.",
+   "frozen": "That’s Disney Animation, not Pixar.",
+   "the lion king": "That’s Disney Animation, not Pixar.",
+   "lion king": "That’s Disney Animation, not Pixar.",
+   "minions": "That’s Illumination.",
+   "despicable me": "That’s Illumination."
+  },
+  "items": [
+   {
+    "name": "Toy Story",
+    "aliases": []
+   },
+   {
+    "name": "Finding Nemo",
+    "aliases": []
+   },
+   {
+    "name": "The Incredibles",
+    "aliases": [
+     "incredibles"
+    ]
+   },
+   {
+    "name": "Up",
+    "aliases": []
+   },
+   {
+    "name": "Inside Out",
+    "aliases": []
+   },
+   {
+    "name": "Coco",
+    "aliases": []
+   },
+   {
+    "name": "Monsters, Inc.",
+    "aliases": [
+     "monsters inc"
+    ]
+   },
+   {
+    "name": "Cars",
+    "aliases": []
+   },
+   {
+    "name": "WALL-E",
+    "aliases": [
+     "wall e",
+     "walle"
+    ]
+   },
+   {
+    "name": "Ratatouille",
+    "aliases": []
+   },
+   {
+    "name": "Toy Story 2",
+    "aliases": []
+   },
+   {
+    "name": "Toy Story 3",
+    "aliases": []
+   },
+   {
+    "name": "A Bug's Life",
+    "aliases": [
+     "a bugs life",
+     "bugs life"
+    ]
+   },
+   {
+    "name": "Brave",
+    "aliases": []
+   },
+   {
+    "name": "Finding Dory",
+    "aliases": []
+   },
+   {
+    "name": "Inside Out 2",
+    "aliases": []
+   },
+   {
+    "name": "Toy Story 4",
+    "aliases": []
+   },
+   {
+    "name": "Monsters University",
+    "aliases": []
+   },
+   {
+    "name": "Incredibles 2",
+    "aliases": []
+   },
+   {
+    "name": "Cars 2",
+    "aliases": []
+   },
+   {
+    "name": "Cars 3",
+    "aliases": []
+   },
+   {
+    "name": "Soul",
+    "aliases": []
+   },
+   {
+    "name": "Luca",
+    "aliases": []
+   },
+   {
+    "name": "Turning Red",
+    "aliases": []
+   },
+   {
+    "name": "Onward",
+    "aliases": []
+   },
+   {
+    "name": "The Good Dinosaur",
+    "aliases": []
+   },
+   {
+    "name": "Lightyear",
+    "aliases": []
+   },
+   {
+    "name": "Elemental",
+    "aliases": []
+   },
+   {
+    "name": "Elio",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "id": "disneyfilms",
+  "q": "Name a Disney animated movie",
+  "rule": "Walt Disney Animation Studios, Snow White on. Not Pixar",
+  "strip": [],
+  "people": false,
+  "traps": {
+   "toy story": "That’s Pixar.",
+   "shrek": "That’s DreamWorks.",
+   "finding nemo": "That’s Pixar.",
+   "up": "That’s Pixar.",
+   "coco": "That’s Pixar.",
+   "the incredibles": "That’s Pixar.",
+   "anastasia": "That’s Fox, not Disney."
+  },
+  "items": [
+   {
+    "name": "The Lion King",
+    "aliases": []
+   },
+   {
+    "name": "Frozen",
+    "aliases": []
+   },
+   {
+    "name": "Aladdin",
+    "aliases": []
+   },
+   {
+    "name": "Beauty and the Beast",
+    "aliases": []
+   },
+   {
+    "name": "The Little Mermaid",
+    "aliases": []
+   },
+   {
+    "name": "Snow White and the Seven Dwarfs",
+    "aliases": [
+     "snow white"
+    ]
+   },
+   {
+    "name": "Cinderella",
+    "aliases": []
+   },
+   {
+    "name": "Moana",
+    "aliases": []
+   },
+   {
+    "name": "Tangled",
+    "aliases": []
+   },
+   {
+    "name": "Mulan",
+    "aliases": []
+   },
+   {
+    "name": "Bambi",
+    "aliases": []
+   },
+   {
+    "name": "Pinocchio",
+    "aliases": []
+   },
+   {
+    "name": "Peter Pan",
+    "aliases": []
+   },
+   {
+    "name": "Sleeping Beauty",
+    "aliases": []
+   },
+   {
+    "name": "Dumbo",
+    "aliases": []
+   },
+   {
+    "name": "101 Dalmatians",
+    "aliases": [
+     "one hundred and one dalmatians"
+    ]
+   },
+   {
+    "name": "The Jungle Book",
+    "aliases": []
+   },
+   {
+    "name": "Lady and the Tramp",
+    "aliases": []
+   },
+   {
+    "name": "Alice in Wonderland",
+    "aliases": []
+   },
+   {
+    "name": "Zootopia",
+    "aliases": []
+   },
+   {
+    "name": "Encanto",
+    "aliases": []
+   },
+   {
+    "name": "Frozen II",
+    "aliases": [
+     "frozen 2"
+    ]
+   },
+   {
+    "name": "Pocahontas",
+    "aliases": []
+   },
+   {
+    "name": "Hercules",
+    "aliases": []
+   },
+   {
+    "name": "Tarzan",
+    "aliases": []
+   },
+   {
+    "name": "Lilo & Stitch",
+    "aliases": [
+     "lilo and stitch"
+    ]
+   },
+   {
+    "name": "The Princess and the Frog",
+    "aliases": []
+   },
+   {
+    "name": "Wreck-It Ralph",
+    "aliases": [
+     "wreck it ralph"
+    ]
+   },
+   {
+    "name": "Big Hero 6",
+    "aliases": []
+   },
+   {
+    "name": "Fantasia",
+    "aliases": []
+   },
+   {
+    "name": "Robin Hood",
+    "aliases": []
+   },
+   {
+    "name": "The Aristocats",
+    "aliases": []
+   },
+   {
+    "name": "The Fox and the Hound",
+    "aliases": []
+   },
+   {
+    "name": "The Hunchback of Notre Dame",
+    "aliases": []
+   },
+   {
+    "name": "The Emperor's New Groove",
+    "aliases": [
+     "emperors new groove"
+    ]
+   },
+   {
+    "name": "Moana 2",
+    "aliases": []
+   },
+   {
+    "name": "The Sword in the Stone",
+    "aliases": []
+   },
+   {
+    "name": "The Rescuers",
+    "aliases": []
+   },
+   {
+    "name": "Bolt",
+    "aliases": []
+   },
+   {
+    "name": "Raya and the Last Dragon",
+    "aliases": [
+     "raya"
+    ]
+   },
+   {
+    "name": "Wish",
+    "aliases": []
+   },
+   {
+    "name": "Zootopia 2",
+    "aliases": []
+   },
+   {
+    "name": "Ralph Breaks the Internet",
+    "aliases": []
+   },
+   {
+    "name": "Treasure Planet",
+    "aliases": []
+   },
+   {
+    "name": "Atlantis: The Lost Empire",
+    "aliases": [
+     "atlantis"
+    ]
+   },
+   {
+    "name": "Brother Bear",
+    "aliases": []
+   },
+   {
+    "name": "Chicken Little",
+    "aliases": []
+   },
+   {
+    "name": "Meet the Robinsons",
+    "aliases": []
+   },
+   {
+    "name": "Oliver & Company",
+    "aliases": [
+     "oliver and company"
+    ]
+   },
+   {
+    "name": "The Great Mouse Detective",
+    "aliases": []
+   },
+   {
+    "name": "The Black Cauldron",
+    "aliases": []
+   },
+   {
+    "name": "Home on the Range",
+    "aliases": []
+   },
+   {
+    "name": "Dinosaur",
+    "aliases": []
+   },
+   {
+    "name": "Strange World",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "id": "sitcoms",
+  "q": "Name an American TV sitcom",
+  "rule": null,
+  "strip": [],
+  "people": false,
+  "traps": {
+   "only fools and horses": "That’s British.",
+   "fawlty towers": "That’s British.",
+   "schitts creek": "Schitt’s Creek is Canadian.",
+   "mr bean": "That’s British.",
+   "the it crowd": "That’s British.",
+   "it crowd": "That’s British.",
+   "the inbetweeners": "That’s British.",
+   "inbetweeners": "That’s British.",
+   "blackadder": "That’s British."
+  },
+  "items": [
+   {
+    "name": "Friends",
+    "aliases": []
+   },
+   {
+    "name": "Seinfeld",
+    "aliases": []
+   },
+   {
+    "name": "The Office",
+    "aliases": []
+   },
+   {
+    "name": "The Simpsons",
+    "aliases": []
+   },
+   {
+    "name": "Cheers",
+    "aliases": []
+   },
+   {
+    "name": "Frasier",
+    "aliases": []
+   },
+   {
+    "name": "The Big Bang Theory",
+    "aliases": []
+   },
+   {
+    "name": "I Love Lucy",
+    "aliases": []
+   },
+   {
+    "name": "M*A*S*H",
+    "aliases": [
+     "mash",
+     "m a s h"
+    ]
+   },
+   {
+    "name": "Modern Family",
+    "aliases": []
+   },
+   {
+    "name": "How I Met Your Mother",
+    "aliases": []
+   },
+   {
+    "name": "Parks and Recreation",
+    "aliases": [
+     "parks and rec"
+    ]
+   },
+   {
+    "name": "Happy Days",
+    "aliases": []
+   },
+   {
+    "name": "Full House",
+    "aliases": []
+   },
+   {
+    "name": "The Fresh Prince of Bel-Air",
+    "aliases": [
+     "fresh prince",
+     "fresh prince of bel air"
+    ]
+   },
+   {
+    "name": "Brooklyn Nine-Nine",
+    "aliases": [
+     "brooklyn 99",
+     "brooklyn nine nine"
+    ]
+   },
+   {
+    "name": "Arrested Development",
+    "aliases": []
+   },
+   {
+    "name": "Everybody Loves Raymond",
+    "aliases": []
+   },
+   {
+    "name": "Two and a Half Men",
+    "aliases": []
+   },
+   {
+    "name": "The Golden Girls",
+    "aliases": []
+   },
+   {
+    "name": "It's Always Sunny in Philadelphia",
+    "aliases": [
+     "its always sunny",
+     "always sunny"
+    ]
+   },
+   {
+    "name": "30 Rock",
+    "aliases": [
+     "thirty rock"
+    ]
+   },
+   {
+    "name": "Curb Your Enthusiasm",
+    "aliases": [
+     "curb"
+    ]
+   },
+   {
+    "name": "Family Matters",
+    "aliases": []
+   },
+   {
+    "name": "Roseanne",
+    "aliases": []
+   },
+   {
+    "name": "Married... with Children",
+    "aliases": [
+     "married with children"
+    ]
+   },
+   {
+    "name": "Will & Grace",
+    "aliases": [
+     "will and grace"
+    ]
+   },
+   {
+    "name": "Scrubs",
+    "aliases": []
+   },
+   {
+    "name": "That '70s Show",
+    "aliases": [
+     "that 70s show"
+    ]
+   },
+   {
+    "name": "Malcolm in the Middle",
+    "aliases": []
+   },
+   {
+    "name": "The Cosby Show",
+    "aliases": []
+   },
+   {
+    "name": "Taxi",
+    "aliases": []
+   },
+   {
+    "name": "The Brady Bunch",
+    "aliases": []
+   },
+   {
+    "name": "Gilligan's Island",
+    "aliases": [
+     "gilligans island"
+    ]
+   },
+   {
+    "name": "Bewitched",
+    "aliases": []
+   },
+   {
+    "name": "The Andy Griffith Show",
+    "aliases": []
+   },
+   {
+    "name": "All in the Family",
+    "aliases": []
+   },
+   {
+    "name": "The Jeffersons",
+    "aliases": []
+   },
+   {
+    "name": "Three's Company",
+    "aliases": [
+     "threes company"
+    ]
+   },
+   {
+    "name": "The Mary Tyler Moore Show",
+    "aliases": []
+   },
+   {
+    "name": "Leave It to Beaver",
+    "aliases": []
+   },
+   {
+    "name": "The Honeymooners",
+    "aliases": []
+   },
+   {
+    "name": "New Girl",
+    "aliases": []
+   },
+   {
+    "name": "Community",
+    "aliases": []
+   },
+   {
+    "name": "Abbott Elementary",
+    "aliases": []
+   },
+   {
+    "name": "Veep",
+    "aliases": []
+   },
+   {
+    "name": "Ted Lasso",
+    "aliases": []
+   },
+   {
+    "name": "The Good Place",
+    "aliases": []
+   },
+   {
+    "name": "Silicon Valley",
+    "aliases": []
+   },
+   {
+    "name": "The King of Queens",
+    "aliases": []
+   },
+   {
+    "name": "Home Improvement",
+    "aliases": []
+   },
+   {
+    "name": "Saved by the Bell",
+    "aliases": []
+   },
+   {
+    "name": "Family Ties",
+    "aliases": []
+   },
+   {
+    "name": "Growing Pains",
+    "aliases": []
+   },
+   {
+    "name": "Black-ish",
+    "aliases": [
+     "blackish"
+    ]
+   },
+   {
+    "name": "Superstore",
+    "aliases": []
+   },
+   {
+    "name": "Young Sheldon",
+    "aliases": []
+   },
+   {
+    "name": "Night Court",
+    "aliases": []
+   },
+   {
+    "name": "Family Guy",
+    "aliases": []
+   },
+   {
+    "name": "King of the Hill",
+    "aliases": []
+   },
+   {
+    "name": "Bob's Burgers",
+    "aliases": [
+     "bobs burgers"
+    ]
+   },
+   {
+    "name": "South Park",
+    "aliases": []
+   },
+   {
+    "name": "What We Do in the Shadows",
+    "aliases": []
+   },
+   {
+    "name": "Hacks",
+    "aliases": []
+   },
+   {
+    "name": "Mom",
+    "aliases": []
+   },
+   {
+    "name": "Everybody Hates Chris",
+    "aliases": []
+   },
+   {
+    "name": "The Wonder Years",
+    "aliases": []
+   },
+   {
+    "name": "Boy Meets World",
+    "aliases": []
+   },
+   {
+    "name": "Sanford and Son",
+    "aliases": []
+   },
+   {
+    "name": "Laverne & Shirley",
+    "aliases": [
+     "laverne and shirley"
+    ]
+   },
+   {
+    "name": "Mork & Mindy",
+    "aliases": [
+     "mork and mindy"
+    ]
+   },
+   {
+    "name": "The Addams Family",
+    "aliases": []
+   },
+   {
+    "name": "The Munsters",
+    "aliases": []
+   },
+   {
+    "name": "Get Smart",
+    "aliases": []
+   },
+   {
+    "name": "Hogan's Heroes",
+    "aliases": [
+     "hogans heroes"
+    ]
+   },
+   {
+    "name": "Welcome Back, Kotter",
+    "aliases": [
+     "welcome back kotter"
+    ]
+   },
+   {
+    "name": "Diff'rent Strokes",
+    "aliases": [
+     "diffrent strokes",
+     "different strokes"
+    ]
+   },
+   {
+    "name": "Newhart",
+    "aliases": []
+   },
+   {
+    "name": "Murphy Brown",
+    "aliases": []
+   },
+   {
+    "name": "Designing Women",
+    "aliases": []
+   },
+   {
+    "name": "Spin City",
+    "aliases": []
+   },
+   {
+    "name": "Reba",
+    "aliases": []
+   },
+   {
+    "name": "According to Jim",
+    "aliases": []
+   },
+   {
+    "name": "Last Man Standing",
+    "aliases": []
+   },
+   {
+    "name": "The Middle",
+    "aliases": []
+   },
+   {
+    "name": "The Goldbergs",
+    "aliases": []
+   },
+   {
+    "name": "Fresh Off the Boat",
+    "aliases": []
+   },
+   {
+    "name": "Atlanta",
+    "aliases": []
+   },
+   {
+    "name": "Insecure",
+    "aliases": []
+   },
+   {
+    "name": "Girls",
+    "aliases": []
+   },
+   {
+    "name": "Broad City",
+    "aliases": []
+   },
+   {
+    "name": "Unbreakable Kimmy Schmidt",
+    "aliases": []
+   },
+   {
+    "name": "The Conners",
+    "aliases": []
+   },
+   {
+    "name": "Ghosts",
+    "aliases": []
+   },
+   {
+    "name": "Only Murders in the Building",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "id": "elvis",
+  "q": "Name an Elvis Presley song",
+  "rule": null,
+  "strip": [],
+  "people": false,
+  "traps": {
+   "johnny b goode": "That’s Chuck Berry.",
+   "great balls of fire": "That’s Jerry Lee Lewis.",
+   "rock around the clock": "That’s Bill Haley."
+  },
+  "items": [
+   {
+    "name": "Hound Dog",
+    "aliases": []
+   },
+   {
+    "name": "Jailhouse Rock",
+    "aliases": []
+   },
+   {
+    "name": "Can't Help Falling in Love",
+    "aliases": [
+     "cant help falling in love"
+    ]
+   },
+   {
+    "name": "Suspicious Minds",
+    "aliases": []
+   },
+   {
+    "name": "Love Me Tender",
+    "aliases": []
+   },
+   {
+    "name": "Blue Suede Shoes",
+    "aliases": []
+   },
+   {
+    "name": "Heartbreak Hotel",
+    "aliases": []
+   },
+   {
+    "name": "All Shook Up",
+    "aliases": []
+   },
+   {
+    "name": "Don't Be Cruel",
+    "aliases": [
+     "dont be cruel"
+    ]
+   },
+   {
+    "name": "Burning Love",
+    "aliases": []
+   },
+   {
+    "name": "Return to Sender",
+    "aliases": []
+   },
+   {
+    "name": "In the Ghetto",
+    "aliases": []
+   },
+   {
+    "name": "A Little Less Conversation",
+    "aliases": []
+   },
+   {
+    "name": "Viva Las Vegas",
+    "aliases": []
+   },
+   {
+    "name": "Always on My Mind",
+    "aliases": []
+   },
+   {
+    "name": "Are You Lonesome Tonight?",
+    "aliases": [
+     "are you lonesome tonight"
+    ]
+   },
+   {
+    "name": "It's Now or Never",
+    "aliases": [
+     "its now or never"
+    ]
+   },
+   {
+    "name": "Blue Christmas",
+    "aliases": []
+   },
+   {
+    "name": "Teddy Bear",
+    "aliases": [
+     "let me be your teddy bear"
+    ]
+   },
+   {
+    "name": "Devil in Disguise",
+    "aliases": [
+     "youre the devil in disguise"
+    ]
+   },
+   {
+    "name": "Good Luck Charm",
+    "aliases": []
+   },
+   {
+    "name": "Stuck on You",
+    "aliases": []
+   },
+   {
+    "name": "Hard Headed Woman",
+    "aliases": []
+   },
+   {
+    "name": "Too Much",
+    "aliases": []
+   },
+   {
+    "name": "Way Down",
+    "aliases": []
+   },
+   {
+    "name": "Moody Blue",
+    "aliases": []
+   },
+   {
+    "name": "Kentucky Rain",
+    "aliases": []
+   },
+   {
+    "name": "Little Sister",
+    "aliases": []
+   },
+   {
+    "name": "Wooden Heart",
+    "aliases": []
+   },
+   {
+    "name": "Surrender",
+    "aliases": []
+   },
+   {
+    "name": "Crying in the Chapel",
+    "aliases": []
+   },
+   {
+    "name": "If I Can Dream",
+    "aliases": []
+   },
+   {
+    "name": "Rubberneckin'",
+    "aliases": [
+     "rubberneckin"
+    ]
+   },
+   {
+    "name": "An American Trilogy",
+    "aliases": [
+     "american trilogy"
+    ]
+   },
+   {
+    "name": "Polk Salad Annie",
+    "aliases": []
+   },
+   {
+    "name": "That's All Right",
+    "aliases": [
+     "thats all right",
+     "thats all right mama"
+    ]
+   },
+   {
+    "name": "Mystery Train",
+    "aliases": []
+   },
+   {
+    "name": "Blue Moon of Kentucky",
+    "aliases": []
+   },
+   {
+    "name": "Trouble",
+    "aliases": []
+   },
+   {
+    "name": "King Creole",
+    "aliases": []
+   },
+   {
+    "name": "Wear My Ring Around Your Neck",
+    "aliases": []
+   },
+   {
+    "name": "One Night",
+    "aliases": []
+   },
+   {
+    "name": "I Got Stung",
+    "aliases": []
+   },
+   {
+    "name": "A Big Hunk o' Love",
+    "aliases": [
+     "big hunk o love"
+    ]
+   },
+   {
+    "name": "Follow That Dream",
+    "aliases": []
+   },
+   {
+    "name": "She's Not You",
+    "aliases": [
+     "shes not you"
+    ]
+   },
+   {
+    "name": "(Marie's the Name) His Latest Flame",
+    "aliases": [
+     "his latest flame"
+    ]
+   },
+   {
+    "name": "Bossa Nova Baby",
+    "aliases": []
+   },
+   {
+    "name": "Promised Land",
+    "aliases": []
+   },
+   {
+    "name": "Separate Ways",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "id": "mjsongs",
+  "q": "Name a Michael Jackson song",
+  "rule": "His solo songs",
+  "strip": [],
+  "people": false,
+  "traps": {
+   "abc": "That’s the Jackson 5.",
+   "i want you back": "That’s the Jackson 5.",
+   "ill be there": "That’s the Jackson 5.",
+   "blame it on the boogie": "That’s the Jacksons.",
+   "rhythm nation": "That’s Janet Jackson."
+  },
+  "items": [
+   {
+    "name": "Thriller",
+    "aliases": []
+   },
+   {
+    "name": "Billie Jean",
+    "aliases": []
+   },
+   {
+    "name": "Beat It",
+    "aliases": []
+   },
+   {
+    "name": "Smooth Criminal",
+    "aliases": []
+   },
+   {
+    "name": "Man in the Mirror",
+    "aliases": []
+   },
+   {
+    "name": "Bad",
+    "aliases": []
+   },
+   {
+    "name": "Black or White",
+    "aliases": []
+   },
+   {
+    "name": "Don't Stop 'Til You Get Enough",
+    "aliases": [
+     "dont stop til you get enough",
+     "dont stop till you get enough"
+    ]
+   },
+   {
+    "name": "Rock with You",
+    "aliases": []
+   },
+   {
+    "name": "Human Nature",
+    "aliases": []
+   },
+   {
+    "name": "The Way You Make Me Feel",
+    "aliases": []
+   },
+   {
+    "name": "Remember the Time",
+    "aliases": []
+   },
+   {
+    "name": "Heal the World",
+    "aliases": []
+   },
+   {
+    "name": "Wanna Be Startin' Somethin'",
+    "aliases": [
+     "wanna be startin somethin",
+     "wanna be starting something"
+    ]
+   },
+   {
+    "name": "Earth Song",
+    "aliases": []
+   },
+   {
+    "name": "They Don't Care About Us",
+    "aliases": [
+     "they dont care about us"
+    ]
+   },
+   {
+    "name": "You Are Not Alone",
+    "aliases": []
+   },
+   {
+    "name": "Dirty Diana",
+    "aliases": []
+   },
+   {
+    "name": "P.Y.T. (Pretty Young Thing)",
+    "aliases": [
+     "pyt",
+     "pretty young thing"
+    ]
+   },
+   {
+    "name": "Off the Wall",
+    "aliases": []
+   },
+   {
+    "name": "Leave Me Alone",
+    "aliases": []
+   },
+   {
+    "name": "Scream",
+    "aliases": []
+   },
+   {
+    "name": "Jam",
+    "aliases": []
+   },
+   {
+    "name": "Dangerous",
+    "aliases": []
+   },
+   {
+    "name": "Will You Be There",
+    "aliases": []
+   },
+   {
+    "name": "Liberian Girl",
+    "aliases": []
+   },
+   {
+    "name": "Speed Demon",
+    "aliases": []
+   },
+   {
+    "name": "In the Closet",
+    "aliases": []
+   },
+   {
+    "name": "I Just Can't Stop Loving You",
+    "aliases": [
+     "i just cant stop loving you"
+    ]
+   },
+   {
+    "name": "She's Out of My Life",
+    "aliases": [
+     "shes out of my life"
+    ]
+   },
+   {
+    "name": "Ben",
+    "aliases": []
+   },
+   {
+    "name": "Another Part of Me",
+    "aliases": []
+   },
+   {
+    "name": "Blood on the Dance Floor",
+    "aliases": []
+   },
+   {
+    "name": "You Rock My World",
+    "aliases": []
+   },
+   {
+    "name": "Give In to Me",
+    "aliases": []
+   },
+   {
+    "name": "Who Is It",
+    "aliases": []
+   },
+   {
+    "name": "Childhood",
+    "aliases": []
+   },
+   {
+    "name": "Stranger in Moscow",
+    "aliases": []
+   },
+   {
+    "name": "Butterflies",
+    "aliases": []
+   },
+   {
+    "name": "Hollywood Tonight",
+    "aliases": []
+   },
+   {
+    "name": "Love Never Felt So Good",
+    "aliases": []
+   },
+   {
+    "name": "Got to Be There",
+    "aliases": []
+   },
+   {
+    "name": "Rockin' Robin",
+    "aliases": [
+     "rockin robin"
+    ]
+   },
+   {
+    "name": "Workin' Day and Night",
+    "aliases": [
+     "workin day and night"
+    ]
+   },
+   {
+    "name": "Say Say Say",
+    "aliases": []
+   },
+   {
+    "name": "The Girl Is Mine",
+    "aliases": []
+   },
+   {
+    "name": "Ghosts",
+    "aliases": []
+   },
+   {
+    "name": "Behind the Mask",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "id": "swift",
+  "q": "Name a Taylor Swift song",
+  "rule": null,
+  "strip": [],
+  "people": false,
+  "traps": {
+   "hello": "That’s Adele.",
+   "rolling in the deep": "That’s Adele.",
+   "bad guy": "That’s Billie Eilish.",
+   "drivers license": "That’s Olivia Rodrigo."
+  },
+  "items": [
+   {
+    "name": "Shake It Off",
+    "aliases": []
+   },
+   {
+    "name": "Love Story",
+    "aliases": []
+   },
+   {
+    "name": "Blank Space",
+    "aliases": []
+   },
+   {
+    "name": "You Belong with Me",
+    "aliases": []
+   },
+   {
+    "name": "Anti-Hero",
+    "aliases": [
+     "anti hero"
+    ]
+   },
+   {
+    "name": "Cruel Summer",
+    "aliases": []
+   },
+   {
+    "name": "We Are Never Ever Getting Back Together",
+    "aliases": []
+   },
+   {
+    "name": "Bad Blood",
+    "aliases": []
+   },
+   {
+    "name": "All Too Well",
+    "aliases": []
+   },
+   {
+    "name": "Style",
+    "aliases": []
+   },
+   {
+    "name": "Look What You Made Me Do",
+    "aliases": []
+   },
+   {
+    "name": "Wildest Dreams",
+    "aliases": []
+   },
+   {
+    "name": "Cardigan",
+    "aliases": []
+   },
+   {
+    "name": "Lover",
+    "aliases": []
+   },
+   {
+    "name": "Delicate",
+    "aliases": []
+   },
+   {
+    "name": "I Knew You Were Trouble",
+    "aliases": []
+   },
+   {
+    "name": "22",
+    "aliases": []
+   },
+   {
+    "name": "Fortnight",
+    "aliases": []
+   },
+   {
+    "name": "The Fate of Ophelia",
+    "aliases": []
+   },
+   {
+    "name": "Karma",
+    "aliases": []
+   },
+   {
+    "name": "Our Song",
+    "aliases": []
+   },
+   {
+    "name": "Teardrops on My Guitar",
+    "aliases": []
+   },
+   {
+    "name": "Tim McGraw",
+    "aliases": []
+   },
+   {
+    "name": "Fearless",
+    "aliases": []
+   },
+   {
+    "name": "White Horse",
+    "aliases": []
+   },
+   {
+    "name": "Mine",
+    "aliases": []
+   },
+   {
+    "name": "Mean",
+    "aliases": []
+   },
+   {
+    "name": "Back to December",
+    "aliases": []
+   },
+   {
+    "name": "Enchanted",
+    "aliases": []
+   },
+   {
+    "name": "Sparks Fly",
+    "aliases": []
+   },
+   {
+    "name": "Red",
+    "aliases": []
+   },
+   {
+    "name": "Begin Again",
+    "aliases": []
+   },
+   {
+    "name": "Everything Has Changed",
+    "aliases": []
+   },
+   {
+    "name": "Out of the Woods",
+    "aliases": []
+   },
+   {
+    "name": "Willow",
+    "aliases": []
+   },
+   {
+    "name": "Exile",
+    "aliases": []
+   },
+   {
+    "name": "August",
+    "aliases": []
+   },
+   {
+    "name": "Betty",
+    "aliases": []
+   },
+   {
+    "name": "The 1",
+    "aliases": []
+   },
+   {
+    "name": "Champagne Problems",
+    "aliases": []
+   },
+   {
+    "name": "Me!",
+    "aliases": [
+     "me"
+    ]
+   },
+   {
+    "name": "You Need to Calm Down",
+    "aliases": []
+   },
+   {
+    "name": "The Man",
+    "aliases": []
+   },
+   {
+    "name": "Paper Rings",
+    "aliases": []
+   },
+   {
+    "name": "Getaway Car",
+    "aliases": []
+   },
+   {
+    "name": "Gorgeous",
+    "aliases": []
+   },
+   {
+    "name": "End Game",
+    "aliases": []
+   },
+   {
+    "name": "...Ready for It?",
+    "aliases": [
+     "ready for it"
+    ]
+   },
+   {
+    "name": "Lavender Haze",
+    "aliases": []
+   },
+   {
+    "name": "Midnight Rain",
+    "aliases": []
+   },
+   {
+    "name": "Bejeweled",
+    "aliases": []
+   },
+   {
+    "name": "Is It Over Now?",
+    "aliases": [
+     "is it over now"
+    ]
+   },
+   {
+    "name": "Florida!!!",
+    "aliases": [
+     "florida"
+    ]
+   },
+   {
+    "name": "So Long, London",
+    "aliases": [
+     "so long london"
+    ]
+   },
+   {
+    "name": "Down Bad",
+    "aliases": []
+   },
+   {
+    "name": "I Can Do It with a Broken Heart",
+    "aliases": []
+   },
+   {
+    "name": "The Tortured Poets Department",
+    "aliases": []
+   },
+   {
+    "name": "Opalite",
+    "aliases": []
+   },
+   {
+    "name": "Wood",
+    "aliases": []
+   },
+   {
+    "name": "Father Figure",
+    "aliases": []
+   },
+   {
+    "name": "Elizabeth Taylor",
+    "aliases": []
+   },
+   {
+    "name": "Change",
+    "aliases": []
+   },
+   {
+    "name": "Long Live",
+    "aliases": []
+   },
+   {
+    "name": "Safe & Sound",
+    "aliases": [
+     "safe and sound"
+    ]
+   },
+   {
+    "name": "Eyes Open",
+    "aliases": []
+   },
+   {
+    "name": "Message in a Bottle",
+    "aliases": []
+   },
+   {
+    "name": "Mr. Perfectly Fine",
+    "aliases": [
+     "mr perfectly fine"
+    ]
+   },
+   {
+    "name": "Clean",
+    "aliases": []
+   },
+   {
+    "name": "Welcome to New York",
+    "aliases": []
+   },
+   {
+    "name": "New Romantics",
+    "aliases": []
+   },
+   {
+    "name": "Dress",
+    "aliases": []
+   },
+   {
+    "name": "Don't Blame Me",
+    "aliases": [
+     "dont blame me"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rockbands",
+  "q": "Name an American rock band",
+  "rule": null,
+  "strip": [],
+  "people": false,
+  "traps": {
+   "the beatles": "The Beatles are British.",
+   "beatles": "The Beatles are British.",
+   "the rolling stones": "The Rolling Stones are British.",
+   "rolling stones": "The Rolling Stones are British.",
+   "queen": "Queen are British.",
+   "led zeppelin": "Led Zeppelin are British.",
+   "u2": "U2 are Irish.",
+   "oasis": "Oasis are British.",
+   "nickelback": "Nickelback are Canadian.",
+   "rush": "Rush are Canadian.",
+   "ac dc": "AC/DC are Australian.",
+   "def leppard": "Def Leppard are British.",
+   "pink floyd": "Pink Floyd are British.",
+   "the who": "The Who are British.",
+   "coldplay": "Coldplay are British."
+  },
+  "items": [
+   {
+    "name": "Aerosmith",
+    "aliases": []
+   },
+   {
+    "name": "Eagles",
+    "aliases": []
+   },
+   {
+    "name": "Guns N' Roses",
+    "aliases": [
+     "guns n roses",
+     "guns and roses",
+     "gnr"
+    ]
+   },
+   {
+    "name": "Nirvana",
+    "aliases": []
+   },
+   {
+    "name": "Metallica",
+    "aliases": []
+   },
+   {
+    "name": "Red Hot Chili Peppers",
+    "aliases": [
+     "red hot chilli peppers",
+     "chili peppers",
+     "rhcp"
+    ]
+   },
+   {
+    "name": "Pearl Jam",
+    "aliases": []
+   },
+   {
+    "name": "Foo Fighters",
+    "aliases": []
+   },
+   {
+    "name": "Van Halen",
+    "aliases": []
+   },
+   {
+    "name": "Journey",
+    "aliases": []
+   },
+   {
+    "name": "The Doors",
+    "aliases": []
+   },
+   {
+    "name": "Bon Jovi",
+    "aliases": []
+   },
+   {
+    "name": "Kiss",
+    "aliases": []
+   },
+   {
+    "name": "Green Day",
+    "aliases": []
+   },
+   {
+    "name": "Lynyrd Skynyrd",
+    "aliases": []
+   },
+   {
+    "name": "The Beach Boys",
+    "aliases": []
+   },
+   {
+    "name": "R.E.M.",
+    "aliases": [
+     "rem"
+    ]
+   },
+   {
+    "name": "ZZ Top",
+    "aliases": []
+   },
+   {
+    "name": "Linkin Park",
+    "aliases": []
+   },
+   {
+    "name": "Creedence Clearwater Revival",
+    "aliases": [
+     "ccr",
+     "creedence"
+    ]
+   },
+   {
+    "name": "Grateful Dead",
+    "aliases": []
+   },
+   {
+    "name": "Tom Petty and the Heartbreakers",
+    "aliases": [
+     "tom petty",
+     "the heartbreakers"
+    ]
+   },
+   {
+    "name": "The Killers",
+    "aliases": []
+   },
+   {
+    "name": "The Strokes",
+    "aliases": []
+   },
+   {
+    "name": "Weezer",
+    "aliases": []
+   },
+   {
+    "name": "Ramones",
+    "aliases": []
+   },
+   {
+    "name": "Talking Heads",
+    "aliases": []
+   },
+   {
+    "name": "Blondie",
+    "aliases": []
+   },
+   {
+    "name": "Boston",
+    "aliases": []
+   },
+   {
+    "name": "Chicago",
+    "aliases": []
+   },
+   {
+    "name": "Kansas",
+    "aliases": []
+   },
+   {
+    "name": "Styx",
+    "aliases": []
+   },
+   {
+    "name": "Heart",
+    "aliases": []
+   },
+   {
+    "name": "Toto",
+    "aliases": []
+   },
+   {
+    "name": "Steely Dan",
+    "aliases": []
+   },
+   {
+    "name": "The Allman Brothers Band",
+    "aliases": [
+     "allman brothers",
+     "allman brothers band"
+    ]
+   },
+   {
+    "name": "The Byrds",
+    "aliases": []
+   },
+   {
+    "name": "Jefferson Airplane",
+    "aliases": []
+   },
+   {
+    "name": "The Velvet Underground",
+    "aliases": []
+   },
+   {
+    "name": "The White Stripes",
+    "aliases": []
+   },
+   {
+    "name": "Kings of Leon",
+    "aliases": []
+   },
+   {
+    "name": "Imagine Dragons",
+    "aliases": []
+   },
+   {
+    "name": "Maroon 5",
+    "aliases": []
+   },
+   {
+    "name": "Paramore",
+    "aliases": []
+   },
+   {
+    "name": "Fall Out Boy",
+    "aliases": []
+   },
+   {
+    "name": "My Chemical Romance",
+    "aliases": []
+   },
+   {
+    "name": "Blink-182",
+    "aliases": [
+     "blink 182"
+    ]
+   },
+   {
+    "name": "The Smashing Pumpkins",
+    "aliases": [
+     "smashing pumpkins"
+    ]
+   },
+   {
+    "name": "Soundgarden",
+    "aliases": []
+   },
+   {
+    "name": "Alice in Chains",
+    "aliases": []
+   },
+   {
+    "name": "Stone Temple Pilots",
+    "aliases": []
+   },
+   {
+    "name": "Rage Against the Machine",
+    "aliases": []
+   },
+   {
+    "name": "System of a Down",
+    "aliases": []
+   },
+   {
+    "name": "Tool",
+    "aliases": []
+   },
+   {
+    "name": "Pixies",
+    "aliases": []
+   },
+   {
+    "name": "Sonic Youth",
+    "aliases": []
+   },
+   {
+    "name": "The Black Keys",
+    "aliases": []
+   },
+   {
+    "name": "Vampire Weekend",
+    "aliases": []
+   },
+   {
+    "name": "Train",
+    "aliases": []
+   },
+   {
+    "name": "Counting Crows",
+    "aliases": []
+   },
+   {
+    "name": "Matchbox Twenty",
+    "aliases": [
+     "matchbox 20"
+    ]
+   },
+   {
+    "name": "Hootie & the Blowfish",
+    "aliases": [
+     "hootie and the blowfish"
+    ]
+   },
+   {
+    "name": "Third Eye Blind",
+    "aliases": []
+   },
+   {
+    "name": "Creed",
+    "aliases": []
+   },
+   {
+    "name": "The Monkees",
+    "aliases": []
+   },
+   {
+    "name": "The Stooges",
+    "aliases": []
+   },
+   {
+    "name": "Bruce Springsteen and the E Street Band",
+    "aliases": [
+     "e street band"
+    ]
+   },
+   {
+    "name": "Huey Lewis and the News",
+    "aliases": [
+     "huey lewis"
+    ]
+   },
+   {
+    "name": "Mötley Crüe",
+    "aliases": [
+     "motley crue"
+    ]
+   },
+   {
+    "name": "Twisted Sister",
+    "aliases": []
+   },
+   {
+    "name": "Poison",
+    "aliases": []
+   },
+   {
+    "name": "Ratt",
+    "aliases": []
+   },
+   {
+    "name": "Cheap Trick",
+    "aliases": []
+   },
+   {
+    "name": "REO Speedwagon",
+    "aliases": [
+     "reo speedwagon"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "country",
+  "q": "Name a country music singer",
+  "rule": "Past or present",
+  "strip": [],
+  "people": true,
+  "traps": {
+   "elvis presley": "Elvis is rock and roll.",
+   "elvis": "Elvis is rock and roll.",
+   "bruce springsteen": "Springsteen is rock."
+  },
+  "items": [
+   {
+    "name": "Dolly Parton",
+    "aliases": []
+   },
+   {
+    "name": "Johnny Cash",
+    "aliases": []
+   },
+   {
+    "name": "Willie Nelson",
+    "aliases": []
+   },
+   {
+    "name": "Garth Brooks",
+    "aliases": []
+   },
+   {
+    "name": "Taylor Swift",
+    "aliases": []
+   },
+   {
+    "name": "Shania Twain",
+    "aliases": []
+   },
+   {
+    "name": "Carrie Underwood",
+    "aliases": []
+   },
+   {
+    "name": "Kenny Rogers",
+    "aliases": []
+   },
+   {
+    "name": "Reba McEntire",
+    "aliases": [
+     "reba"
+    ]
+   },
+   {
+    "name": "Blake Shelton",
+    "aliases": []
+   },
+   {
+    "name": "Luke Bryan",
+    "aliases": []
+   },
+   {
+    "name": "Tim McGraw",
+    "aliases": []
+   },
+   {
+    "name": "George Strait",
+    "aliases": []
+   },
+   {
+    "name": "Morgan Wallen",
+    "aliases": []
+   },
+   {
+    "name": "Luke Combs",
+    "aliases": []
+   },
+   {
+    "name": "Faith Hill",
+    "aliases": []
+   },
+   {
+    "name": "Alan Jackson",
+    "aliases": []
+   },
+   {
+    "name": "Patsy Cline",
+    "aliases": []
+   },
+   {
+    "name": "Hank Williams",
+    "aliases": []
+   },
+   {
+    "name": "Loretta Lynn",
+    "aliases": []
+   },
+   {
+    "name": "Kenny Chesney",
+    "aliases": []
+   },
+   {
+    "name": "Keith Urban",
+    "aliases": []
+   },
+   {
+    "name": "Brad Paisley",
+    "aliases": []
+   },
+   {
+    "name": "Toby Keith",
+    "aliases": []
+   },
+   {
+    "name": "Chris Stapleton",
+    "aliases": []
+   },
+   {
+    "name": "Miranda Lambert",
+    "aliases": []
+   },
+   {
+    "name": "Merle Haggard",
+    "aliases": []
+   },
+   {
+    "name": "Waylon Jennings",
+    "aliases": []
+   },
+   {
+    "name": "Tammy Wynette",
+    "aliases": []
+   },
+   {
+    "name": "Glen Campbell",
+    "aliases": []
+   },
+   {
+    "name": "John Denver",
+    "aliases": []
+   },
+   {
+    "name": "Randy Travis",
+    "aliases": []
+   },
+   {
+    "name": "Trisha Yearwood",
+    "aliases": []
+   },
+   {
+    "name": "Kacey Musgraves",
+    "aliases": []
+   },
+   {
+    "name": "Zach Bryan",
+    "aliases": []
+   },
+   {
+    "name": "Jason Aldean",
+    "aliases": []
+   },
+   {
+    "name": "Billy Ray Cyrus",
+    "aliases": []
+   },
+   {
+    "name": "Martina McBride",
+    "aliases": []
+   },
+   {
+    "name": "LeAnn Rimes",
+    "aliases": []
+   },
+   {
+    "name": "Vince Gill",
+    "aliases": []
+   },
+   {
+    "name": "Brooks & Dunn",
+    "aliases": [
+     "brooks and dunn"
+    ]
+   },
+   {
+    "name": "Rascal Flatts",
+    "aliases": []
+   },
+   {
+    "name": "The Chicks",
+    "aliases": [
+     "dixie chicks"
+    ]
+   },
+   {
+    "name": "Lady A",
+    "aliases": [
+     "lady antebellum"
+    ]
+   },
+   {
+    "name": "Florida Georgia Line",
+    "aliases": []
+   },
+   {
+    "name": "Kane Brown",
+    "aliases": []
+   },
+   {
+    "name": "Thomas Rhett",
+    "aliases": []
+   },
+   {
+    "name": "Eric Church",
+    "aliases": []
+   },
+   {
+    "name": "Dierks Bentley",
+    "aliases": []
+   },
+   {
+    "name": "Lainey Wilson",
+    "aliases": []
+   },
+   {
+    "name": "Jelly Roll",
+    "aliases": []
+   },
+   {
+    "name": "Darius Rucker",
+    "aliases": []
+   },
+   {
+    "name": "Charley Pride",
+    "aliases": []
+   },
+   {
+    "name": "Conway Twitty",
+    "aliases": []
+   },
+   {
+    "name": "Buck Owens",
+    "aliases": []
+   },
+   {
+    "name": "Emmylou Harris",
+    "aliases": []
+   },
+   {
+    "name": "Wynonna Judd",
+    "aliases": []
+   },
+   {
+    "name": "The Judds",
+    "aliases": [
+     "judds"
+    ]
+   },
+   {
+    "name": "Alabama",
+    "aliases": []
+   },
+   {
+    "name": "Lee Ann Womack",
+    "aliases": []
+   },
+   {
+    "name": "Travis Tritt",
+    "aliases": []
+   },
+   {
+    "name": "Clint Black",
+    "aliases": []
+   },
+   {
+    "name": "Dwight Yoakam",
+    "aliases": []
+   },
+   {
+    "name": "Kris Kristofferson",
+    "aliases": []
+   },
+   {
+    "name": "Brenda Lee",
+    "aliases": []
+   },
+   {
+    "name": "June Carter Cash",
+    "aliases": []
+   },
+   {
+    "name": "Jimmie Rodgers",
+    "aliases": []
+   },
+   {
+    "name": "Gene Autry",
+    "aliases": []
+   },
+   {
+    "name": "Roy Rogers",
+    "aliases": []
+   },
+   {
+    "name": "Lyle Lovett",
+    "aliases": []
+   },
+   {
+    "name": "Sturgill Simpson",
+    "aliases": []
+   },
+   {
+    "name": "Tyler Childers",
+    "aliases": []
+   },
+   {
+    "name": "Maren Morris",
+    "aliases": []
+   },
+   {
+    "name": "Gretchen Wilson",
+    "aliases": []
+   },
+   {
+    "name": "Sara Evans",
+    "aliases": []
+   },
+   {
+    "name": "Jo Dee Messina",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "id": "looney",
+  "q": "Name a Looney Tunes character",
+  "rule": null,
+  "strip": [],
+  "people": false,
+  "traps": {
+   "mickey mouse": "That’s Disney.",
+   "donald duck": "That’s Disney.",
+   "goofy": "That’s Disney.",
+   "tom and jerry": "That’s MGM, not Looney Tunes.",
+   "tom": "That’s MGM, not Looney Tunes.",
+   "jerry": "That’s MGM, not Looney Tunes.",
+   "scooby doo": "That’s Hanna-Barbera.",
+   "woody woodpecker": "That’s Walter Lantz (Universal)."
+  },
+  "items": [
+   {
+    "name": "Bugs Bunny",
+    "aliases": []
+   },
+   {
+    "name": "Daffy Duck",
+    "aliases": []
+   },
+   {
+    "name": "Porky Pig",
+    "aliases": []
+   },
+   {
+    "name": "Tweety",
+    "aliases": [
+     "tweety bird",
+     "tweety pie"
+    ]
+   },
+   {
+    "name": "Sylvester",
+    "aliases": [
+     "sylvester the cat"
+    ]
+   },
+   {
+    "name": "Wile E. Coyote",
+    "aliases": [
+     "wile e coyote",
+     "coyote"
+    ]
+   },
+   {
+    "name": "Road Runner",
+    "aliases": [
+     "roadrunner"
+    ]
+   },
+   {
+    "name": "Elmer Fudd",
+    "aliases": []
+   },
+   {
+    "name": "Yosemite Sam",
+    "aliases": []
+   },
+   {
+    "name": "Tasmanian Devil",
+    "aliases": [
+     "taz"
+    ]
+   },
+   {
+    "name": "Foghorn Leghorn",
+    "aliases": []
+   },
+   {
+    "name": "Pepé Le Pew",
+    "aliases": [
+     "pepe le pew"
+    ]
+   },
+   {
+    "name": "Speedy Gonzales",
+    "aliases": []
+   },
+   {
+    "name": "Marvin the Martian",
+    "aliases": []
+   },
+   {
+    "name": "Lola Bunny",
+    "aliases": []
+   },
+   {
+    "name": "Granny",
+    "aliases": []
+   },
+   {
+    "name": "Petunia Pig",
+    "aliases": []
+   },
+   {
+    "name": "Gossamer",
+    "aliases": []
+   },
+   {
+    "name": "Michigan J. Frog",
+    "aliases": [
+     "michigan j frog",
+     "michigan frog"
+    ]
+   },
+   {
+    "name": "Hippety Hopper",
+    "aliases": []
+   },
+   {
+    "name": "Henery Hawk",
+    "aliases": []
+   },
+   {
+    "name": "Barnyard Dawg",
+    "aliases": []
+   },
+   {
+    "name": "Cecil Turtle",
+    "aliases": []
+   },
+   {
+    "name": "Ralph Wolf",
+    "aliases": []
+   },
+   {
+    "name": "Sam Sheepdog",
+    "aliases": []
+   },
+   {
+    "name": "Pete Puma",
+    "aliases": []
+   },
+   {
+    "name": "Beaky Buzzard",
+    "aliases": []
+   },
+   {
+    "name": "Witch Hazel",
+    "aliases": []
+   },
+   {
+    "name": "Claude Cat",
+    "aliases": []
+   },
+   {
+    "name": "Hubie and Bertie",
+    "aliases": []
+   },
+   {
+    "name": "Penelope Pussycat",
+    "aliases": []
+   },
+   {
+    "name": "Miss Prissy",
+    "aliases": []
+   },
+   {
+    "name": "Gabby Goat",
+    "aliases": []
+   },
+   {
+    "name": "Bosko",
+    "aliases": []
+   },
+   {
+    "name": "Slowpoke Rodriguez",
+    "aliases": []
+   },
+   {
+    "name": "Hector the Bulldog",
+    "aliases": [
+     "hector"
+    ]
+   },
+   {
+    "name": "Marc Antony and Pussyfoot",
+    "aliases": [
+     "marc antony"
+    ]
+   },
+   {
+    "name": "Charlie Dog",
+    "aliases": []
+   },
+   {
+    "name": "Rocky and Mugsy",
+    "aliases": [
+     "rocky",
+     "mugsy"
+    ]
+   },
+   {
+    "name": "Nasty Canasta",
+    "aliases": []
+   },
+   {
+    "name": "The Three Bears",
+    "aliases": []
+   },
+   {
+    "name": "Count Bloodcount",
+    "aliases": []
+   },
+   {
+    "name": "Gremlin",
+    "aliases": []
+   },
+   {
+    "name": "K-9",
+    "aliases": []
+   },
+   {
+    "name": "Babbit and Catstello",
+    "aliases": []
+   },
+   {
+    "name": "Goofy Gophers",
+    "aliases": []
+   },
+   {
+    "name": "Bunny and Claude",
+    "aliases": []
+   },
+   {
+    "name": "Cool Cat",
+    "aliases": []
+   },
+   {
+    "name": "Merlin the Magic Mouse",
+    "aliases": []
+   },
+   {
+    "name": "Spike and Chester",
+    "aliases": []
+   },
+   {
+    "name": "Egghead",
+    "aliases": []
+   },
+   {
+    "name": "Instant Martians",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "id": "nhl",
+  "q": "Name an NHL team",
+  "rule": null,
+  "strip": [],
+  "people": false,
+  "traps": {
+   "hartford whalers": "The Whalers moved to Carolina in 1997.",
+   "quebec nordiques": "The Nordiques moved to Colorado in 1995.",
+   "atlanta thrashers": "The Thrashers moved to Winnipeg in 2011.",
+   "arizona coyotes": "The Coyotes stopped playing in 2024."
+  },
+  "items": [
+   {
+    "name": "Boston Bruins",
+    "aliases": [
+     "bruins"
+    ]
+   },
+   {
+    "name": "Chicago Blackhawks",
+    "aliases": [
+     "blackhawks"
+    ]
+   },
+   {
+    "name": "Detroit Red Wings",
+    "aliases": [
+     "red wings"
+    ]
+   },
+   {
+    "name": "New York Rangers",
+    "aliases": [
+     "ny rangers",
+     "rangers"
+    ]
+   },
+   {
+    "name": "Montreal Canadiens",
+    "aliases": [
+     "canadiens",
+     "habs"
+    ]
+   },
+   {
+    "name": "Toronto Maple Leafs",
+    "aliases": [
+     "maple leafs",
+     "leafs"
+    ]
+   },
+   {
+    "name": "Pittsburgh Penguins",
+    "aliases": [
+     "penguins",
+     "pens"
+    ]
+   },
+   {
+    "name": "Philadelphia Flyers",
+    "aliases": [
+     "flyers"
+    ]
+   },
+   {
+    "name": "Edmonton Oilers",
+    "aliases": [
+     "oilers"
+    ]
+   },
+   {
+    "name": "Tampa Bay Lightning",
+    "aliases": [
+     "lightning"
+    ]
+   },
+   {
+    "name": "Colorado Avalanche",
+    "aliases": [
+     "avalanche",
+     "avs"
+    ]
+   },
+   {
+    "name": "Vegas Golden Knights",
+    "aliases": [
+     "golden knights"
+    ]
+   },
+   {
+    "name": "Washington Capitals",
+    "aliases": [
+     "capitals",
+     "caps"
+    ]
+   },
+   {
+    "name": "Los Angeles Kings",
+    "aliases": [
+     "la kings"
+    ]
+   },
+   {
+    "name": "St. Louis Blues",
+    "aliases": [
+     "st louis blues"
+    ]
+   },
+   {
+    "name": "New Jersey Devils",
+    "aliases": [
+     "devils"
+    ]
+   },
+   {
+    "name": "New York Islanders",
+    "aliases": [
+     "islanders"
+    ]
+   },
+   {
+    "name": "Florida Panthers",
+    "aliases": []
+   },
+   {
+    "name": "Dallas Stars",
+    "aliases": []
+   },
+   {
+    "name": "Minnesota Wild",
+    "aliases": []
+   },
+   {
+    "name": "Nashville Predators",
+    "aliases": [
+     "predators",
+     "preds"
+    ]
+   },
+   {
+    "name": "Carolina Hurricanes",
+    "aliases": [
+     "hurricanes",
+     "canes"
+    ]
+   },
+   {
+    "name": "Calgary Flames",
+    "aliases": [
+     "flames"
+    ]
+   },
+   {
+    "name": "Vancouver Canucks",
+    "aliases": [
+     "canucks"
+    ]
+   },
+   {
+    "name": "Winnipeg Jets",
+    "aliases": []
+   },
+   {
+    "name": "Ottawa Senators",
+    "aliases": [
+     "senators",
+     "sens"
+    ]
+   },
+   {
+    "name": "Buffalo Sabres",
+    "aliases": [
+     "sabres"
+    ]
+   },
+   {
+    "name": "Columbus Blue Jackets",
+    "aliases": [
+     "blue jackets"
+    ]
+   },
+   {
+    "name": "Anaheim Ducks",
+    "aliases": [
+     "ducks",
+     "mighty ducks"
+    ]
+   },
+   {
+    "name": "San Jose Sharks",
+    "aliases": [
+     "sharks"
+    ]
+   },
+   {
+    "name": "Seattle Kraken",
+    "aliases": [
+     "kraken"
+    ]
+   },
+   {
+    "name": "Utah Mammoth",
+    "aliases": [
+     "utah hockey club"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nbaplayers",
+  "q": "Name an NBA player",
+  "rule": "Past or present",
+  "strip": [],
+  "people": true,
+  "traps": {
+   "tom brady": "Brady played football.",
+   "babe ruth": "Ruth played baseball.",
+   "caitlin clark": "Caitlin Clark plays in the WNBA."
+  },
+  "items": [
+   {
+    "name": "Michael Jordan",
+    "aliases": []
+   },
+   {
+    "name": "LeBron James",
+    "aliases": []
+   },
+   {
+    "name": "Kobe Bryant",
+    "aliases": []
+   },
+   {
+    "name": "Stephen Curry",
+    "aliases": [
+     "steph curry"
+    ]
+   },
+   {
+    "name": "Shaquille O'Neal",
+    "aliases": [
+     "shaq",
+     "shaquille oneal"
+    ]
+   },
+   {
+    "name": "Magic Johnson",
+    "aliases": []
+   },
+   {
+    "name": "Larry Bird",
+    "aliases": []
+   },
+   {
+    "name": "Kareem Abdul-Jabbar",
+    "aliases": [
+     "kareem",
+     "kareem abdul jabbar"
+    ]
+   },
+   {
+    "name": "Kevin Durant",
+    "aliases": []
+   },
+   {
+    "name": "Tim Duncan",
+    "aliases": []
+   },
+   {
+    "name": "Wilt Chamberlain",
+    "aliases": []
+   },
+   {
+    "name": "Bill Russell",
+    "aliases": []
+   },
+   {
+    "name": "Dennis Rodman",
+    "aliases": []
+   },
+   {
+    "name": "Scottie Pippen",
+    "aliases": []
+   },
+   {
+    "name": "Allen Iverson",
+    "aliases": []
+   },
+   {
+    "name": "Dirk Nowitzki",
+    "aliases": []
+   },
+   {
+    "name": "Giannis Antetokounmpo",
+    "aliases": [
+     "giannis"
+    ]
+   },
+   {
+    "name": "Dwyane Wade",
+    "aliases": []
+   },
+   {
+    "name": "Charles Barkley",
+    "aliases": []
+   },
+   {
+    "name": "Hakeem Olajuwon",
+    "aliases": []
+   },
+   {
+    "name": "Patrick Ewing",
+    "aliases": []
+   },
+   {
+    "name": "Karl Malone",
+    "aliases": []
+   },
+   {
+    "name": "John Stockton",
+    "aliases": []
+   },
+   {
+    "name": "Kevin Garnett",
+    "aliases": []
+   },
+   {
+    "name": "Nikola Jokić",
+    "aliases": [
+     "nikola jokic",
+     "jokic"
+    ]
+   },
+   {
+    "name": "Luka Dončić",
+    "aliases": [
+     "luka doncic",
+     "luka",
+     "doncic"
+    ]
+   },
+   {
+    "name": "Victor Wembanyama",
+    "aliases": [
+     "wemby",
+     "wembanyama"
+    ]
+   },
+   {
+    "name": "James Harden",
+    "aliases": []
+   },
+   {
+    "name": "Russell Westbrook",
+    "aliases": []
+   },
+   {
+    "name": "Chris Paul",
+    "aliases": []
+   },
+   {
+    "name": "Paul Pierce",
+    "aliases": []
+   },
+   {
+    "name": "Yao Ming",
+    "aliases": []
+   },
+   {
+    "name": "Julius Erving",
+    "aliases": [
+     "dr j"
+    ]
+   },
+   {
+    "name": "Jerry West",
+    "aliases": []
+   },
+   {
+    "name": "Oscar Robertson",
+    "aliases": []
+   },
+   {
+    "name": "Isiah Thomas",
+    "aliases": []
+   },
+   {
+    "name": "Carmelo Anthony",
+    "aliases": [
+     "melo"
+    ]
+   },
+   {
+    "name": "Vince Carter",
+    "aliases": []
+   },
+   {
+    "name": "Ray Allen",
+    "aliases": []
+   },
+   {
+    "name": "Reggie Miller",
+    "aliases": []
+   },
+   {
+    "name": "Kawhi Leonard",
+    "aliases": []
+   },
+   {
+    "name": "Anthony Davis",
+    "aliases": []
+   },
+   {
+    "name": "Jayson Tatum",
+    "aliases": []
+   },
+   {
+    "name": "Ja Morant",
+    "aliases": []
+   },
+   {
+    "name": "Zion Williamson",
+    "aliases": []
+   },
+   {
+    "name": "Klay Thompson",
+    "aliases": []
+   },
+   {
+    "name": "Draymond Green",
+    "aliases": []
+   },
+   {
+    "name": "Kyrie Irving",
+    "aliases": []
+   },
+   {
+    "name": "Damian Lillard",
+    "aliases": []
+   },
+   {
+    "name": "Joel Embiid",
+    "aliases": []
+   },
+   {
+    "name": "Dwight Howard",
+    "aliases": []
+   },
+   {
+    "name": "Steve Nash",
+    "aliases": []
+   },
+   {
+    "name": "Jason Kidd",
+    "aliases": []
+   },
+   {
+    "name": "Gary Payton",
+    "aliases": []
+   },
+   {
+    "name": "Pete Maravich",
+    "aliases": [
+     "pistol pete"
+    ]
+   },
+   {
+    "name": "Elgin Baylor",
+    "aliases": []
+   },
+   {
+    "name": "Moses Malone",
+    "aliases": []
+   },
+   {
+    "name": "Kevin McHale",
+    "aliases": []
+   },
+   {
+    "name": "Bob Cousy",
+    "aliases": []
+   },
+   {
+    "name": "George Mikan",
+    "aliases": []
+   },
+   {
+    "name": "Shai Gilgeous-Alexander",
+    "aliases": [
+     "sga",
+     "shai gilgeous alexander"
+    ]
+   },
+   {
+    "name": "Anthony Edwards",
+    "aliases": []
+   },
+   {
+    "name": "Jimmy Butler",
+    "aliases": []
+   },
+   {
+    "name": "Devin Booker",
+    "aliases": []
+   },
+   {
+    "name": "Tony Parker",
+    "aliases": []
+   },
+   {
+    "name": "Manu Ginóbili",
+    "aliases": [
+     "manu ginobili"
+    ]
+   },
+   {
+    "name": "Pau Gasol",
+    "aliases": []
+   },
+   {
+    "name": "Jeremy Lin",
+    "aliases": []
+   },
+   {
+    "name": "Spud Webb",
+    "aliases": []
+   },
+   {
+    "name": "Muggsy Bogues",
+    "aliases": []
+   },
+   {
+    "name": "Manute Bol",
+    "aliases": []
+   },
+   {
+    "name": "Larry Johnson",
+    "aliases": []
+   },
+   {
+    "name": "Grant Hill",
+    "aliases": []
+   },
+   {
+    "name": "Penny Hardaway",
+    "aliases": []
+   },
+   {
+    "name": "Tracy McGrady",
+    "aliases": []
+   },
+   {
+    "name": "Chris Webber",
+    "aliases": []
+   },
+   {
+    "name": "Ben Wallace",
+    "aliases": []
+   },
+   {
+    "name": "Rasheed Wallace",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "id": "qbs",
+  "q": "Name an NFL quarterback",
+  "rule": "Past or present",
+  "strip": [],
+  "people": true,
+  "traps": {
+   "jerry rice": "Rice was a receiver.",
+   "emmitt smith": "Smith was a running back.",
+   "travis kelce": "Kelce is a tight end.",
+   "michael jordan": "Jordan played basketball."
+  },
+  "items": [
+   {
+    "name": "Tom Brady",
+    "aliases": []
+   },
+   {
+    "name": "Peyton Manning",
+    "aliases": []
+   },
+   {
+    "name": "Patrick Mahomes",
+    "aliases": []
+   },
+   {
+    "name": "Joe Montana",
+    "aliases": []
+   },
+   {
+    "name": "Aaron Rodgers",
+    "aliases": []
+   },
+   {
+    "name": "Brett Favre",
+    "aliases": []
+   },
+   {
+    "name": "Dan Marino",
+    "aliases": []
+   },
+   {
+    "name": "John Elway",
+    "aliases": []
+   },
+   {
+    "name": "Drew Brees",
+    "aliases": []
+   },
+   {
+    "name": "Eli Manning",
+    "aliases": []
+   },
+   {
+    "name": "Joe Namath",
+    "aliases": []
+   },
+   {
+    "name": "Troy Aikman",
+    "aliases": []
+   },
+   {
+    "name": "Terry Bradshaw",
+    "aliases": []
+   },
+   {
+    "name": "Johnny Unitas",
+    "aliases": []
+   },
+   {
+    "name": "Josh Allen",
+    "aliases": []
+   },
+   {
+    "name": "Lamar Jackson",
+    "aliases": []
+   },
+   {
+    "name": "Joe Burrow",
+    "aliases": []
+   },
+   {
+    "name": "Jalen Hurts",
+    "aliases": []
+   },
+   {
+    "name": "Russell Wilson",
+    "aliases": []
+   },
+   {
+    "name": "Ben Roethlisberger",
+    "aliases": [
+     "big ben"
+    ]
+   },
+   {
+    "name": "Steve Young",
+    "aliases": []
+   },
+   {
+    "name": "Roger Staubach",
+    "aliases": []
+   },
+   {
+    "name": "Jim Kelly",
+    "aliases": []
+   },
+   {
+    "name": "Warren Moon",
+    "aliases": []
+   },
+   {
+    "name": "Fran Tarkenton",
+    "aliases": []
+   },
+   {
+    "name": "Bart Starr",
+    "aliases": []
+   },
+   {
+    "name": "Michael Vick",
+    "aliases": []
+   },
+   {
+    "name": "Cam Newton",
+    "aliases": []
+   },
+   {
+    "name": "Philip Rivers",
+    "aliases": []
+   },
+   {
+    "name": "Matthew Stafford",
+    "aliases": []
+   },
+   {
+    "name": "Kurt Warner",
+    "aliases": []
+   },
+   {
+    "name": "Brock Purdy",
+    "aliases": []
+   },
+   {
+    "name": "C. J. Stroud",
+    "aliases": [
+     "cj stroud"
+    ]
+   },
+   {
+    "name": "Justin Herbert",
+    "aliases": []
+   },
+   {
+    "name": "Dak Prescott",
+    "aliases": []
+   },
+   {
+    "name": "Tony Romo",
+    "aliases": []
+   },
+   {
+    "name": "Kirk Cousins",
+    "aliases": []
+   },
+   {
+    "name": "Jared Goff",
+    "aliases": []
+   },
+   {
+    "name": "Baker Mayfield",
+    "aliases": []
+   },
+   {
+    "name": "Tua Tagovailoa",
+    "aliases": [
+     "tua"
+    ]
+   },
+   {
+    "name": "Kyler Murray",
+    "aliases": []
+   },
+   {
+    "name": "Caleb Williams",
+    "aliases": []
+   },
+   {
+    "name": "Jayden Daniels",
+    "aliases": []
+   },
+   {
+    "name": "Colin Kaepernick",
+    "aliases": []
+   },
+   {
+    "name": "Tim Tebow",
+    "aliases": []
+   },
+   {
+    "name": "Doug Flutie",
+    "aliases": []
+   },
+   {
+    "name": "Randall Cunningham",
+    "aliases": []
+   },
+   {
+    "name": "Steve McNair",
+    "aliases": []
+   },
+   {
+    "name": "Donovan McNabb",
+    "aliases": []
+   },
+   {
+    "name": "Joe Flacco",
+    "aliases": []
+   },
+   {
+    "name": "Andrew Luck",
+    "aliases": []
+   },
+   {
+    "name": "Matt Ryan",
+    "aliases": []
+   },
+   {
+    "name": "Ken Stabler",
+    "aliases": []
+   },
+   {
+    "name": "Bob Griese",
+    "aliases": []
+   },
+   {
+    "name": "Sid Luckman",
+    "aliases": []
+   },
+   {
+    "name": "Sammy Baugh",
+    "aliases": []
+   },
+   {
+    "name": "Otto Graham",
+    "aliases": []
+   },
+   {
+    "name": "Y. A. Tittle",
+    "aliases": [
+     "ya tittle"
+    ]
+   },
+   {
+    "name": "Len Dawson",
+    "aliases": []
+   },
+   {
+    "name": "Jim Plunkett",
+    "aliases": []
+   },
+   {
+    "name": "Ken Anderson",
+    "aliases": []
+   },
+   {
+    "name": "Boomer Esiason",
+    "aliases": []
+   },
+   {
+    "name": "Phil Simms",
+    "aliases": []
+   },
+   {
+    "name": "Mark Rypien",
+    "aliases": []
+   },
+   {
+    "name": "Trent Dilfer",
+    "aliases": []
+   },
+   {
+    "name": "Jim McMahon",
+    "aliases": []
+   },
+   {
+    "name": "Vinny Testaverde",
+    "aliases": []
+   },
+   {
+    "name": "Drew Bledsoe",
+    "aliases": []
+   },
+   {
+    "name": "Kerry Collins",
+    "aliases": []
+   },
+   {
+    "name": "Daunte Culpepper",
+    "aliases": []
+   },
+   {
+    "name": "Carson Palmer",
+    "aliases": []
+   },
+   {
+    "name": "Matt Hasselbeck",
+    "aliases": []
+   },
+   {
+    "name": "Jay Cutler",
+    "aliases": []
+   },
+   {
+    "name": "Alex Smith",
+    "aliases": []
+   },
+   {
+    "name": "Bo Nix",
+    "aliases": []
+   },
+   {
+    "name": "Drake Maye",
+    "aliases": []
+   },
+   {
+    "name": "Sam Darnold",
+    "aliases": []
+   },
+   {
+    "name": "Trevor Lawrence",
+    "aliases": []
+   },
+   {
+    "name": "Deshaun Watson",
+    "aliases": []
+   },
+   {
+    "name": "Mac Jones",
+    "aliases": []
+   },
+   {
+    "name": "Justin Fields",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "id": "civilwar",
+  "q": "Name a Civil War battle",
+  "rule": "The American Civil War, 1861–65",
+  "strip": [
+   "the battle of",
+   "battle of",
+   "battle",
+   "siege of",
+   "first",
+   "second"
+  ],
+  "people": false,
+  "traps": {
+   "bunker hill": "That’s the Revolutionary War.",
+   "yorktown": "That’s the Revolutionary War (the Civil War siege is rarely meant).",
+   "lexington": "That’s the Revolutionary War.",
+   "saratoga": "That’s the Revolutionary War.",
+   "pearl harbor": "That’s World War II.",
+   "normandy": "That’s World War II.",
+   "alamo": "That’s the Texas Revolution, 1836.",
+   "little bighorn": "That’s 1876, after the war.",
+   "new orleans 1815": "That’s the War of 1812."
+  },
+  "items": [
+   {
+    "name": "Gettysburg",
+    "aliases": []
+   },
+   {
+    "name": "Antietam",
+    "aliases": [
+     "sharpsburg"
+    ]
+   },
+   {
+    "name": "Bull Run",
+    "aliases": [
+     "manassas"
+    ]
+   },
+   {
+    "name": "Fort Sumter",
+    "aliases": []
+   },
+   {
+    "name": "Shiloh",
+    "aliases": []
+   },
+   {
+    "name": "Vicksburg",
+    "aliases": []
+   },
+   {
+    "name": "Fredericksburg",
+    "aliases": []
+   },
+   {
+    "name": "Chancellorsville",
+    "aliases": []
+   },
+   {
+    "name": "Chickamauga",
+    "aliases": []
+   },
+   {
+    "name": "Appomattox",
+    "aliases": [
+     "appomattox court house"
+    ]
+   },
+   {
+    "name": "Atlanta",
+    "aliases": []
+   },
+   {
+    "name": "Petersburg",
+    "aliases": []
+   },
+   {
+    "name": "Cold Harbor",
+    "aliases": []
+   },
+   {
+    "name": "The Wilderness",
+    "aliases": [
+     "wilderness"
+    ]
+   },
+   {
+    "name": "Spotsylvania",
+    "aliases": [
+     "spotsylvania court house"
+    ]
+   },
+   {
+    "name": "Franklin",
+    "aliases": []
+   },
+   {
+    "name": "Nashville",
+    "aliases": []
+   },
+   {
+    "name": "Stones River",
+    "aliases": [
+     "murfreesboro"
+    ]
+   },
+   {
+    "name": "Mobile Bay",
+    "aliases": []
+   },
+   {
+    "name": "Fort Donelson",
+    "aliases": []
+   },
+   {
+    "name": "Fort Wagner",
+    "aliases": []
+   },
+   {
+    "name": "Pea Ridge",
+    "aliases": []
+   },
+   {
+    "name": "Wilson's Creek",
+    "aliases": [
+     "wilsons creek"
+    ]
+   },
+   {
+    "name": "Hampton Roads",
+    "aliases": [
+     "monitor and merrimack",
+     "monitor and the merrimack"
+    ]
+   },
+   {
+    "name": "New Orleans",
+    "aliases": []
+   },
+   {
+    "name": "Chattanooga",
+    "aliases": [
+     "lookout mountain",
+     "missionary ridge"
+    ]
+   },
+   {
+    "name": "Port Hudson",
+    "aliases": []
+   },
+   {
+    "name": "Seven Pines",
+    "aliases": [
+     "fair oaks"
+    ]
+   },
+   {
+    "name": "Malvern Hill",
+    "aliases": []
+   },
+   {
+    "name": "Glorieta Pass",
+    "aliases": []
+   },
+   {
+    "name": "Brandy Station",
+    "aliases": []
+   },
+   {
+    "name": "Cedar Creek",
+    "aliases": []
+   },
+   {
+    "name": "Kennesaw Mountain",
+    "aliases": []
+   },
+   {
+    "name": "Fort Pillow",
+    "aliases": []
+   },
+   {
+    "name": "Perryville",
+    "aliases": []
+   },
+   {
+    "name": "Fort Henry",
+    "aliases": []
+   },
+   {
+    "name": "Seven Days",
+    "aliases": []
+   },
+   {
+    "name": "Gaines' Mill",
+    "aliases": [
+     "gaines mill"
+    ]
+   },
+   {
+    "name": "Mansfield",
+    "aliases": []
+   },
+   {
+    "name": "Olustee",
+    "aliases": []
+   },
+   {
+    "name": "Monocacy",
+    "aliases": []
+   },
+   {
+    "name": "Crater",
+    "aliases": []
+   },
+   {
+    "name": "Five Forks",
+    "aliases": []
+   },
+   {
+    "name": "Sailor's Creek",
+    "aliases": [
+     "sailors creek"
+    ]
+   },
+   {
+    "name": "Bentonville",
+    "aliases": []
+   },
+   {
+    "name": "Fort Fisher",
+    "aliases": []
+   },
+   {
+    "name": "Honey Springs",
+    "aliases": []
+   },
+   {
+    "name": "Valverde",
+    "aliases": []
+   },
+   {
+    "name": "Cedar Mountain",
+    "aliases": []
+   },
+   {
+    "name": "South Mountain",
+    "aliases": []
+   },
+   {
+    "name": "Harpers Ferry",
+    "aliases": []
+   },
+   {
+    "name": "Ball's Bluff",
+    "aliases": [
+     "balls bluff"
+    ]
+   },
+   {
+    "name": "Big Bethel",
+    "aliases": []
+   },
+   {
+    "name": "Mill Springs",
+    "aliases": []
+   },
+   {
+    "name": "Corinth",
+    "aliases": []
+   },
+   {
+    "name": "Iuka",
+    "aliases": []
+   },
+   {
+    "name": "Champion Hill",
+    "aliases": []
+   },
+   {
+    "name": "Big Black River",
+    "aliases": []
+   },
+   {
+    "name": "Ringgold Gap",
+    "aliases": []
+   },
+   {
+    "name": "Resaca",
+    "aliases": []
+   },
+   {
+    "name": "Peachtree Creek",
+    "aliases": []
+   },
+   {
+    "name": "Jonesboro",
+    "aliases": []
+   },
+   {
+    "name": "Allatoona",
+    "aliases": []
+   },
+   {
+    "name": "Spring Hill",
+    "aliases": []
+   },
+   {
+    "name": "Westport",
+    "aliases": []
+   },
+   {
+    "name": "Mine Run",
+    "aliases": []
+   },
+   {
+    "name": "Kernstown",
+    "aliases": []
+   },
+   {
+    "name": "Front Royal",
+    "aliases": []
+   },
+   {
+    "name": "Cross Keys",
+    "aliases": []
+   },
+   {
+    "name": "Port Republic",
+    "aliases": []
+   },
+   {
+    "name": "Winchester",
+    "aliases": []
+   },
+   {
+    "name": "Fisher's Hill",
+    "aliases": [
+     "fishers hill"
+    ]
+   },
+   {
+    "name": "Trevilian Station",
+    "aliases": []
+   },
+   {
+    "name": "Yellow Tavern",
+    "aliases": []
+   },
+   {
+    "name": "North Anna",
+    "aliases": []
+   },
+   {
+    "name": "Drewry's Bluff",
+    "aliases": [
+     "drewrys bluff"
+    ]
+   },
+   {
+    "name": "Fort Stevens",
+    "aliases": []
+   },
+   {
+    "name": "Picacho Pass",
+    "aliases": []
+   },
+   {
+    "name": "Palmito Ranch",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "id": "astronauts",
+  "q": "Name an American astronaut",
+  "rule": "Past or present",
+  "strip": [],
+  "people": true,
+  "traps": {
+   "yuri gagarin": "Gagarin was Soviet.",
+   "valentina tereshkova": "Tereshkova was Soviet.",
+   "tim peake": "Tim Peake is British.",
+   "chris hadfield": "Chris Hadfield is Canadian.",
+   "buzz lightyear": "Not quite a real astronaut.",
+   "elon musk": "Musk hasn’t flown in space.",
+   "jeff bezos": "Bezos flew a suborbital hop as a passenger, not as an astronaut."
+  },
+  "items": [
+   {
+    "name": "Neil Armstrong",
+    "aliases": []
+   },
+   {
+    "name": "Buzz Aldrin",
+    "aliases": []
+   },
+   {
+    "name": "Sally Ride",
+    "aliases": []
+   },
+   {
+    "name": "John Glenn",
+    "aliases": []
+   },
+   {
+    "name": "Alan Shepard",
+    "aliases": []
+   },
+   {
+    "name": "Jim Lovell",
+    "aliases": []
+   },
+   {
+    "name": "Michael Collins",
+    "aliases": []
+   },
+   {
+    "name": "Christa McAuliffe",
+    "aliases": []
+   },
+   {
+    "name": "Gus Grissom",
+    "aliases": []
+   },
+   {
+    "name": "Scott Kelly",
+    "aliases": []
+   },
+   {
+    "name": "Mark Kelly",
+    "aliases": []
+   },
+   {
+    "name": "Mae Jemison",
+    "aliases": []
+   },
+   {
+    "name": "Eileen Collins",
+    "aliases": []
+   },
+   {
+    "name": "Peggy Whitson",
+    "aliases": []
+   },
+   {
+    "name": "Ed White",
+    "aliases": []
+   },
+   {
+    "name": "Gene Cernan",
+    "aliases": []
+   },
+   {
+    "name": "Suni Williams",
+    "aliases": [
+     "sunita williams"
+    ]
+   },
+   {
+    "name": "Butch Wilmore",
+    "aliases": []
+   },
+   {
+    "name": "Pete Conrad",
+    "aliases": []
+   },
+   {
+    "name": "Alan Bean",
+    "aliases": []
+   },
+   {
+    "name": "John Young",
+    "aliases": []
+   },
+   {
+    "name": "Edgar Mitchell",
+    "aliases": []
+   },
+   {
+    "name": "Harrison Schmitt",
+    "aliases": []
+   },
+   {
+    "name": "Wally Schirra",
+    "aliases": []
+   },
+   {
+    "name": "Gordon Cooper",
+    "aliases": []
+   },
+   {
+    "name": "Deke Slayton",
+    "aliases": []
+   },
+   {
+    "name": "Scott Carpenter",
+    "aliases": []
+   },
+   {
+    "name": "Jack Swigert",
+    "aliases": []
+   },
+   {
+    "name": "Fred Haise",
+    "aliases": []
+   },
+   {
+    "name": "Guion Bluford",
+    "aliases": []
+   },
+   {
+    "name": "Judith Resnik",
+    "aliases": []
+   },
+   {
+    "name": "Ellison Onizuka",
+    "aliases": []
+   },
+   {
+    "name": "Ronald McNair",
+    "aliases": []
+   },
+   {
+    "name": "Dick Scobee",
+    "aliases": []
+   },
+   {
+    "name": "Kalpana Chawla",
+    "aliases": []
+   },
+   {
+    "name": "Christina Koch",
+    "aliases": []
+   },
+   {
+    "name": "Jessica Meir",
+    "aliases": []
+   },
+   {
+    "name": "Bob Behnken",
+    "aliases": []
+   },
+   {
+    "name": "Doug Hurley",
+    "aliases": []
+   },
+   {
+    "name": "Jared Isaacman",
+    "aliases": []
+   },
+   {
+    "name": "Story Musgrave",
+    "aliases": []
+   },
+   {
+    "name": "Shannon Lucid",
+    "aliases": []
+   },
+   {
+    "name": "Jerry Ross",
+    "aliases": []
+   },
+   {
+    "name": "Rusty Schweickart",
+    "aliases": []
+   },
+   {
+    "name": "Charles Duke",
+    "aliases": []
+   },
+   {
+    "name": "David Scott",
+    "aliases": []
+   },
+   {
+    "name": "James Irwin",
+    "aliases": []
+   },
+   {
+    "name": "Stuart Roosa",
+    "aliases": []
+   },
+   {
+    "name": "Al Worden",
+    "aliases": []
+   },
+   {
+    "name": "Ron Evans",
+    "aliases": []
+   },
+   {
+    "name": "Tom Stafford",
+    "aliases": []
+   },
+   {
+    "name": "Frank Borman",
+    "aliases": []
+   },
+   {
+    "name": "Bill Anders",
+    "aliases": []
+   },
+   {
+    "name": "Jim McDivitt",
+    "aliases": []
+   },
+   {
+    "name": "Rick Husband",
+    "aliases": []
+   },
+   {
+    "name": "Laurel Clark",
+    "aliases": []
+   },
+   {
+    "name": "William McCool",
+    "aliases": []
+   },
+   {
+    "name": "Michael Anderson",
+    "aliases": []
+   },
+   {
+    "name": "David Brown",
+    "aliases": []
+   },
+   {
+    "name": "Mike Massimino",
+    "aliases": []
+   },
+   {
+    "name": "Leland Melvin",
+    "aliases": []
+   },
+   {
+    "name": "Jose Hernandez",
+    "aliases": []
+   },
+   {
+    "name": "Ellen Ochoa",
+    "aliases": []
+   },
+   {
+    "name": "Stephanie Wilson",
+    "aliases": []
+   },
+   {
+    "name": "Nicole Mann",
+    "aliases": []
+   },
+   {
+    "name": "Reid Wiseman",
+    "aliases": []
+   },
+   {
+    "name": "Victor Glover",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "id": "justices",
+  "q": "Name a US Supreme Court justice",
+  "rule": "Past or present",
+  "strip": [],
+  "people": true,
+  "traps": {
+   "merrick garland": "Garland was nominated but never confirmed.",
+   "robert bork": "Bork was nominated but rejected.",
+   "harriet miers": "Miers was nominated but withdrew.",
+   "judge judy": "Judge Judy isn’t on the Supreme Court."
+  },
+  "items": [
+   {
+    "name": "Ruth Bader Ginsburg",
+    "aliases": [
+     "rbg"
+    ]
+   },
+   {
+    "name": "Clarence Thomas",
+    "aliases": []
+   },
+   {
+    "name": "John Roberts",
+    "aliases": []
+   },
+   {
+    "name": "Sonia Sotomayor",
+    "aliases": []
+   },
+   {
+    "name": "Antonin Scalia",
+    "aliases": []
+   },
+   {
+    "name": "Amy Coney Barrett",
+    "aliases": []
+   },
+   {
+    "name": "Brett Kavanaugh",
+    "aliases": []
+   },
+   {
+    "name": "Thurgood Marshall",
+    "aliases": []
+   },
+   {
+    "name": "Sandra Day O'Connor",
+    "aliases": [
+     "sandra day oconnor"
+    ]
+   },
+   {
+    "name": "Ketanji Brown Jackson",
+    "aliases": []
+   },
+   {
+    "name": "Elena Kagan",
+    "aliases": []
+   },
+   {
+    "name": "Samuel Alito",
+    "aliases": []
+   },
+   {
+    "name": "Neil Gorsuch",
+    "aliases": []
+   },
+   {
+    "name": "Anthony Kennedy",
+    "aliases": []
+   },
+   {
+    "name": "Stephen Breyer",
+    "aliases": []
+   },
+   {
+    "name": "John Marshall",
+    "aliases": []
+   },
+   {
+    "name": "Earl Warren",
+    "aliases": []
+   },
+   {
+    "name": "Oliver Wendell Holmes Jr.",
+    "aliases": [
+     "oliver wendell holmes",
+     "oliver wendell holmes jr"
+    ]
+   },
+   {
+    "name": "John Paul Stevens",
+    "aliases": []
+   },
+   {
+    "name": "David Souter",
+    "aliases": []
+   },
+   {
+    "name": "William Rehnquist",
+    "aliases": []
+   },
+   {
+    "name": "Warren Burger",
+    "aliases": []
+   },
+   {
+    "name": "Harry Blackmun",
+    "aliases": []
+   },
+   {
+    "name": "Louis Brandeis",
+    "aliases": []
+   },
+   {
+    "name": "John Jay",
+    "aliases": []
+   },
+   {
+    "name": "Roger Taney",
+    "aliases": []
+   },
+   {
+    "name": "William Howard Taft",
+    "aliases": []
+   },
+   {
+    "name": "Byron White",
+    "aliases": []
+   },
+   {
+    "name": "Lewis Powell",
+    "aliases": []
+   },
+   {
+    "name": "William O. Douglas",
+    "aliases": [
+     "william o douglas",
+     "william douglas"
+    ]
+   },
+   {
+    "name": "Hugo Black",
+    "aliases": []
+   },
+   {
+    "name": "Felix Frankfurter",
+    "aliases": []
+   },
+   {
+    "name": "Benjamin Cardozo",
+    "aliases": []
+   },
+   {
+    "name": "Charles Evans Hughes",
+    "aliases": []
+   },
+   {
+    "name": "William Brennan",
+    "aliases": []
+   },
+   {
+    "name": "Abe Fortas",
+    "aliases": []
+   },
+   {
+    "name": "Salmon P. Chase",
+    "aliases": [
+     "salmon chase"
+    ]
+   },
+   {
+    "name": "Joseph Story",
+    "aliases": []
+   },
+   {
+    "name": "John Marshall Harlan",
+    "aliases": []
+   },
+   {
+    "name": "Potter Stewart",
+    "aliases": []
+   },
+   {
+    "name": "Robert H. Jackson",
+    "aliases": [
+     "robert jackson"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "interstates",
+  "q": "Name an Interstate highway",
+  "rule": "I-95, I-80…",
+  "strip": [],
+  "people": false,
+  "traps": {
+   "route 66": "Route 66 was a US highway, not an Interstate.",
+   "i 50": "There’s no I-50 (US 50 is the Loneliest Road).",
+   "interstate 50": "There’s no I-50 (US 50 is the Loneliest Road).",
+   "i 1": "There’s no I-1 (Highway 1 is a state road).",
+   "m25": "Wrong side of the Atlantic.",
+   "m1": "Wrong side of the Atlantic."
+  },
+  "items": [
+   {
+    "name": "I-95",
+    "aliases": []
+   },
+   {
+    "name": "I-10",
+    "aliases": []
+   },
+   {
+    "name": "I-80",
+    "aliases": []
+   },
+   {
+    "name": "I-90",
+    "aliases": []
+   },
+   {
+    "name": "I-5",
+    "aliases": []
+   },
+   {
+    "name": "I-40",
+    "aliases": []
+   },
+   {
+    "name": "I-75",
+    "aliases": []
+   },
+   {
+    "name": "I-70",
+    "aliases": []
+   },
+   {
+    "name": "I-35",
+    "aliases": []
+   },
+   {
+    "name": "I-15",
+    "aliases": []
+   },
+   {
+    "name": "I-25",
+    "aliases": []
+   },
+   {
+    "name": "I-65",
+    "aliases": []
+   },
+   {
+    "name": "I-85",
+    "aliases": []
+   },
+   {
+    "name": "I-81",
+    "aliases": []
+   },
+   {
+    "name": "I-20",
+    "aliases": []
+   },
+   {
+    "name": "I-94",
+    "aliases": []
+   },
+   {
+    "name": "I-55",
+    "aliases": []
+   },
+   {
+    "name": "I-64",
+    "aliases": []
+   },
+   {
+    "name": "I-76",
+    "aliases": []
+   },
+   {
+    "name": "I-77",
+    "aliases": []
+   },
+   {
+    "name": "I-26",
+    "aliases": []
+   },
+   {
+    "name": "I-84",
+    "aliases": []
+   },
+   {
+    "name": "I-87",
+    "aliases": []
+   },
+   {
+    "name": "I-91",
+    "aliases": []
+   },
+   {
+    "name": "I-93",
+    "aliases": []
+   },
+   {
+    "name": "I-71",
+    "aliases": []
+   },
+   {
+    "name": "I-74",
+    "aliases": []
+   },
+   {
+    "name": "I-69",
+    "aliases": []
+   },
+   {
+    "name": "I-29",
+    "aliases": []
+   },
+   {
+    "name": "I-57",
+    "aliases": []
+   },
+   {
+    "name": "I-59",
+    "aliases": []
+   },
+   {
+    "name": "I-44",
+    "aliases": []
+   },
+   {
+    "name": "I-45",
+    "aliases": []
+   },
+   {
+    "name": "I-24",
+    "aliases": []
+   },
+   {
+    "name": "I-30",
+    "aliases": []
+   },
+   {
+    "name": "I-39",
+    "aliases": []
+   },
+   {
+    "name": "I-35E",
+    "aliases": []
+   },
+   {
+    "name": "I-35W",
+    "aliases": []
+   },
+   {
+    "name": "I-43",
+    "aliases": []
+   },
+   {
+    "name": "I-49",
+    "aliases": []
+   },
+   {
+    "name": "I-66",
+    "aliases": []
+   },
+   {
+    "name": "I-68",
+    "aliases": []
+   },
+   {
+    "name": "I-72",
+    "aliases": []
+   },
+   {
+    "name": "I-73",
+    "aliases": []
+   },
+   {
+    "name": "I-78",
+    "aliases": []
+   },
+   {
+    "name": "I-79",
+    "aliases": []
+   },
+   {
+    "name": "I-82",
+    "aliases": []
+   },
+   {
+    "name": "I-83",
+    "aliases": []
+   },
+   {
+    "name": "I-86",
+    "aliases": []
+   },
+   {
+    "name": "I-88",
+    "aliases": []
+   },
+   {
+    "name": "I-89",
+    "aliases": []
+   },
+   {
+    "name": "I-96",
+    "aliases": []
+   },
+   {
+    "name": "I-97",
+    "aliases": []
+   },
+   {
+    "name": "I-99",
+    "aliases": []
+   },
+   {
+    "name": "I-4",
+    "aliases": []
+   },
+   {
+    "name": "I-8",
+    "aliases": []
+   },
+   {
+    "name": "I-12",
+    "aliases": []
+   },
+   {
+    "name": "I-16",
+    "aliases": []
+   },
+   {
+    "name": "I-17",
+    "aliases": []
+   },
+   {
+    "name": "I-19",
+    "aliases": []
+   },
+   {
+    "name": "I-22",
+    "aliases": []
+   },
+   {
+    "name": "I-27",
+    "aliases": []
+   },
+   {
+    "name": "I-37",
+    "aliases": []
+   },
+   {
+    "name": "I-41",
+    "aliases": []
+   },
+   {
+    "name": "I-2",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "id": "bigcities",
+  "q": "Name a US city with over 500,000 people",
+  "rule": "Within city limits, 2020 census",
+  "strip": [],
+  "people": false,
+  "traps": {
+   "atlanta": "So close: Atlanta had 498,715 in 2020.",
+   "miami": "Miami’s city limits held 442,241 in 2020.",
+   "omaha": "Omaha had 486,051 in 2020.",
+   "new orleans": "New Orleans had 383,997 in 2020.",
+   "minneapolis": "Minneapolis had 429,954 in 2020.",
+   "long beach": "Long Beach had 466,742 in 2020.",
+   "raleigh": "Raleigh had 467,665 in 2020.",
+   "virginia beach": "Virginia Beach had 459,470 in 2020."
+  },
+  "items": [
+   {
+    "name": "New York",
+    "aliases": [
+     "new york city",
+     "nyc"
+    ]
+   },
+   {
+    "name": "Los Angeles",
+    "aliases": [
+     "la"
+    ]
+   },
+   {
+    "name": "Chicago",
+    "aliases": []
+   },
+   {
+    "name": "Houston",
+    "aliases": []
+   },
+   {
+    "name": "Phoenix",
+    "aliases": []
+   },
+   {
+    "name": "Philadelphia",
+    "aliases": [
+     "philly"
+    ]
+   },
+   {
+    "name": "San Antonio",
+    "aliases": []
+   },
+   {
+    "name": "San Diego",
+    "aliases": []
+   },
+   {
+    "name": "Dallas",
+    "aliases": []
+   },
+   {
+    "name": "San Jose",
+    "aliases": []
+   },
+   {
+    "name": "Austin",
+    "aliases": []
+   },
+   {
+    "name": "Jacksonville",
+    "aliases": []
+   },
+   {
+    "name": "Fort Worth",
+    "aliases": [
+     "ft worth"
+    ]
+   },
+   {
+    "name": "Columbus",
+    "aliases": []
+   },
+   {
+    "name": "Indianapolis",
+    "aliases": [
+     "indy"
+    ]
+   },
+   {
+    "name": "Charlotte",
+    "aliases": []
+   },
+   {
+    "name": "San Francisco",
+    "aliases": [
+     "sf",
+     "san fran"
+    ]
+   },
+   {
+    "name": "Seattle",
+    "aliases": []
+   },
+   {
+    "name": "Denver",
+    "aliases": []
+   },
+   {
+    "name": "Washington",
+    "aliases": [
+     "washington dc",
+     "dc",
+     "district of columbia"
+    ]
+   },
+   {
+    "name": "Nashville",
+    "aliases": []
+   },
+   {
+    "name": "Oklahoma City",
+    "aliases": [
+     "okc"
+    ]
+   },
+   {
+    "name": "El Paso",
+    "aliases": []
+   },
+   {
+    "name": "Boston",
+    "aliases": []
+   },
+   {
+    "name": "Portland",
+    "aliases": []
+   },
+   {
+    "name": "Las Vegas",
+    "aliases": [
+     "vegas"
+    ]
+   },
+   {
+    "name": "Detroit",
+    "aliases": []
+   },
+   {
+    "name": "Memphis",
+    "aliases": []
+   },
+   {
+    "name": "Louisville",
+    "aliases": []
+   },
+   {
+    "name": "Baltimore",
+    "aliases": []
+   },
+   {
+    "name": "Milwaukee",
+    "aliases": []
+   },
+   {
+    "name": "Albuquerque",
+    "aliases": []
+   },
+   {
+    "name": "Tucson",
+    "aliases": []
+   },
+   {
+    "name": "Fresno",
+    "aliases": []
+   },
+   {
+    "name": "Sacramento",
+    "aliases": []
+   },
+   {
+    "name": "Kansas City",
+    "aliases": [
+     "kc"
+    ]
+   },
+   {
+    "name": "Mesa",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "id": "chips",
+  "q": "Name a brand of potato chips",
+  "rule": "Crisps, to Brits",
+  "strip": [],
+  "people": false,
+  "traps": {
+   "walkers": "Walkers is British.",
+   "doritos": "Doritos are tortilla chips.",
+   "tostitos": "Tostitos are tortilla chips.",
+   "fritos": "Fritos are corn chips.",
+   "cheetos": "Cheetos are corn puffs.",
+   "funyuns": "Funyuns are onion rings, sort of.",
+   "hula hoops": "Hula Hoops are British.",
+   "monster munch": "Monster Munch is British.",
+   "quavers": "Quavers are British.",
+   "wotsits": "Wotsits are British."
+  },
+  "items": [
+   {
+    "name": "Lay's",
+    "aliases": [
+     "lays"
+    ]
+   },
+   {
+    "name": "Pringles",
+    "aliases": []
+   },
+   {
+    "name": "Ruffles",
+    "aliases": []
+   },
+   {
+    "name": "Kettle Brand",
+    "aliases": [
+     "kettle",
+     "kettle chips"
+    ]
+   },
+   {
+    "name": "Cape Cod",
+    "aliases": [
+     "cape cod chips"
+    ]
+   },
+   {
+    "name": "Utz",
+    "aliases": []
+   },
+   {
+    "name": "Wise",
+    "aliases": []
+   },
+   {
+    "name": "Herr's",
+    "aliases": [
+     "herrs"
+    ]
+   },
+   {
+    "name": "Zapp's",
+    "aliases": [
+     "zapps"
+    ]
+   },
+   {
+    "name": "Old Dutch",
+    "aliases": []
+   },
+   {
+    "name": "Lay's Kettle Cooked",
+    "aliases": [
+     "kettle cooked"
+    ]
+   },
+   {
+    "name": "Wavy Lay's",
+    "aliases": [
+     "wavy lays"
+    ]
+   },
+   {
+    "name": "Golden Flake",
+    "aliases": []
+   },
+   {
+    "name": "Mike-sell's",
+    "aliases": [
+     "mikesells",
+     "mike sells"
+    ]
+   },
+   {
+    "name": "Better Made",
+    "aliases": []
+   },
+   {
+    "name": "Dirty",
+    "aliases": [
+     "dirty chips",
+     "dirty potato chips"
+    ]
+   },
+   {
+    "name": "Boulder Canyon",
+    "aliases": []
+   },
+   {
+    "name": "Deep River",
+    "aliases": []
+   },
+   {
+    "name": "Route 11",
+    "aliases": []
+   },
+   {
+    "name": "Hawaiian",
+    "aliases": [
+     "hawaiian kettle"
+    ]
+   },
+   {
+    "name": "Martin's",
+    "aliases": [
+     "martins"
+    ]
+   },
+   {
+    "name": "Charles Chips",
+    "aliases": []
+   },
+   {
+    "name": "Jays",
+    "aliases": []
+   },
+   {
+    "name": "Grippo's",
+    "aliases": [
+     "grippos"
+    ]
+   },
+   {
+    "name": "Middleswarth",
+    "aliases": []
+   },
+   {
+    "name": "Gibble's",
+    "aliases": [
+     "gibbles"
+    ]
+   },
+   {
+    "name": "Ballreich's",
+    "aliases": [
+     "ballreichs"
+    ]
+   },
+   {
+    "name": "Snyder of Berlin",
+    "aliases": []
+   },
+   {
+    "name": "Uncle Ray's",
+    "aliases": [
+     "uncle rays"
+    ]
+   },
+   {
+    "name": "Kitchen Cooked",
+    "aliases": []
+   },
+   {
+    "name": "Sun Chips",
+    "aliases": [
+     "sunchips"
+    ]
+   },
+   {
+    "name": "Baked Lay's",
+    "aliases": [
+     "baked lays"
+    ]
+   },
+   {
+    "name": "Lay's Stax",
+    "aliases": [
+     "stax"
+    ]
+   },
+   {
+    "name": "Good Health",
+    "aliases": []
+   },
+   {
+    "name": "Terra",
+    "aliases": []
+   },
+   {
+    "name": "Popchips",
+    "aliases": []
+   },
+   {
+    "name": "Miss Vickie's",
+    "aliases": [
+     "miss vickies"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cookies",
+  "q": "Name a store-bought cookie",
+  "rule": "Brands and classics from the cookie aisle",
+  "strip": [],
+  "people": false,
+  "traps": {
+   "digestives": "Digestives are British biscuits.",
+   "mcvities": "McVitie’s is British.",
+   "hobnobs": "Hobnobs are British.",
+   "jaffa cakes": "Jaffa Cakes are British (and arguably cakes).",
+   "custard creams": "Custard creams are British.",
+   "bourbon": "Bourbon biscuits are British.",
+   "biscoff": "Biscoff is Belgian.",
+   "tim tams": "Tim Tams are Australian."
+  },
+  "items": [
+   {
+    "name": "Oreo",
+    "aliases": [
+     "oreos"
+    ]
+   },
+   {
+    "name": "Chips Ahoy!",
+    "aliases": [
+     "chips ahoy"
+    ]
+   },
+   {
+    "name": "Nutter Butter",
+    "aliases": [
+     "nutter butters"
+    ]
+   },
+   {
+    "name": "Fig Newtons",
+    "aliases": [
+     "fig newton",
+     "newtons"
+    ]
+   },
+   {
+    "name": "Nilla Wafers",
+    "aliases": [
+     "nilla",
+     "vanilla wafers"
+    ]
+   },
+   {
+    "name": "Thin Mints",
+    "aliases": [
+     "thin mint"
+    ]
+   },
+   {
+    "name": "Milano",
+    "aliases": [
+     "milanos",
+     "pepperidge farm milano"
+    ]
+   },
+   {
+    "name": "Famous Amos",
+    "aliases": []
+   },
+   {
+    "name": "Keebler Fudge Stripes",
+    "aliases": [
+     "fudge stripes"
+    ]
+   },
+   {
+    "name": "Samoas",
+    "aliases": [
+     "caramel delites"
+    ]
+   },
+   {
+    "name": "Pecan Sandies",
+    "aliases": [
+     "sandies"
+    ]
+   },
+   {
+    "name": "Teddy Grahams",
+    "aliases": []
+   },
+   {
+    "name": "Animal Crackers",
+    "aliases": [
+     "barnums animals"
+    ]
+   },
+   {
+    "name": "Vienna Fingers",
+    "aliases": []
+   },
+   {
+    "name": "E.L. Fudge",
+    "aliases": [
+     "el fudge"
+    ]
+   },
+   {
+    "name": "Lorna Doone",
+    "aliases": [
+     "lorna doones"
+    ]
+   },
+   {
+    "name": "Chips Deluxe",
+    "aliases": []
+   },
+   {
+    "name": "Oatmeal Creme Pies",
+    "aliases": [
+     "oatmeal creme pie",
+     "oatmeal cream pie"
+    ]
+   },
+   {
+    "name": "Tagalongs",
+    "aliases": [
+     "peanut butter patties"
+    ]
+   },
+   {
+    "name": "Do-si-dos",
+    "aliases": [
+     "do si dos",
+     "dosidos"
+    ]
+   },
+   {
+    "name": "Lofthouse",
+    "aliases": []
+   },
+   {
+    "name": "Tate's",
+    "aliases": [
+     "tates",
+     "tates bake shop"
+    ]
+   },
+   {
+    "name": "Chessmen",
+    "aliases": []
+   },
+   {
+    "name": "Archway",
+    "aliases": []
+   },
+   {
+    "name": "Mother's Circus Animals",
+    "aliases": [
+     "circus animals",
+     "circus animal cookies"
+    ]
+   },
+   {
+    "name": "Hydrox",
+    "aliases": []
+   },
+   {
+    "name": "Mallomars",
+    "aliases": []
+   },
+   {
+    "name": "Pinwheels",
+    "aliases": []
+   },
+   {
+    "name": "Soft Batch",
+    "aliases": []
+   },
+   {
+    "name": "Grandma's",
+    "aliases": [
+     "grandmas cookies"
+    ]
+   },
+   {
+    "name": "SnackWell's",
+    "aliases": [
+     "snackwells"
+    ]
+   },
+   {
+    "name": "Iced Oatmeal",
+    "aliases": []
+   },
+   {
+    "name": "Keebler Grasshopper",
+    "aliases": [
+     "grasshoppers"
+    ]
+   },
+   {
+    "name": "Nabisco Social Tea",
+    "aliases": [
+     "social tea"
+    ]
+   },
+   {
+    "name": "Biscos",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "id": "icecream",
+  "q": "Name an American ice cream brand",
+  "rule": null,
+  "strip": [],
+  "people": false,
+  "traps": {
+   "magnum": "Magnum is European (Wall’s).",
+   "walls": "Wall’s is British.",
+   "carte dor": "Carte D’Or is European.",
+   "cornetto": "Cornetto is Italian (Wall’s).",
+   "mr whippy": "Mr Whippy is British."
+  },
+  "items": [
+   {
+    "name": "Ben & Jerry's",
+    "aliases": [
+     "ben and jerrys",
+     "ben jerrys"
+    ]
+   },
+   {
+    "name": "Häagen-Dazs",
+    "aliases": [
+     "haagen dazs",
+     "haagen-dazs"
+    ]
+   },
+   {
+    "name": "Baskin-Robbins",
+    "aliases": [
+     "baskin robbins"
+    ]
+   },
+   {
+    "name": "Breyers",
+    "aliases": []
+   },
+   {
+    "name": "Dairy Queen",
+    "aliases": [
+     "dq"
+    ]
+   },
+   {
+    "name": "Blue Bell",
+    "aliases": []
+   },
+   {
+    "name": "Cold Stone Creamery",
+    "aliases": [
+     "cold stone"
+    ]
+   },
+   {
+    "name": "Dreyer's",
+    "aliases": [
+     "dreyers",
+     "edys",
+     "edy's"
+    ]
+   },
+   {
+    "name": "Tillamook",
+    "aliases": []
+   },
+   {
+    "name": "Turkey Hill",
+    "aliases": []
+   },
+   {
+    "name": "Halo Top",
+    "aliases": []
+   },
+   {
+    "name": "Talenti",
+    "aliases": []
+   },
+   {
+    "name": "Good Humor",
+    "aliases": []
+   },
+   {
+    "name": "Klondike",
+    "aliases": []
+   },
+   {
+    "name": "Drumstick",
+    "aliases": []
+   },
+   {
+    "name": "Friendly's",
+    "aliases": [
+     "friendlys"
+    ]
+   },
+   {
+    "name": "Blue Bunny",
+    "aliases": []
+   },
+   {
+    "name": "Carvel",
+    "aliases": []
+   },
+   {
+    "name": "Jeni's",
+    "aliases": [
+     "jenis"
+    ]
+   },
+   {
+    "name": "Graeter's",
+    "aliases": [
+     "graeters"
+    ]
+   },
+   {
+    "name": "Culver's",
+    "aliases": [
+     "culvers"
+    ]
+   },
+   {
+    "name": "Hood",
+    "aliases": []
+   },
+   {
+    "name": "Mayfield",
+    "aliases": []
+   },
+   {
+    "name": "Bassetts",
+    "aliases": []
+   },
+   {
+    "name": "Salt & Straw",
+    "aliases": [
+     "salt and straw"
+    ]
+   },
+   {
+    "name": "Van Leeuwen",
+    "aliases": []
+   },
+   {
+    "name": "Ample Hills",
+    "aliases": []
+   },
+   {
+    "name": "Brigham's",
+    "aliases": [
+     "brighams"
+    ]
+   },
+   {
+    "name": "Stewart's",
+    "aliases": [
+     "stewarts"
+    ]
+   },
+   {
+    "name": "Prairie Farms",
+    "aliases": []
+   },
+   {
+    "name": "Kemps",
+    "aliases": []
+   },
+   {
+    "name": "Steve's",
+    "aliases": [
+     "steves"
+    ]
+   },
+   {
+    "name": "Herrell's",
+    "aliases": [
+     "herrells"
+    ]
+   },
+   {
+    "name": "Dippin' Dots",
+    "aliases": [
+     "dippin dots"
+    ]
+   },
+   {
+    "name": "Rita's",
+    "aliases": [
+     "ritas"
+    ]
+   },
+   {
+    "name": "Bruster's",
+    "aliases": [
+     "brusters"
+    ]
+   },
+   {
+    "name": "Marble Slab",
+    "aliases": []
+   },
+   {
+    "name": "Swensen's",
+    "aliases": [
+     "swensens"
+    ]
+   },
+   {
+    "name": "Thrifty",
+    "aliases": []
+   },
+   {
+    "name": "Howard Johnson's",
+    "aliases": [
+     "howard johnsons",
+     "hojo"
+    ]
+   },
+   {
+    "name": "Sealtest",
+    "aliases": []
+   },
+   {
+    "name": "Eskimo Pie",
+    "aliases": []
+   },
+   {
+    "name": "Popsicle",
+    "aliases": []
+   },
+   {
+    "name": "Fudgsicle",
+    "aliases": []
+   },
+   {
+    "name": "Choco Taco",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "id": "seuss",
+  "q": "Name a Dr. Seuss book",
+  "rule": null,
+  "strip": [],
+  "people": false,
+  "traps": {
+   "where the wild things are": "That’s Maurice Sendak.",
+   "the very hungry caterpillar": "That’s Eric Carle.",
+   "goodnight moon": "That’s Margaret Wise Brown.",
+   "the gruffalo": "That’s Julia Donaldson (British)."
+  },
+  "items": [
+   {
+    "name": "The Cat in the Hat",
+    "aliases": []
+   },
+   {
+    "name": "Green Eggs and Ham",
+    "aliases": []
+   },
+   {
+    "name": "How the Grinch Stole Christmas!",
+    "aliases": [
+     "how the grinch stole christmas",
+     "the grinch",
+     "grinch"
+    ]
+   },
+   {
+    "name": "Oh, the Places You'll Go!",
+    "aliases": [
+     "oh the places youll go",
+     "oh the places you will go"
+    ]
+   },
+   {
+    "name": "One Fish Two Fish Red Fish Blue Fish",
+    "aliases": [
+     "one fish two fish"
+    ]
+   },
+   {
+    "name": "The Lorax",
+    "aliases": []
+   },
+   {
+    "name": "Horton Hears a Who!",
+    "aliases": [
+     "horton hears a who"
+    ]
+   },
+   {
+    "name": "Fox in Socks",
+    "aliases": []
+   },
+   {
+    "name": "Hop on Pop",
+    "aliases": []
+   },
+   {
+    "name": "Yertle the Turtle",
+    "aliases": []
+   },
+   {
+    "name": "The Cat in the Hat Comes Back",
+    "aliases": []
+   },
+   {
+    "name": "Horton Hatches the Egg",
+    "aliases": []
+   },
+   {
+    "name": "Oh, the Thinks You Can Think!",
+    "aliases": [
+     "oh the thinks you can think"
+    ]
+   },
+   {
+    "name": "Dr. Seuss's ABC",
+    "aliases": [
+     "abc",
+     "dr seusss abc",
+     "dr seuss abc"
+    ]
+   },
+   {
+    "name": "There's a Wocket in My Pocket!",
+    "aliases": [
+     "theres a wocket in my pocket"
+    ]
+   },
+   {
+    "name": "The Sneetches",
+    "aliases": []
+   },
+   {
+    "name": "Bartholomew and the Oobleck",
+    "aliases": []
+   },
+   {
+    "name": "The 500 Hats of Bartholomew Cubbins",
+    "aliases": [
+     "500 hats"
+    ]
+   },
+   {
+    "name": "And to Think That I Saw It on Mulberry Street",
+    "aliases": [
+     "mulberry street"
+    ]
+   },
+   {
+    "name": "If I Ran the Zoo",
+    "aliases": []
+   },
+   {
+    "name": "If I Ran the Circus",
+    "aliases": []
+   },
+   {
+    "name": "McElligot's Pool",
+    "aliases": [
+     "mcelligots pool"
+    ]
+   },
+   {
+    "name": "Thidwick the Big-Hearted Moose",
+    "aliases": [
+     "thidwick"
+    ]
+   },
+   {
+    "name": "Happy Birthday to You!",
+    "aliases": [
+     "happy birthday to you"
+    ]
+   },
+   {
+    "name": "Ten Apples Up on Top!",
+    "aliases": [
+     "ten apples up on top"
+    ]
+   },
+   {
+    "name": "The Foot Book",
+    "aliases": []
+   },
+   {
+    "name": "Mr. Brown Can Moo! Can You?",
+    "aliases": [
+     "mr brown can moo"
+    ]
+   },
+   {
+    "name": "Marvin K. Mooney Will You Please Go Now!",
+    "aliases": [
+     "marvin k mooney"
+    ]
+   },
+   {
+    "name": "The Butter Battle Book",
+    "aliases": []
+   },
+   {
+    "name": "Did I Ever Tell You How Lucky You Are?",
+    "aliases": [
+     "did i ever tell you how lucky you are"
+    ]
+   },
+   {
+    "name": "I Can Read with My Eyes Shut!",
+    "aliases": [
+     "i can read with my eyes shut"
+    ]
+   },
+   {
+    "name": "Great Day for Up!",
+    "aliases": [
+     "great day for up"
+    ]
+   },
+   {
+    "name": "You're Only Old Once!",
+    "aliases": [
+     "youre only old once"
+    ]
+   },
+   {
+    "name": "My Book About Me",
+    "aliases": []
+   },
+   {
+    "name": "Daisy-Head Mayzie",
+    "aliases": [
+     "daisy head mayzie"
+    ]
+   },
+   {
+    "name": "Hunches in Bunches",
+    "aliases": []
+   },
+   {
+    "name": "The Shape of Me and Other Stuff",
+    "aliases": []
+   },
+   {
+    "name": "Scrambled Eggs Super!",
+    "aliases": [
+     "scrambled eggs super"
+    ]
+   },
+   {
+    "name": "Dr. Seuss's Sleep Book",
+    "aliases": [
+     "sleep book"
+    ]
+   },
+   {
+    "name": "I Had Trouble in Getting to Solla Sollew",
+    "aliases": [
+     "solla sollew"
+    ]
+   },
+   {
+    "name": "Wacky Wednesday",
+    "aliases": []
+   },
+   {
+    "name": "What Pet Should I Get?",
+    "aliases": [
+     "what pet should i get"
+    ]
+   },
+   {
+    "name": "Gerald McBoing Boing",
+    "aliases": []
+   },
+   {
+    "name": "The King's Stilts",
+    "aliases": [
+     "kings stilts"
+    ]
+   },
+   {
+    "name": "Because a Little Bug Went Ka-Choo!",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "id": "authors",
+  "q": "Name an American novelist",
+  "rule": "Past or present",
+  "strip": [],
+  "people": true,
+  "traps": {
+   "jk rowling": "J.K. Rowling is British.",
+   "j k rowling": "J.K. Rowling is British.",
+   "charles dickens": "Dickens was British.",
+   "jane austen": "Austen was British.",
+   "george orwell": "Orwell was British.",
+   "agatha christie": "Christie was British.",
+   "william shakespeare": "Shakespeare was English, and a playwright.",
+   "tolkien": "Tolkien was British.",
+   "jrr tolkien": "Tolkien was British.",
+   "margaret atwood": "Margaret Atwood is Canadian.",
+   "lee child": "Lee Child is British (though he lives in New York)."
+  },
+  "items": [
+   {
+    "name": "Mark Twain",
+    "aliases": []
+   },
+   {
+    "name": "Ernest Hemingway",
+    "aliases": []
+   },
+   {
+    "name": "Stephen King",
+    "aliases": []
+   },
+   {
+    "name": "F. Scott Fitzgerald",
+    "aliases": [
+     "f scott fitzgerald",
+     "scott fitzgerald"
+    ]
+   },
+   {
+    "name": "Harper Lee",
+    "aliases": []
+   },
+   {
+    "name": "John Steinbeck",
+    "aliases": []
+   },
+   {
+    "name": "Toni Morrison",
+    "aliases": []
+   },
+   {
+    "name": "William Faulkner",
+    "aliases": []
+   },
+   {
+    "name": "Herman Melville",
+    "aliases": []
+   },
+   {
+    "name": "J. D. Salinger",
+    "aliases": [
+     "jd salinger"
+    ]
+   },
+   {
+    "name": "Edgar Allan Poe",
+    "aliases": [
+     "edgar allen poe"
+    ]
+   },
+   {
+    "name": "Jack Kerouac",
+    "aliases": []
+   },
+   {
+    "name": "Kurt Vonnegut",
+    "aliases": []
+   },
+   {
+    "name": "Nathaniel Hawthorne",
+    "aliases": []
+   },
+   {
+    "name": "Louisa May Alcott",
+    "aliases": []
+   },
+   {
+    "name": "Cormac McCarthy",
+    "aliases": []
+   },
+   {
+    "name": "John Grisham",
+    "aliases": []
+   },
+   {
+    "name": "Dan Brown",
+    "aliases": []
+   },
+   {
+    "name": "James Patterson",
+    "aliases": []
+   },
+   {
+    "name": "Danielle Steel",
+    "aliases": []
+   },
+   {
+    "name": "Ray Bradbury",
+    "aliases": []
+   },
+   {
+    "name": "Joseph Heller",
+    "aliases": []
+   },
+   {
+    "name": "Truman Capote",
+    "aliases": []
+   },
+   {
+    "name": "Philip Roth",
+    "aliases": []
+   },
+   {
+    "name": "Sylvia Plath",
+    "aliases": []
+   },
+   {
+    "name": "Ralph Ellison",
+    "aliases": []
+   },
+   {
+    "name": "James Baldwin",
+    "aliases": []
+   },
+   {
+    "name": "Zora Neale Hurston",
+    "aliases": []
+   },
+   {
+    "name": "Willa Cather",
+    "aliases": []
+   },
+   {
+    "name": "Edith Wharton",
+    "aliases": []
+   },
+   {
+    "name": "Henry James",
+    "aliases": []
+   },
+   {
+    "name": "Jack London",
+    "aliases": []
+   },
+   {
+    "name": "John Updike",
+    "aliases": []
+   },
+   {
+    "name": "Margaret Mitchell",
+    "aliases": []
+   },
+   {
+    "name": "Alice Walker",
+    "aliases": []
+   },
+   {
+    "name": "Ayn Rand",
+    "aliases": []
+   },
+   {
+    "name": "Upton Sinclair",
+    "aliases": []
+   },
+   {
+    "name": "Sinclair Lewis",
+    "aliases": []
+   },
+   {
+    "name": "Raymond Chandler",
+    "aliases": []
+   },
+   {
+    "name": "Dashiell Hammett",
+    "aliases": []
+   },
+   {
+    "name": "Michael Crichton",
+    "aliases": []
+   },
+   {
+    "name": "Tom Clancy",
+    "aliases": []
+   },
+   {
+    "name": "Anne Rice",
+    "aliases": []
+   },
+   {
+    "name": "R. L. Stine",
+    "aliases": [
+     "rl stine"
+    ]
+   },
+   {
+    "name": "Judy Blume",
+    "aliases": []
+   },
+   {
+    "name": "Suzanne Collins",
+    "aliases": []
+   },
+   {
+    "name": "George R. R. Martin",
+    "aliases": [
+     "george rr martin",
+     "grrm"
+    ]
+   },
+   {
+    "name": "Colleen Hoover",
+    "aliases": []
+   },
+   {
+    "name": "Gillian Flynn",
+    "aliases": []
+   },
+   {
+    "name": "Saul Bellow",
+    "aliases": []
+   },
+   {
+    "name": "Thomas Pynchon",
+    "aliases": []
+   },
+   {
+    "name": "Don DeLillo",
+    "aliases": []
+   },
+   {
+    "name": "Jonathan Franzen",
+    "aliases": []
+   },
+   {
+    "name": "Donna Tartt",
+    "aliases": []
+   },
+   {
+    "name": "Theodore Dreiser",
+    "aliases": []
+   },
+   {
+    "name": "John Irving",
+    "aliases": []
+   },
+   {
+    "name": "Pearl S. Buck",
+    "aliases": [
+     "pearl buck"
+    ]
+   },
+   {
+    "name": "Louis L'Amour",
+    "aliases": [
+     "louis lamour"
+    ]
+   },
+   {
+    "name": "Larry McMurtry",
+    "aliases": []
+   },
+   {
+    "name": "Barbara Kingsolver",
+    "aliases": []
+   },
+   {
+    "name": "Amy Tan",
+    "aliases": []
+   },
+   {
+    "name": "Khaled Hosseini",
+    "aliases": []
+   },
+   {
+    "name": "Jodi Picoult",
+    "aliases": []
+   },
+   {
+    "name": "Nicholas Sparks",
+    "aliases": []
+   },
+   {
+    "name": "Dean Koontz",
+    "aliases": []
+   },
+   {
+    "name": "Mary Higgins Clark",
+    "aliases": []
+   },
+   {
+    "name": "Laura Ingalls Wilder",
+    "aliases": []
+   },
+   {
+    "name": "L. Frank Baum",
+    "aliases": [
+     "l frank baum",
+     "frank baum"
+    ]
+   },
+   {
+    "name": "Harriet Beecher Stowe",
+    "aliases": []
+   },
+   {
+    "name": "James Fenimore Cooper",
+    "aliases": []
+   },
+   {
+    "name": "Washington Irving",
+    "aliases": []
+   },
+   {
+    "name": "Kate Chopin",
+    "aliases": []
+   },
+   {
+    "name": "Flannery O'Connor",
+    "aliases": [
+     "flannery oconnor"
+    ]
+   },
+   {
+    "name": "Carson McCullers",
+    "aliases": []
+   },
+   {
+    "name": "Richard Wright",
+    "aliases": []
+   },
+   {
+    "name": "Octavia Butler",
+    "aliases": []
+   },
+   {
+    "name": "Ursula K. Le Guin",
+    "aliases": [
+     "ursula le guin"
+    ]
+   },
+   {
+    "name": "Isaac Asimov",
+    "aliases": []
+   },
+   {
+    "name": "Frank Herbert",
+    "aliases": []
+   },
+   {
+    "name": "Philip K. Dick",
+    "aliases": [
+     "philip k dick"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "universities",
+  "q": "Name a US university",
+  "rule": "Colleges count too",
+  "strip": [],
+  "people": false,
+  "traps": {
+   "oxford": "Oxford is in England.",
+   "university of oxford": "Oxford is in England.",
+   "cambridge": "Cambridge is in England (though there’s a Cambridge, Massachusetts).",
+   "mcgill": "McGill is in Canada.",
+   "university of toronto": "Toronto is in Canada.",
+   "st andrews": "St Andrews is in Scotland."
+  },
+  "items": [
+   {
+    "name": "Harvard University",
+    "aliases": [
+     "harvard"
+    ]
+   },
+   {
+    "name": "Yale University",
+    "aliases": [
+     "yale"
+    ]
+   },
+   {
+    "name": "Stanford University",
+    "aliases": [
+     "stanford"
+    ]
+   },
+   {
+    "name": "Princeton University",
+    "aliases": [
+     "princeton"
+    ]
+   },
+   {
+    "name": "Massachusetts Institute of Technology",
+    "aliases": [
+     "mit"
+    ]
+   },
+   {
+    "name": "Columbia University",
+    "aliases": [
+     "columbia"
+    ]
+   },
+   {
+    "name": "University of California, Los Angeles",
+    "aliases": [
+     "ucla"
+    ]
+   },
+   {
+    "name": "University of California, Berkeley",
+    "aliases": [
+     "uc berkeley",
+     "berkeley",
+     "cal"
+    ]
+   },
+   {
+    "name": "University of Pennsylvania",
+    "aliases": [
+     "upenn",
+     "penn"
+    ]
+   },
+   {
+    "name": "Cornell University",
+    "aliases": [
+     "cornell"
+    ]
+   },
+   {
+    "name": "Duke University",
+    "aliases": [
+     "duke"
+    ]
+   },
+   {
+    "name": "University of Michigan",
+    "aliases": [
+     "umich",
+     "michigan"
+    ]
+   },
+   {
+    "name": "New York University",
+    "aliases": [
+     "nyu"
+    ]
+   },
+   {
+    "name": "University of Southern California",
+    "aliases": [
+     "usc"
+    ]
+   },
+   {
+    "name": "University of Chicago",
+    "aliases": [
+     "uchicago"
+    ]
+   },
+   {
+    "name": "Brown University",
+    "aliases": [
+     "brown"
+    ]
+   },
+   {
+    "name": "Dartmouth College",
+    "aliases": [
+     "dartmouth"
+    ]
+   },
+   {
+    "name": "Johns Hopkins University",
+    "aliases": [
+     "johns hopkins"
+    ]
+   },
+   {
+    "name": "Northwestern University",
+    "aliases": [
+     "northwestern"
+    ]
+   },
+   {
+    "name": "University of Notre Dame",
+    "aliases": [
+     "notre dame"
+    ]
+   },
+   {
+    "name": "Georgetown University",
+    "aliases": [
+     "georgetown"
+    ]
+   },
+   {
+    "name": "University of Texas at Austin",
+    "aliases": [
+     "university of texas",
+     "ut austin",
+     "texas"
+    ]
+   },
+   {
+    "name": "Ohio State University",
+    "aliases": [
+     "ohio state"
+    ]
+   },
+   {
+    "name": "Penn State University",
+    "aliases": [
+     "penn state",
+     "pennsylvania state university"
+    ]
+   },
+   {
+    "name": "California Institute of Technology",
+    "aliases": [
+     "caltech"
+    ]
+   },
+   {
+    "name": "University of Florida",
+    "aliases": [
+     "uf"
+    ]
+   },
+   {
+    "name": "University of North Carolina",
+    "aliases": [
+     "unc",
+     "unc chapel hill"
+    ]
+   },
+   {
+    "name": "University of Virginia",
+    "aliases": [
+     "uva"
+    ]
+   },
+   {
+    "name": "University of Washington",
+    "aliases": [
+     "uw"
+    ]
+   },
+   {
+    "name": "Vanderbilt University",
+    "aliases": [
+     "vanderbilt"
+    ]
+   },
+   {
+    "name": "Rice University",
+    "aliases": [
+     "rice"
+    ]
+   },
+   {
+    "name": "Emory University",
+    "aliases": [
+     "emory"
+    ]
+   },
+   {
+    "name": "Carnegie Mellon University",
+    "aliases": [
+     "carnegie mellon",
+     "cmu"
+    ]
+   },
+   {
+    "name": "Boston University",
+    "aliases": [
+     "bu"
+    ]
+   },
+   {
+    "name": "Boston College",
+    "aliases": [
+     "bc"
+    ]
+   },
+   {
+    "name": "Purdue University",
+    "aliases": [
+     "purdue"
+    ]
+   },
+   {
+    "name": "Georgia Tech",
+    "aliases": [
+     "georgia institute of technology"
+    ]
+   },
+   {
+    "name": "Texas A&M University",
+    "aliases": [
+     "texas a and m",
+     "texas am",
+     "texas a&m"
+    ]
+   },
+   {
+    "name": "Louisiana State University",
+    "aliases": [
+     "lsu"
+    ]
+   },
+   {
+    "name": "University of Alabama",
+    "aliases": [
+     "alabama"
+    ]
+   },
+   {
+    "name": "Auburn University",
+    "aliases": [
+     "auburn"
+    ]
+   },
+   {
+    "name": "Clemson University",
+    "aliases": [
+     "clemson"
+    ]
+   },
+   {
+    "name": "University of Wisconsin",
+    "aliases": [
+     "wisconsin"
+    ]
+   },
+   {
+    "name": "University of Minnesota",
+    "aliases": [
+     "minnesota"
+    ]
+   },
+   {
+    "name": "Arizona State University",
+    "aliases": [
+     "asu",
+     "arizona state"
+    ]
+   },
+   {
+    "name": "Howard University",
+    "aliases": [
+     "howard"
+    ]
+   },
+   {
+    "name": "United States Military Academy",
+    "aliases": [
+     "west point"
+    ]
+   },
+   {
+    "name": "United States Naval Academy",
+    "aliases": [
+     "naval academy",
+     "annapolis"
+    ]
+   },
+   {
+    "name": "Tufts University",
+    "aliases": [
+     "tufts"
+    ]
+   },
+   {
+    "name": "Wellesley College",
+    "aliases": [
+     "wellesley"
+    ]
+   },
+   {
+    "name": "University of Oregon",
+    "aliases": [
+     "oregon"
+    ]
+   },
+   {
+    "name": "University of Miami",
+    "aliases": []
+   },
+   {
+    "name": "Syracuse University",
+    "aliases": [
+     "syracuse"
+    ]
+   },
+   {
+    "name": "Baylor University",
+    "aliases": [
+     "baylor"
+    ]
+   },
+   {
+    "name": "Brigham Young University",
+    "aliases": [
+     "byu"
+    ]
+   },
+   {
+    "name": "Gonzaga University",
+    "aliases": [
+     "gonzaga"
+    ]
+   },
+   {
+    "name": "Villanova University",
+    "aliases": [
+     "villanova"
+    ]
+   },
+   {
+    "name": "University of Kentucky",
+    "aliases": []
+   },
+   {
+    "name": "University of Kansas",
+    "aliases": [
+     "ku"
+    ]
+   },
+   {
+    "name": "Indiana University",
+    "aliases": []
+   },
+   {
+    "name": "University of Iowa",
+    "aliases": []
+   },
+   {
+    "name": "University of Georgia",
+    "aliases": [
+     "uga"
+    ]
+   },
+   {
+    "name": "University of Tennessee",
+    "aliases": []
+   },
+   {
+    "name": "University of Colorado Boulder",
+    "aliases": [
+     "cu boulder"
+    ]
+   },
+   {
+    "name": "Rutgers University",
+    "aliases": [
+     "rutgers"
+    ]
+   },
+   {
+    "name": "Temple University",
+    "aliases": [
+     "temple"
+    ]
+   },
+   {
+    "name": "Fordham University",
+    "aliases": [
+     "fordham"
+    ]
+   },
+   {
+    "name": "Tulane University",
+    "aliases": [
+     "tulane"
+    ]
+   },
+   {
+    "name": "Williams College",
+    "aliases": []
+   },
+   {
+    "name": "Amherst College",
+    "aliases": [
+     "amherst"
+    ]
+   },
+   {
+    "name": "Swarthmore College",
+    "aliases": [
+     "swarthmore"
+    ]
+   },
+   {
+    "name": "Smith College",
+    "aliases": []
+   },
+   {
+    "name": "Vassar College",
+    "aliases": [
+     "vassar"
+    ]
+   },
+   {
+    "name": "Oberlin College",
+    "aliases": [
+     "oberlin"
+    ]
+   },
+   {
+    "name": "Spelman College",
+    "aliases": [
+     "spelman"
+    ]
+   },
+   {
+    "name": "Juilliard School",
+    "aliases": [
+     "juilliard"
+    ]
+   },
+   {
+    "name": "Berklee College of Music",
+    "aliases": [
+     "berklee"
+    ]
+   },
+   {
+    "name": "Liberty University",
+    "aliases": []
+   },
+   {
+    "name": "Hampton University",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "id": "techco",
+  "q": "Name an American tech company",
+  "rule": null,
+  "strip": [],
+  "people": false,
+  "traps": {
+   "samsung": "Samsung is South Korean.",
+   "sony": "Sony is Japanese.",
+   "spotify": "Spotify is Swedish.",
+   "shopify": "Shopify is Canadian.",
+   "nokia": "Nokia is Finnish.",
+   "huawei": "Huawei is Chinese.",
+   "tiktok": "TikTok is Chinese-owned (ByteDance).",
+   "bytedance": "ByteDance is Chinese.",
+   "sap": "SAP is German.",
+   "arm": "Arm is British.",
+   "deepmind": "DeepMind started in London (now Google’s).",
+   "lenovo": "Lenovo is Chinese.",
+   "nintendo": "Nintendo is Japanese."
+  },
+  "items": [
+   {
+    "name": "Apple",
+    "aliases": []
+   },
+   {
+    "name": "Microsoft",
+    "aliases": []
+   },
+   {
+    "name": "Google",
+    "aliases": [
+     "alphabet"
+    ]
+   },
+   {
+    "name": "Amazon",
+    "aliases": []
+   },
+   {
+    "name": "Meta",
+    "aliases": [
+     "facebook"
+    ]
+   },
+   {
+    "name": "Netflix",
+    "aliases": []
+   },
+   {
+    "name": "Tesla",
+    "aliases": []
+   },
+   {
+    "name": "Nvidia",
+    "aliases": []
+   },
+   {
+    "name": "IBM",
+    "aliases": []
+   },
+   {
+    "name": "Intel",
+    "aliases": []
+   },
+   {
+    "name": "Oracle",
+    "aliases": []
+   },
+   {
+    "name": "Salesforce",
+    "aliases": []
+   },
+   {
+    "name": "Adobe",
+    "aliases": []
+   },
+   {
+    "name": "Uber",
+    "aliases": []
+   },
+   {
+    "name": "Airbnb",
+    "aliases": []
+   },
+   {
+    "name": "Dell",
+    "aliases": []
+   },
+   {
+    "name": "HP",
+    "aliases": [
+     "hewlett packard",
+     "hewlett-packard"
+    ]
+   },
+   {
+    "name": "Cisco",
+    "aliases": []
+   },
+   {
+    "name": "Qualcomm",
+    "aliases": []
+   },
+   {
+    "name": "AMD",
+    "aliases": [
+     "advanced micro devices"
+    ]
+   },
+   {
+    "name": "eBay",
+    "aliases": []
+   },
+   {
+    "name": "PayPal",
+    "aliases": []
+   },
+   {
+    "name": "Twitter",
+    "aliases": [
+     "x"
+    ]
+   },
+   {
+    "name": "Zoom",
+    "aliases": []
+   },
+   {
+    "name": "Snap",
+    "aliases": [
+     "snapchat"
+    ]
+   },
+   {
+    "name": "Dropbox",
+    "aliases": []
+   },
+   {
+    "name": "Slack",
+    "aliases": []
+   },
+   {
+    "name": "OpenAI",
+    "aliases": []
+   },
+   {
+    "name": "Anthropic",
+    "aliases": []
+   },
+   {
+    "name": "Palantir",
+    "aliases": []
+   },
+   {
+    "name": "Yahoo",
+    "aliases": []
+   },
+   {
+    "name": "AOL",
+    "aliases": []
+   },
+   {
+    "name": "Lyft",
+    "aliases": []
+   },
+   {
+    "name": "DoorDash",
+    "aliases": []
+   },
+   {
+    "name": "Pinterest",
+    "aliases": []
+   },
+   {
+    "name": "Reddit",
+    "aliases": []
+   },
+   {
+    "name": "LinkedIn",
+    "aliases": []
+   },
+   {
+    "name": "Instagram",
+    "aliases": []
+   },
+   {
+    "name": "YouTube",
+    "aliases": []
+   },
+   {
+    "name": "Stripe",
+    "aliases": []
+   },
+   {
+    "name": "SpaceX",
+    "aliases": []
+   },
+   {
+    "name": "Texas Instruments",
+    "aliases": []
+   },
+   {
+    "name": "Micron",
+    "aliases": []
+   },
+   {
+    "name": "Broadcom",
+    "aliases": []
+   },
+   {
+    "name": "Xerox",
+    "aliases": []
+   },
+   {
+    "name": "Motorola",
+    "aliases": []
+   },
+   {
+    "name": "Atari",
+    "aliases": []
+   },
+   {
+    "name": "Compaq",
+    "aliases": []
+   },
+   {
+    "name": "Napster",
+    "aliases": []
+   },
+   {
+    "name": "Myspace",
+    "aliases": []
+   },
+   {
+    "name": "Square",
+    "aliases": [
+     "block"
+    ]
+   },
+   {
+    "name": "Intuit",
+    "aliases": []
+   },
+   {
+    "name": "VMware",
+    "aliases": []
+   },
+   {
+    "name": "ServiceNow",
+    "aliases": []
+   },
+   {
+    "name": "Workday",
+    "aliases": []
+   },
+   {
+    "name": "Snowflake",
+    "aliases": []
+   },
+   {
+    "name": "Databricks",
+    "aliases": []
+   },
+   {
+    "name": "Tableau",
+    "aliases": []
+   },
+   {
+    "name": "Netscape",
+    "aliases": []
+   },
+   {
+    "name": "Sun Microsystems",
+    "aliases": []
+   },
+   {
+    "name": "Hewlett Packard Enterprise",
+    "aliases": [
+     "hpe"
+    ]
+   },
+   {
+    "name": "Western Digital",
+    "aliases": []
+   },
+   {
+    "name": "Seagate",
+    "aliases": []
+   },
+   {
+    "name": "Akamai",
+    "aliases": []
+   },
+   {
+    "name": "Cloudflare",
+    "aliases": []
+   },
+   {
+    "name": "Twilio",
+    "aliases": []
+   }
+  ]
  }
 ]

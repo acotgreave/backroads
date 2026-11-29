@@ -36,7 +36,7 @@ Andy wants Boreen's **journey** feel, not Krillion's **dive** feel. This is a fi
 | `scripts/extract_curated.js` | Reads `P` out of the template and writes `data/curated.json`. Keeps the template as the single source of truth. |
 | `scripts/build_bank.py` | Pulls answer lists from Wikidata, gets 24 months of Wikipedia page views, assigns tiers, and writes `data/bank.js` and `data/report.csv`. Python stdlib only. Flags: `--mock` (offline fake views), `--only states,parks`. |
 | `content/answer_tests.yaml` | **Answer tests** Andy can edit: per prompt, `accept` (must count), `reject` (must not), `common` (should score 40 mi or less on the built bank). `check_answers.js` fails the build on accept/reject failures against the hand lists, and reports bank results to `data/checks.json`. |
-| `scripts/build_schedule.js` → `data/schedule.json` | Plans the daily prompts 90 days ahead with the game's own `dayPrompts()` and freezes them: planned days never change, so adding or retiring a prompt only affects unplanned days. Baked into the page at `/*SCHED*/`. |
+| `scripts/build_schedule.js` → `data/schedule.json` | Plans the daily prompts 90 days ahead with the game's own `dayPrompts()`. Past days and today are frozen; every later day is re-planned on each build, so a new prompt can appear from tomorrow (`--replan-today` also re-plans today). `FAMS` in the template groups near-duplicate prompts (state variants, president variants, songs…): at most 2 of a family per day. Baked into the page at `/*SCHED*/`. |
 | `scripts/build_dashboard.py` → `/dash/` | Engine dashboard built on every deploy: tier mix per prompt, answer tests, next four weeks of prompts. |
 | `scripts/check_answers.js` | Runs the game's own matching code over every answer and alias. Fails on aliases shared by two answers, aliases that score as a different answer, and traps that shadow a right answer. CI runs it hard on the hand lists and as warnings on the built bank. |
 | `src/template.html` → `WIKI` / `wikiCheck` | Last-resort answer check (Andy chose Wikipedia, open source, 27 Nov 2026). When an answer is on neither the list nor Wikidata, the browser looks it up on English Wikipedia: first as an exact title (following redirects), then by search. It accepts (scored by `liveTier`) when the description or categories match the prompt's `d`/`c` patterns and, for `us:1` prompts, there's US evidence. If the bare answer is a page about something else (Greggs, Toyota), longer titles are not accepted. |
@@ -56,7 +56,7 @@ Exceptions:
 - Page views are fetched for every answer. A Wikidata answer still without views scores 80 mi, never 100 by default.
 - Each prompt in `bank.js` carries `cut`: the page-view floor of each tier. An answer accepted live (Wikidata or Wikipedia check) is scored on that scale from its last 60 days of page views (`liveTier`), so a famous answer missing from the list scores low. Under 1 view a day it is not accepted and is logged as a miss for review.
 - Wikipedia redirects to each answer's page become aliases (up to 12), unless they clash with another answer.
-- The state subsets (`mstates`, `twoword`, `atlantic`, `canada`) reuse the `states` page views.
+- Subset prompts (`SUBSET_OF`: the state variants and `presidents20`/`dempresidents`) reuse their parent's page views. `statenick` keeps hand tiers.
 - Answers with no usable Wikipedia page fall back to their hand rank.
 - If under 60% of a prompt's answers get page views, the whole prompt falls back to hand tiers.
 
@@ -69,7 +69,8 @@ These are set in the `WD` dict in `build_bank.py`: states, capitals, parks, pres
 
 - Each query has a `min` sanity check. If a query returns fewer results than that, the prompt falls back to the hand list. **The QIDs have never been checked against live Wikidata**, because the dev sandbox couldn't reach it. Check every prompt in the first real run's console output for "wikidata (N found)" versus "hand list".
 - Hand answers are merged into the Wikidata results, keeping the nicer hand name, aliases and rank. Hand answers that Wikidata missed are kept.
-- `TITLES` maps hand answers whose bare name lands on the wrong Wikipedia page (for example "Life" → "Life (cereal)").
+- `TITLES` maps hand answers whose bare name lands on the wrong Wikipedia page (for example "Life" → "Life (cereal)"). A `'prompt:Answer'` key applies to one prompt only (`'pixar:Up'`). `TRY` lists page titles to try first for a whole prompt (`'{} (band)'`); the first real, non-disambiguation page wins.
+- `exact:1` on a prompt (Interstates) turns off partial and fuzzy matching, and treats "I-95", "i95", "Interstate 95" and "95" as the same.
 
 ## Current status (27 Nov 2026)
 

@@ -124,3 +124,149 @@ holidays:
   accept: Thanksgiving | Christmas | Easter | Halloween | Fourth of July | July 4th | Valentine's Day | Mother's Day | Father's Day | St. Patrick's Day | St Patricks Day | New Year's Day | New Year's Eve | Memorial Day | Labor Day | MLK Day | Juneteenth | Hanukkah
   reject: Boxing Day | Bonfire Night | Guy Fawkes Night | Canada Day | Bastille Day
   common: Thanksgiving | Christmas | Fourth of July | Halloween | Easter
+
+# ---- added 29 Nov 2026 (phase 2)
+south:
+  accept: Texas | Florida | Georgia | Delaware | West Virginia
+  reject: Missouri | Arizona | California
+  common: Texas | Florida | Georgia
+midwest:
+  accept: Ohio | Illinois | North Dakota | Kansas
+  reject: Pennsylvania | Kentucky | Colorado
+  common: Ohio | Illinois
+newengland:
+  accept: Massachusetts | Maine | Rhode Island | Vermont
+  reject: New York | New Jersey
+  common: Massachusetts | Maine
+greatlakes:
+  accept: Michigan | Ohio | Pennsylvania | Minnesota
+  reject: Iowa | Vermont
+colonies:
+  accept: Virginia | Massachusetts | Georgia | New Hampshire | Delaware
+  reject: Maine | Vermont | Florida
+  common: Virginia | Massachusetts
+nstates:
+  accept: New York | Nevada | North Dakota | Nebraska
+  reject: Ohio | Montana
+  common: New York | New Jersey
+mississippistates:
+  accept: Louisiana | Mississippi | Minnesota | Kentucky
+  reject: Ohio | Texas
+landlocked:
+  accept: Colorado | Kansas | Vermont | Ohio | West Virginia
+  reject: Texas | Alabama | Florida
+statenick:
+  accept: Sunshine State | Lone Star State | The Golden State | Show-Me State
+  reject: Big Apple
+presidents20:
+  accept: Franklin D Roosevelt | FDR | JFK | Ronald Reagan | Theodore Roosevelt
+  reject: Abraham Lincoln | George Washington | Barack Obama
+  common: John F Kennedy | Franklin D Roosevelt
+dempresidents:
+  accept: Barack Obama | Joe Biden | Jimmy Carter | Bill Clinton | FDR | Woodrow Wilson
+  reject: Ronald Reagan | Abraham Lincoln | Donald Trump
+  common: Barack Obama | Joe Biden
+vps:
+  accept: Joe Biden | Kamala Harris | Mike Pence | Dick Cheney | Al Gore | Aaron Burr
+  reject: Hillary Clinton | Benjamin Franklin
+  common: Joe Biden | Kamala Harris
+bestpicture:
+  accept: The Godfather | Titanic | Casablanca | Forrest Gump | Oppenheimer
+  reject: Star Wars | Jaws
+  common: The Godfather | Titanic
+pixar:
+  accept: Toy Story | Finding Nemo | Up | Coco | WALL-E | Monsters Inc
+  reject: Shrek | Frozen | The Lion King
+  common: Toy Story | Finding Nemo
+disneyfilms:
+  accept: The Lion King | Frozen | Aladdin | Moana | Snow White
+  reject: Toy Story | Shrek
+  common: The Lion King | Frozen
+sitcoms:
+  accept: Friends | Seinfeld | The Office | Cheers | I Love Lucy
+  reject: Fawlty Towers | The Sopranos
+  common: Friends | Seinfeld
+elvis:
+  accept: Hound Dog | Jailhouse Rock | Suspicious Minds | Blue Suede Shoes
+  reject: Thriller | Johnny B Goode
+  common: Hound Dog | Jailhouse Rock
+mjsongs:
+  accept: Thriller | Billie Jean | Beat It | Smooth Criminal | Bad
+  reject: Purple Rain | Hound Dog
+  common: Thriller | Billie Jean
+swift:
+  accept: Shake It Off | Love Story | Blank Space | Anti-Hero | Cruel Summer
+  reject: Bad Romance | Hello
+  common: Shake It Off | Love Story
+rockbands:
+  accept: Aerosmith | Eagles | Nirvana | Metallica | Guns N Roses | The Doors
+  reject: The Beatles | Queen | Def Leppard
+  common: Aerosmith | Nirvana
+country:
+  accept: Dolly Parton | Johnny Cash | Willie Nelson | Garth Brooks | Shania Twain
+  reject: Elvis Presley | Bob Dylan
+  common: Dolly Parton | Johnny Cash
+looney:
+  accept: Bugs Bunny | Daffy Duck | Porky Pig | Tweety | Wile E Coyote | Road Runner
+  reject: Mickey Mouse | Tom and Jerry
+  common: Bugs Bunny | Daffy Duck
+nhl:
+  accept: Boston Bruins | Bruins | Red Wings | Rangers | Penguins
+  reject: Yankees | Dallas Cowboys | Manchester United
+  common: Boston Bruins | Chicago Blackhawks
+nbaplayers:
+  accept: Michael Jordan | LeBron James | Kobe Bryant | Steph Curry | Shaq
+  reject: Tom Brady | Babe Ruth
+  common: Michael Jordan | LeBron James
+qbs:
+  accept: Tom Brady | Peyton Manning | Patrick Mahomes | Joe Montana | Brady
+  reject: Jerry Rice | Michael Jordan
+  common: Tom Brady | Peyton Manning
+civilwar:
+  accept: Gettysburg | Battle of Gettysburg | Antietam | Bull Run | Fort Sumter | Vicksburg
+  reject: Bunker Hill | Yorktown | Normandy
+  common: Gettysburg | Antietam
+astronauts:
+  accept: Neil Armstrong | Buzz Aldrin | Sally Ride | John Glenn
+  reject: Yuri Gagarin | Tim Peake
+  common: Neil Armstrong | Buzz Aldrin
+justices:
+  accept: Ruth Bader Ginsburg | RBG | Clarence Thomas | John Roberts | Thurgood Marshall
+  reject: Merrick Garland | Robert Bork
+  common: Ruth Bader Ginsburg | Clarence Thomas
+interstates:
+  accept: I-95 | I95 | Interstate 95 | 95 | I-5 | I-35E
+  reject: Route 66 | I-50 | US 1
+  common: I-95 | I-10
+bigcities:
+  accept: New York | NYC | Los Angeles | Chicago | Houston | Mesa
+  reject: Miami | Atlanta | Minneapolis
+  common: New York | Los Angeles
+chips:
+  accept: Lay's | Lays | Pringles | Ruffles | Utz | Cape Cod
+  reject: Walkers | Doritos | Hula Hoops
+  common: Lay's | Pringles
+cookies:
+  accept: Oreo | Oreos | Chips Ahoy | Nutter Butter | Fig Newtons | Thin Mints
+  reject: Digestives | Jaffa Cakes
+  common: Oreo | Chips Ahoy!
+icecream:
+  accept: Ben & Jerry's | Ben and Jerry's | Haagen-Dazs | Baskin-Robbins | Breyers | Blue Bell
+  reject: Magnum | Walls
+  common: Ben & Jerry's | Haagen-Dazs
+seuss:
+  accept: The Cat in the Hat | Green Eggs and Ham | The Lorax | How the Grinch Stole Christmas | Fox in Socks
+  reject: Where the Wild Things Are | Goodnight Moon
+  common: The Cat in the Hat | Green Eggs and Ham
+authors:
+  accept: Mark Twain | Ernest Hemingway | Stephen King | Harper Lee | Toni Morrison | Hemingway
+  reject: Charles Dickens | Jane Austen | JK Rowling
+  common: Mark Twain | Ernest Hemingway
+universities:
+  accept: Harvard | Yale | Stanford | MIT | UCLA | Harvard University
+  reject: Oxford | Cambridge | McGill
+  common: Harvard University | Yale University
+techco:
+  accept: Apple | Microsoft | Google | Amazon | Nvidia
+  reject: Samsung | Sony | Spotify
+  common: Apple | Microsoft
