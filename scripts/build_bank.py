@@ -68,18 +68,20 @@ WD = {
  # 29 Nov 2026 (Andy: "there must be thousands of sitcoms"): open-ended prompts get full Wikidata lists. No live
  # lookup (these queries are too heavy for the browser); the Wikipedia backup check covers anything still missing.
  'sitcoms':  dict(body='?item wdt:P136 wd:Q170238; wdt:P495 wd:Q30; wdt:P31/wdt:P279* wd:Q5398426.', min=300, live=False),
- 'elvis':    dict(body='?item wdt:P175 wd:Q303; wdt:P31 wd:Q134556.', min=60, live=False, strict=True),
- 'mjsongs':  dict(body='?item wdt:P175 wd:Q2831; wdt:P31 wd:Q134556.', min=40, live=False, strict=True),
- 'swift':    dict(body='?item wdt:P175 wd:Q26876; wdt:P31 wd:Q134556.', min=40, live=False, strict=True),
+ 'elvis':    dict(body='?item wdt:P175 wd:Q303; wdt:P31 wd:Q134556.', min=60, live=False),
+ 'mjsongs':  dict(body='?item wdt:P175 wd:Q2831; wdt:P31 wd:Q134556.', min=40, live=False),
+ 'swift':    dict(body='?item wdt:P175 wd:Q26876; wdt:P31 wd:Q134556.', min=40, live=False),
  'techco':   dict(body='{?item wdt:P31 wd:Q4830453} UNION {?item wdt:P31 wd:Q891723} UNION {?item wdt:P31 wd:Q6881511} ?item wdt:P17 wd:Q30; wdt:P452/wdt:P279* wd:Q11661.', min=200, live=False),
  'civilwar': dict(body='?item wdt:P361 wd:Q8676; wdt:P31/wdt:P279* wd:Q178561.', min=150, live=False),
- 'justices': dict(body='{?item wdt:P39 wd:Q11165895} UNION {?item wdt:P39 wd:Q11201}', min=100, live=False),
- # artist questions are singles only (Andy, 29 Nov 2026). strict: a hand answer Wikidata doesn't list as a single is dropped
- # (printed in the build log, so a single Wikidata mistypes can be spotted and added to SINGLES below).
+ 'justices': dict(body='?pos rdfs:label ?pl. VALUES ?pl {"Associate Justice of the Supreme Court of the United States"@en "Chief Justice of the United States"@en} ?item wdt:P39 ?pos.', min=100, live=False),
+ # artist questions are singles only (Andy, 29 Nov 2026). Wikidata types many hits as "song" rather than "single", so the
+ # hand lists (singles only, checked by hand) stay; Wikidata adds the long tail of singles. strict=True would drop hand answers
+ # Wikidata doesn't list (it dropped Hound Dog and Thriller, so it's off).
  'rockbands': dict(body='?item wdt:P31/wdt:P279* wd:Q215380; wdt:P136/wdt:P279* wd:Q11399. {?item wdt:P495 wd:Q30} UNION {?item wdt:P740/wdt:P17 wd:Q30}', min=300, live=False),
- 'country':  dict(body='?item wdt:P136 wd:Q83440. {?item wdt:P31 wd:Q5} UNION {?item wdt:P31/wdt:P279* wd:Q215380}', min=300, live=False),
- 'authors':  dict(body='?item wdt:P106 wd:Q6625963; wdt:P27 wd:Q30.', min=500, live=False),
- 'astronauts': dict(body='?item wdt:P106 wd:Q11631; wdt:P27 wd:Q30.', min=200, live=False),
+ # country: no Wikidata list. Its country-genre tag includes Elvis, Tina Turner and Kevin Costner; the Wikipedia check
+ # (description must say country singer/musician) covers the long tail instead.
+ 'authors':  dict(body='?item wdt:P106 wd:Q6625963; wdt:P27 wd:Q30. FILTER NOT EXISTS{?item wdt:P106 ?o. VALUES ?o {wd:Q33999 wd:Q10800557 wd:Q82955 wd:Q43845 wd:Q4610556 wd:Q947873 wd:Q177220 wd:Q245068 wd:Q2066131}}', min=500, live=False),
+ 'astronauts': dict(body='?item wdt:P106 wd:Q11631; wdt:P27 wd:Q30. FILTER NOT EXISTS{?item wdt:P106 ?o. VALUES ?o {wd:Q19204627 wd:Q947873 wd:Q43845}}', min=200, live=False),
  'nbaplayers': dict(body='?item wdt:P54 ?team. ?team wdt:P118 wd:Q155223. ?item wdt:P31 wd:Q5.', min=1000, live=False),
  'qbs':      dict(body='?item wdt:P413 wd:Q622747; wdt:P31 wd:Q5. ?item wdt:P54 ?team. ?team wdt:P118 wd:Q1215884.', min=300, live=False),
  'universities': dict(body='{?item wdt:P31/wdt:P279* wd:Q3918} UNION {?item wdt:P31/wdt:P279* wd:Q189004} ?item wdt:P17 wd:Q30.', min=500, live=False),

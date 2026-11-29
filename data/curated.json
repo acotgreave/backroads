@@ -8681,10 +8681,6 @@
     ]
    },
    {
-    "name": "Polk Salad Annie",
-    "aliases": []
-   },
-   {
     "name": "That's All Right",
     "aliases": [
      "thats all right",
@@ -8693,10 +8689,6 @@
    },
    {
     "name": "Mystery Train",
-    "aliases": []
-   },
-   {
-    "name": "Blue Moon of Kentucky",
     "aliases": []
    },
    {
@@ -8885,10 +8877,6 @@
     "aliases": []
    },
    {
-    "name": "Speed Demon",
-    "aliases": []
-   },
-   {
     "name": "In the Closet",
     "aliases": []
    },
@@ -8959,21 +8947,11 @@
     ]
    },
    {
-    "name": "Workin' Day and Night",
-    "aliases": [
-     "workin day and night"
-    ]
-   },
-   {
     "name": "Say Say Say",
     "aliases": []
    },
    {
     "name": "The Girl Is Mine",
-    "aliases": []
-   },
-   {
-    "name": "Ghosts",
     "aliases": []
    },
    {
@@ -9110,10 +9088,6 @@
     "aliases": []
    },
    {
-    "name": "Enchanted",
-    "aliases": []
-   },
-   {
     "name": "Sparks Fly",
     "aliases": []
    },
@@ -9154,10 +9128,6 @@
     "aliases": []
    },
    {
-    "name": "Champagne Problems",
-    "aliases": []
-   },
-   {
     "name": "Me!",
     "aliases": [
      "me"
@@ -9169,14 +9139,6 @@
    },
    {
     "name": "The Man",
-    "aliases": []
-   },
-   {
-    "name": "Paper Rings",
-    "aliases": []
-   },
-   {
-    "name": "Getaway Car",
     "aliases": []
    },
    {
@@ -9198,10 +9160,6 @@
     "aliases": []
    },
    {
-    "name": "Midnight Rain",
-    "aliases": []
-   },
-   {
     "name": "Bejeweled",
     "aliases": []
    },
@@ -9212,47 +9170,7 @@
     ]
    },
    {
-    "name": "Florida!!!",
-    "aliases": [
-     "florida"
-    ]
-   },
-   {
-    "name": "So Long, London",
-    "aliases": [
-     "so long london"
-    ]
-   },
-   {
-    "name": "Down Bad",
-    "aliases": []
-   },
-   {
     "name": "I Can Do It with a Broken Heart",
-    "aliases": []
-   },
-   {
-    "name": "The Tortured Poets Department",
-    "aliases": []
-   },
-   {
-    "name": "Opalite",
-    "aliases": []
-   },
-   {
-    "name": "Wood",
-    "aliases": []
-   },
-   {
-    "name": "Father Figure",
-    "aliases": []
-   },
-   {
-    "name": "Elizabeth Taylor",
-    "aliases": []
-   },
-   {
-    "name": "Change",
     "aliases": []
    },
    {
@@ -9280,26 +9198,8 @@
     ]
    },
    {
-    "name": "Clean",
-    "aliases": []
-   },
-   {
-    "name": "Welcome to New York",
-    "aliases": []
-   },
-   {
     "name": "New Romantics",
     "aliases": []
-   },
-   {
-    "name": "Dress",
-    "aliases": []
-   },
-   {
-    "name": "Don't Blame Me",
-    "aliases": [
-     "dont blame me"
-    ]
    }
   ]
  },
