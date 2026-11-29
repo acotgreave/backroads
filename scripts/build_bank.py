@@ -14,7 +14,7 @@ Rarity is Krillion's "more popular answers" idea: for each answer, add up the pa
 every answer in the same prompt that is MORE viewed. The more attention sits above you, the rarer you are.
 Python 3 standard library only.
 """
-import csv, datetime, hashlib, json, os, re, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
+import csv, datetime, hashlib, json, os, re, sys, threading, time, unicodedata, urllib.error, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -163,12 +163,17 @@ TITLES = {
 def get_json(url, key=None, tries=6):
     path = os.path.join(CACHE, (key or hashlib.sha1(url.encode()).hexdigest()) + '.json')
     if os.path.exists(path):
-        with open(path) as f: return json.load(f)
+        try:
+            with open(path) as f: return json.load(f)
+        except ValueError:   # a half-written cache file (Nov 2026 run): fetch it again
+            os.remove(path)
     for t in range(tries):
         try:
             req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': 'application/json'})
             with urllib.request.urlopen(req, timeout=90) as r: data = json.load(r)
-            with open(path, 'w') as f: json.dump(data, f)
+            tmp = path + '.tmp%d' % threading.get_ident()
+            with open(tmp, 'w') as f: json.dump(data, f)
+            os.replace(tmp, path)   # atomic: a parallel reader never sees a half-written file
             return data
         except urllib.error.HTTPError as e:
             if e.code == 404: return None
