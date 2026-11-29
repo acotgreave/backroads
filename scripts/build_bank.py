@@ -80,8 +80,8 @@ WD = {
  'rockbands': dict(body='?item wdt:P31/wdt:P279* wd:Q215380; wdt:P136/wdt:P279* wd:Q11399. {?item wdt:P495 wd:Q30} UNION {?item wdt:P740/wdt:P17 wd:Q30}', min=300, live=False),
  # country: no Wikidata list. Its country-genre tag includes Elvis, Tina Turner and Kevin Costner; the Wikipedia check
  # (description must say country singer/musician) covers the long tail instead.
- 'authors':  dict(body='?item wdt:P106 wd:Q6625963; wdt:P27 wd:Q30. FILTER NOT EXISTS{?item wdt:P106 ?o. VALUES ?o {wd:Q33999 wd:Q10800557 wd:Q82955 wd:Q43845 wd:Q4610556 wd:Q947873 wd:Q177220 wd:Q245068 wd:Q2066131}}', min=500, live=False),
- 'astronauts': dict(body='?item wdt:P106 wd:Q11631; wdt:P27 wd:Q30. FILTER NOT EXISTS{?item wdt:P106 ?o. VALUES ?o {wd:Q19204627 wd:Q947873 wd:Q43845}}', min=200, live=False),
+ 'authors':  dict(body='?item wdt:P106 wd:Q6625963; wdt:P27 wd:Q30; wdt:P800 []. FILTER NOT EXISTS{?item wdt:P106 wd:Q33999}', min=500, live=False),
+ 'astronauts': dict(body='?item wdt:P106 wd:Q11631; wdt:P27 wd:Q30; wdt:P31 wd:Q5. FILTER NOT EXISTS{?item wdt:P106 ?o. VALUES ?o {wd:Q19204627 wd:Q947873 wd:Q43845}}', min=200, live=False),
  'nbaplayers': dict(body='?item wdt:P54 ?team. ?team wdt:P118 wd:Q155223. ?item wdt:P31 wd:Q5.', min=1000, live=False),
  'qbs':      dict(body='?item wdt:P413 wd:Q622747; wdt:P31 wd:Q5. ?item wdt:P54 ?team. ?team wdt:P118 wd:Q1215884.', min=300, live=False),
  'universities': dict(body='{?item wdt:P31/wdt:P279* wd:Q3918} UNION {?item wdt:P31/wdt:P279* wd:Q189004} ?item wdt:P17 wd:Q30.', min=500, live=False),
