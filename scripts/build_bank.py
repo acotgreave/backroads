@@ -65,7 +65,29 @@ WD = {
  'cereal':   dict(body='?item wdt:P31 wd:Q768267. {?item wdt:P17|wdt:P495 wd:Q30} UNION {?item wdt:P176/wdt:P17 wd:Q30} UNION {?item wdt:P127/wdt:P17 wd:Q30}', min=20),
  # 29 Nov 2026: Best Picture, Pixar, Disney and NHL use their hand lists. Wikidata pulled in producers, shorts,
  # unreleased sequels and the defunct Arizona Coyotes; the hand lists are complete and exact.
+ # 29 Nov 2026 (Andy: "there must be thousands of sitcoms"): open-ended prompts get full Wikidata lists. No live
+ # lookup (these queries are too heavy for the browser); the Wikipedia backup check covers anything still missing.
+ 'sitcoms':  dict(body='?item wdt:P136 wd:Q170238; wdt:P495 wd:Q30; wdt:P31/wdt:P279* wd:Q5398426.', min=300, live=False),
+ 'elvis':    dict(body='?item wdt:P175 wd:Q303; wdt:P31 wd:Q134556.', min=60, live=False),
+ 'mjsongs':  dict(body='?item wdt:P175 wd:Q2831; wdt:P31 wd:Q134556.', min=40, live=False),
+ 'swift':    dict(body='?item wdt:P175 wd:Q26876; wdt:P31 wd:Q134556.', min=40, live=False),
+ 'techco':   dict(body='{?item wdt:P31 wd:Q4830453} UNION {?item wdt:P31 wd:Q891723} UNION {?item wdt:P31 wd:Q6881511} ?item wdt:P17 wd:Q30; wdt:P452/wdt:P279* wd:Q11661.', min=200, live=False),
+ 'civilwar': dict(body='?item wdt:P361 wd:Q8676; wdt:P31/wdt:P279* wd:Q178561.', min=150, live=False),
+ 'justices': dict(body='?pos rdfs:label ?pl. VALUES ?pl {"Associate Justice of the Supreme Court of the United States"@en "Chief Justice of the United States"@en} ?item wdt:P39 ?pos.', min=100, live=False),
+ # artist questions are singles only (Andy, 29 Nov 2026). Wikidata types many hits as "song" rather than "single", so the
+ # hand lists (singles only, checked by hand) stay; Wikidata adds the long tail of singles. strict=True would drop hand answers
+ # Wikidata doesn't list (it dropped Hound Dog and Thriller, so it's off).
+ 'rockbands': dict(body='?item wdt:P31/wdt:P279* wd:Q215380; wdt:P136/wdt:P279* wd:Q11399. {?item wdt:P495 wd:Q30} UNION {?item wdt:P740/wdt:P17 wd:Q30}', min=300, live=False),
+ # country: no Wikidata list. Its country-genre tag includes Elvis, Tina Turner and Kevin Costner; the Wikipedia check
+ # (description must say country singer/musician) covers the long tail instead.
+ 'authors':  dict(body='?item wdt:P106 wd:Q6625963; wdt:P27 wd:Q30; wdt:P800 []. FILTER NOT EXISTS{?item wdt:P106 wd:Q33999}', min=200, live=False),
+ 'astronauts': dict(body='?item wdt:P106 wd:Q11631; wdt:P27 wd:Q30; wdt:P31 wd:Q5. FILTER NOT EXISTS{?item wdt:P106 ?o. VALUES ?o {wd:Q19204627 wd:Q947873 wd:Q43845}}', min=200, live=False),
+ 'nbaplayers': dict(body='?item wdt:P54 ?team. ?team wdt:P118 wd:Q155223. ?item wdt:P31 wd:Q5.', min=1000, live=False),
+ 'qbs':      dict(body='?item wdt:P413 wd:Q622747; wdt:P31 wd:Q5. ?item wdt:P54 ?team. ?team wdt:P118 wd:Q1215884.', min=300, live=False),
+ 'universities': dict(body='{?item wdt:P31/wdt:P279* wd:Q3918} UNION {?item wdt:P31/wdt:P279* wd:Q189004} ?item wdt:P17 wd:Q30.', min=500, live=False),
 }
+# strict prompts: hand answers to keep even though Wikidata doesn't list them (checked by hand)
+KEEP = {}
 # answer sets that are a subset of another prompt reuse its page views
 SUBSET_OF = {'mstates': 'states', 'twoword': 'states', 'atlantic': 'states', 'canada': 'states',
              'south': 'states', 'midwest': 'states', 'newengland': 'states', 'greatlakes': 'states', 'colonies': 'states',
@@ -334,6 +356,8 @@ def main():
                         if hit:
                             hit['aliases'] = list(dict.fromkeys(hit['aliases'] + [hit['name']] + h['aliases']))
                             hit['name'], hit['hand'] = h['name'], h['hand']
+                        elif WD[pid].get('strict') and h['name'] not in KEEP.get(pid, ()):
+                            print(f'  {pid}: dropped hand answer "{h["name"]}" (not on the Wikidata list)')
                         else:
                             items.append(h)   # Wikidata missed it: keep it
                     # an alias that is another answer's name, or is shared by two answers, is noise
