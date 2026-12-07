@@ -1,4 +1,4 @@
-{"updated": "2026-11-30",
+{"updated": "2026-12-07",
  "note": "Day number (day 1 = 2026-11-27) -> the seven prompt ids. Past days and today are frozen; later days are re-planned on each build.",
  "days": {
   "1": ["beer","mstates","friends","firstladies","nba","amwords","airlines"],
@@ -94,5 +94,12 @@
   "91": ["stores","thanks","mstates","parks","vps","nba","dogs"],
   "92": ["soda","canada","rockbands","swift","signers","firstladies","nbaplayers"],
   "93": ["colonies","sesame","pixar","astronauts","presidents","qbs","universities"],
-  "94": ["cereal","cookies","states","mjsongs","dempresidents","justices","authors"]
+  "94": ["cereal","cookies","states","mjsongs","dempresidents","justices","authors"],
+  "95": ["candy","atlantic","notstate","sitcoms","simpsons","presidents20","nfl"],
+  "96": ["fastfood","bigcities","greatlakes","looney","country","nhl","techco"],
+  "97": ["icecream","newengland","interstates","bestpicture","civilwar","amwords","airlines"],
+  "98": ["beer","chips","statenick","elvis","money","mlb","holidays"],
+  "99": ["thanks","twoword","rivers","disneyfilms","friends","seuss","cars"],
+  "100": ["stores","parks","south","swift","vps","nba","dogs"],
+  "101": ["soda","midwest","sesame","rockbands","firstladies","signers","nbaplayers"]
  }}
